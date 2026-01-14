@@ -1,0 +1,184 @@
+@startuml خدمة الصحة النفسية
+title خدمة الصحة النفسية - Wellness AI Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Frontend" as Frontend #E3F5FD {
+  [Wellness Check Page] as WellnessPage
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [wellnessApi] as WellnessAPI
+}
+
+package "Edge Function" as EdgeFunc #FFF3E0 {
+  
+  component "wellness-ai\nالصحة النفسية" as WellnessAI #E1F5FE {
+    
+    package "Assessment\nالتقييم" as Assessment #B3E5FC {
+      [collectResponses] as CollectResponses
+      [analyzeStress] as AnalyzeStress
+      [detectAnxiety] as DetectAnxiety
+      [assessMood] as AssessMood
+      [evaluateSleep] as EvaluateSleep
+    }
+    
+    package "Analysis\nالتحليل" as Analysis #81D4FA {
+      [calculateWellnessScore] as CalcScore
+      [identifyRiskFactors] as IdentifyRisks
+      [trackTrends] as TrackTrends
+      [compareBaseline] as CompareBaseline
+    }
+    
+    package "AI Integration\nتكامل الذكاء الاصطناعي" as AIIntegration #4FC3F7 {
+      [generateInsights] as GenerateInsights
+      [personalizedAdvice] as PersonalizedAdvice
+      [crisisDetection] as CrisisDetection
+      [recommendResources] as RecommendResources
+    }
+    
+    package "Notifications\nالإشعارات" as Notifications #29B6F6 {
+      [checkThresholds] as CheckThresholds
+      [sendAlerts] as SendAlerts
+      [notifyAdvisors] as NotifyAdvisors
+    }
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [wellness_assessments] as Assessments
+  [wellness_history] as WellnessHistory
+  [academic_records] as AcademicRecords
+}
+
+cloud "AI Service" as AI #F3E5F5 {
+  [OpenAI/Anthropic] as AIProvider
+}
+
+' Frontend connections
+WellnessPage --> WellnessAPI : "Submit Assessment\nإرسال التقييم"
+WellnessPage --> WellnessAPI : "Get Wellness Score\nالحصول على درجة الرفاهية"
+WellnessPage --> WellnessAPI : "Get History\nالحصول على التاريخ"
+WellnessPage --> WellnessAPI : "Get Recommendations\nالحصول على التوصيات"
+
+' API to Edge Function
+WellnessAPI --> WellnessAI : "Wellness Operations\nعمليات الصحة النفسية"
+
+' Assessment flow
+CollectResponses --> DB : "Save Assessment\nحفظ التقييم"
+DB --> Assessments : "Store Response\nتخزين الاستجابة"
+DB --> CollectResponses : "Saved\nمحفوظ"
+
+CollectResponses --> AnalyzeStress : "Analyze Stress Levels\nتحليل مستويات التوتر"
+AnalyzeStress --> CollectResponses : "Stress Score\nدرجة التوتر"
+
+CollectResponses --> DetectAnxiety : "Detect Anxiety\nاكتشاف القلق"
+DetectAnxiety --> CollectResponses : "Anxiety Level\nمستوى القلق"
+
+CollectResponses --> AssessMood : "Assess Mood\nتقييم المزاج"
+AssessMood --> CollectResponses : "Mood State\nحالة المزاج"
+
+CollectResponses --> EvaluateSleep : "Evaluate Sleep\nتقييم النوم"
+EvaluateSleep --> CollectResponses : "Sleep Quality\nجودة النوم"
+
+' Analysis flow
+CalcScore --> AnalyzeStress : "Get Stress Data\nالحصول على بيانات التوتر"
+AnalyzeStress --> CalcScore : "Stress Metrics\nمقاييس التوتر"
+
+CalcScore --> DetectAnxiety : "Get Anxiety Data\nالحصول على بيانات القلق"
+DetectAnxiety --> CalcScore : "Anxiety Metrics\nمقاييس القلق"
+
+CalcScore --> AssessMood : "Get Mood Data\nالحصول على بيانات المزاج"
+AssessMood --> CalcScore : "Mood Metrics\nمقاييس المزاج"
+
+CalcScore --> EvaluateSleep : "Get Sleep Data\nالحصول على بيانات النوم"
+EvaluateSleep --> CalcScore : "Sleep Metrics\nمقاييس النوم"
+
+CalcScore --> DB : "Get Academic Data\nالحصول على البيانات الأكاديمية"
+DB --> AcademicRecords : "Query Records\nاستعلام السجلات"
+AcademicRecords --> CalcScore : "Academic Performance\nالأداء الأكاديمي"
+
+CalcScore --> CalcScore : "Calculate Overall Score\nحساب الدرجة الإجمالية"
+CalcScore --> DB : "Save Wellness Score\nحفظ درجة الرفاهية"
+DB --> WellnessHistory : "Store History\nتخزين التاريخ"
+
+IdentifyRisks --> CalcScore : "Get Wellness Score\nالحصول على درجة الرفاهية"
+CalcScore --> IdentifyRisks : "Score Data\nبيانات الدرجة"
+
+IdentifyRisks --> DB : "Get Historical Data\nالحصول على البيانات التاريخية"
+DB --> WellnessHistory : "Query History\nاستعلام التاريخ"
+WellnessHistory --> IdentifyRisks : "Trend Data\nبيانات الاتجاه"
+
+IdentifyRisks --> IdentifyRisks : "Identify Risk Factors\nتحديد عوامل الخطر"
+
+TrackTrends --> DB : "Get Historical Assessments\nالحصول على التقييمات التاريخية"
+DB --> WellnessHistory : "Query All History\nاستعلام كل التاريخ"
+WellnessHistory --> TrackTrends : "All History\nكل التاريخ"
+TrackTrends --> TrackTrends : "Analyze Trends\nتحليل الاتجاهات"
+
+CompareBaseline --> DB : "Get Baseline Assessment\nالحصول على التقييم الأساسي"
+DB --> Assessments : "Query Baseline\nاستعلام الأساسي"
+Assessments --> CompareBaseline : "Baseline Data\nالبيانات الأساسية"
+CompareBaseline --> CalcScore : "Get Current Score\nالحصول على الدرجة الحالية"
+CalcScore --> CompareBaseline : "Current Score\nالدرجة الحالية"
+CompareBaseline --> CompareBaseline : "Compare Scores\nمقارنة الدرجات"
+
+' AI Integration
+GenerateInsights --> AIProvider : "Generate Wellness Insights\nإنشاء رؤى الرفاهية"
+AIProvider --> GenerateInsights : "AI Insights\nرؤى الذكاء الاصطناعي"
+
+PersonalizedAdvice --> AIProvider : "Get Personalized Advice\nالحصول على نصائح مخصصة"
+PersonalizedAdvice --> CalcScore : "Get Wellness Context\nالحصول على سياق الرفاهية"
+CalcScore --> PersonalizedAdvice : "Wellness Context\nسياق الرفاهية"
+AIProvider --> PersonalizedAdvice : "AI Advice\nنصائح الذكاء الاصطناعي"
+
+CrisisDetection --> CalcScore : "Check Wellness Score\nالتحقق من درجة الرفاهية"
+CalcScore --> CrisisDetection : "Score Data\nبيانات الدرجة"
+CrisisDetection --> CrisisDetection : "Detect Crisis\nاكتشاف الأزمة"
+CrisisDetection --> NotifyAdvisors : "Alert if Crisis\nتنبيه عند الأزمة"
+
+RecommendResources --> AIProvider : "Get Resource Recommendations\nالحصول على توصيات الموارد"
+AIProvider --> RecommendResources : "Resource List\nقائمة الموارد"
+
+' Notifications
+CheckThresholds --> CalcScore : "Get Current Score\nالحصول على الدرجة الحالية"
+CalcScore --> CheckThresholds : "Score\nالدرجة"
+CheckThresholds --> CheckThresholds : "Check if Below Threshold\nالتحقق إذا كانت أقل من العتبة"
+
+CheckThresholds --> SendAlerts : "Send Alert if Needed\nإرسال تنبيه إذا لزم"
+SendAlerts --> DB : "Get Student Contact\nالحصول على معلومات اتصال الطالب"
+DB --> Students : "Query Student\nاستعلام الطالب"
+Students --> SendAlerts : "Contact Info\nمعلومات الاتصال"
+SendAlerts --> SendAlerts : "Send Alert\nإرسال التنبيه"
+
+CheckThresholds --> NotifyAdvisors : "Notify Advisor if Critical\nإشعار المرشد إذا كان حرجاً"
+NotifyAdvisors --> DB : "Get Advisor Contact\nالحصول على معلومات اتصال المرشد"
+DB --> NotifyAdvisors : "Advisor Info\nمعلومات المرشد"
+NotifyAdvisors --> NotifyAdvisors : "Send Notification\nإرسال الإشعار"
+
+' Return results
+WellnessAI --> WellnessAPI : "Return Results\nإرجاع النتائج"
+
+note right of WellnessAI
+  **الصحة النفسية**
+  - تقييم مستمر
+  - تحليل الاتجاهات
+  - كشف الأزمات
+  - توصيات مخصصة
+  - إشعارات تلقائية
+end note
+
+note right of AIIntegration
+  **تكامل الذكاء الاصطناعي**
+  - رؤى مخصصة
+  - نصائح شخصية
+  - كشف الأزمات
+  - توصيات الموارد
+end note
+
+@enduml

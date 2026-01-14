@@ -1,0 +1,3791 @@
+[
+  {
+    "code": "-",
+    "hours_theory": 2,
+    "year": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Department Course Elective provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "متطلب قسم/تخصص اختياري",
+    "description": "",
+    "critical_path_depth": 0,
+    "hours_lab": 2,
+    "credits": 3,
+    "category": "اختياري (قسم)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر متطلب قسم/تخصص اختياري المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Department Course Elective",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات",
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIAC.0.01",
+    "updated_at": "2025-12-20T12:13:13.103000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 10,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "الذكاء الصنعي العملي",
+    "created_at": "2025-12-20T12:10:58.188000000+00:00",
+    "category": "CICC",
+    "name_en": "Practical Artificial Intelligence",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.5.02",
+    "updated_at": "2025-12-20T12:13:12.872000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 5,
+    "year": 3,
+    "credits": 3,
+    "name_ar": "نظرية الألعاب",
+    "created_at": "2025-12-20T12:10:57.951000000+00:00",
+    "category": "CICC",
+    "name_en": "Game Theory",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.6.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Introduction to Computer Vision provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "مدخل إلى الرؤية الحاسوبية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:58.007000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.926000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر مدخل إلى الرؤية الحاسوبية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Introduction to Computer Vision",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [
+      "ai_ml"
+    ],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "deep_learning",
+      "computer_vision"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "ai_engineer",
+      "data_scientist"
+    ]
+  },
+  {
+    "code": "CIAC.7.01",
+    "updated_at": "2025-12-20T12:13:12.936000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 7,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "معالجة الصور وتحليلها",
+    "created_at": "2025-12-20T12:10:58.016000000+00:00",
+    "category": "CICC",
+    "name_en": "Image Processing and Analysis",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.7.03",
+    "updated_at": "2025-12-20T12:13:12.952000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 4,
+    "level": 7,
+    "credits": 3,
+    "name_ar": "النمذجة العددية",
+    "created_at": "2025-12-20T12:10:58.035000000+00:00",
+    "category": "CICC",
+    "name_en": "Numerical Modeling",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.8.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand AI techniques. 2. Apply machine learning algorithms. 3. Build intelligent models. 4. Analyze data using AI.",
+    "level": 10,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Practical Artificial Intelligence explores artificial intelligence and machine learning techniques, opening wide horizons in data science and intelligent analysis.",
+    "name_ar": "الذكاء الصنعي العملي",
+    "description": "",
+    "created_at": "2025-12-20T12:10:58.081000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.992000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم تقنيات الذكاء الصنعي. 2. تطبيق خوارزميات تعلم الآلة. 3. بناء نماذج ذكية. 4. تحليل البيانات باستخدام الذكاء الصنعي.",
+    "description_ar": "يستكشف هذا المقرر الذكاء الصنعي العملي تقنيات الذكاء الصنعي وتعلم الآلة، مما يفتح آفاقاً واسعة في مجال البيانات والتحليل الذكي.",
+    "name_en": "Practical Artificial Intelligence",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [
+      "analytical_thinking",
+      "ai_ml"
+    ],
+    "topics": [
+      "machine_learning",
+      "supervised_learning",
+      "unsupervised_learning",
+      "neural_networks",
+      "deep_learning"
+    ],
+    "tools": [
+      "python",
+      "jupyter",
+      "tensorflow"
+    ],
+    "careers": [
+      "ai_engineer",
+      "data_scientist"
+    ]
+  },
+  {
+    "code": "CIAC.8.02",
+    "updated_at": "2025-12-20T12:13:13.002000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 8,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "تقانات إحصائية في علوم البيانات",
+    "created_at": "2025-12-20T12:10:58.092000000+00:00",
+    "category": "CICC",
+    "name_en": "Statistical Techniques for Data Science",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.8.03",
+    "updated_at": "2025-12-20T12:13:13.013000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "مدخل إلى البيانات الكبيرة",
+    "created_at": "2025-12-20T12:10:58.102000000+00:00",
+    "category": "CICC",
+    "name_en": "Introduction to Big Data",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.8.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Practical Machine Learning and Deep Learning provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "جوانب عمليّة في تعلّم الآلة والتعلّم العميق",
+    "description": "",
+    "created_at": "2025-12-20T12:10:58.113000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:13.024000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر جوانب عمليّة في تعلّم الآلة والتعلّم العميق المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Practical Machine Learning and Deep Learning",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [
+      "ai_ml"
+    ],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "machine_learning",
+      "deep_learning"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "ai_engineer",
+      "data_scientist"
+    ]
+  },
+  {
+    "code": "CIAC.9.01",
+    "updated_at": "2025-12-20T12:13:13.049000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "جوانب عمليّة في تعلّم الآلة والتعلّم العميق",
+    "created_at": "2025-12-20T12:10:58.134000000+00:00",
+    "category": "CICC",
+    "name_en": "Practical Machine Learning and Deep Learning",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.9.02",
+    "updated_at": "2025-12-20T12:13:13.060000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "معالجة اللغات الطبيعية",
+    "created_at": "2025-12-20T12:10:58.145000000+00:00",
+    "category": "CICC",
+    "name_en": "Natural Language Processing",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.9.03",
+    "updated_at": "2025-12-20T12:13:13.070000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "مدخل إلى الرؤية الحاسوبية",
+    "created_at": "2025-12-20T12:10:58.158000000+00:00",
+    "category": "CICC",
+    "name_en": "Introduction to Computer Vision",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIAC.9.04",
+    "updated_at": "2025-12-20T12:13:13.081000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "النظم الخبيرة",
+    "created_at": "2025-12-20T12:10:58.168000000+00:00",
+    "category": "CICC",
+    "name_en": "Expert Systems",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.0.01",
+    "updated_at": "2025-12-20T12:13:10.903000000+00:00",
+    "major": "هندسة الاتصالات",
+    "level": 10,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "أسس هندسة الرادار",
+    "created_at": "2025-12-20T12:10:55.167000000+00:00",
+    "category": "CICC",
+    "name_en": "Radar Engineering Fundamentals",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.5.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Fundamentals of Communication Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "أسس نظم الاتصالات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.718000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.805000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر أسس نظم الاتصالات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Fundamentals of Communication Systems",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "communications",
+      "communication",
+      "signal_processing"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "communications_engineer"
+    ]
+  },
+  {
+    "code": "CICC.5.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 6,
+    "is_bottleneck": false,
+    "description_en": "This course Electronic Circuits II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الدارات الإلكترونية 2",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.730000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.818000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC) - مشترك مع الاتصالات",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الدارات الإلكترونية 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Electronic Circuits II",
+    "majors": [
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "circuit_design"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CICC.6.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Electric Machines provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الآلات الكهربائية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.803000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.858000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الآلات الكهربائية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Electric Machines",
+    "majors": [
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "robotics"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CICC.6.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Digital Signal Processing provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "معالجة الإشارة الرقمية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.824000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "major": "هندسة الاتصالات",
+    "updated_at": "2025-12-20T12:13:10.704000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر معالجة الإشارة الرقمية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Digital Signal Processing",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "signal_processing"
+    ],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "digital_signal_processing"
+    ],
+    "tools": [
+      "cad",
+      "linux",
+      "git"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CICC.6.03",
+    "updated_at": "2025-12-20T12:13:10.717000000+00:00",
+    "major": "هندسة الاتصالات",
+    "year": 3,
+    "level": 6,
+    "credits": 3,
+    "name_ar": "الدارات الكهربائية 2",
+    "created_at": "2025-12-20T12:10:54.838000000+00:00",
+    "category": "CICC",
+    "name_en": "Electric Circuits II",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.7.01",
+    "hours_theory": 2,
+    "level": 9,
+    "year": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "الاتصالات النقالة واللاسلكية",
+    "description_en": "This course Mobile & Wireless Communications provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.852000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:10.728000000+00:00",
+    "major": "هندسة الاتصالات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الاتصالات النقالة واللاسلكية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Mobile & Wireless Communications",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "networking",
+      "security",
+      "communications",
+      "communication"
+    ],
+    "topics": [
+      "encryption",
+      "cryptography",
+      "intrusion_detection",
+      "authentication",
+      "security",
+      "firewalls",
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced",
+      "wireless_communications"
+    ],
+    "tools": [
+      "docker",
+      "wireshark",
+      "cad",
+      "linux",
+      "git"
+    ],
+    "careers": [
+      "network_engineer",
+      "cybersecurity_engineer",
+      "communications_engineer"
+    ]
+  },
+  {
+    "code": "CICC.7.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Microwave Engineering provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "هندسة الأمواج المكروية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.866000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:10.740000000+00:00",
+    "major": "هندسة الاتصالات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر هندسة الأمواج المكروية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Microwave Engineering",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CICC.7.03",
+    "updated_at": "2025-12-20T12:13:10.751000000+00:00",
+    "major": "هندسة الاتصالات",
+    "year": 4,
+    "level": 7,
+    "credits": 3,
+    "name_ar": "معالجة الإشارة الرقمية",
+    "created_at": "2025-12-20T12:10:54.879000000+00:00",
+    "category": "CICC",
+    "name_en": "Digital Signal Processing",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.8.01",
+    "updated_at": "2025-12-20T12:13:10.804000000+00:00",
+    "major": "هندسة الاتصالات",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "الاتصالات الرقمية",
+    "created_at": "2025-12-20T12:10:54.951000000+00:00",
+    "category": "CICC",
+    "name_en": "Digital Communications",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.8.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 9,
+    "is_bottleneck": false,
+    "description_en": "This course Antennas & Radio Wave Propagation provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الهوائيات وانتشار الأمواج الراديوية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.965000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:10.816000000+00:00",
+    "major": "هندسة الاتصالات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الهوائيات وانتشار الأمواج الراديوية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Antennas & Radio Wave Propagation",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "circuit_design"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced",
+      "wireless_communications"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CICC.8.03",
+    "updated_at": "2025-12-20T12:13:10.827000000+00:00",
+    "major": "هندسة الاتصالات",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "الاتصالات الضوئية",
+    "created_at": "2025-12-20T12:10:54.980000000+00:00",
+    "category": "CICC",
+    "name_en": "Optical Communications",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.8.04",
+    "updated_at": "2025-12-20T12:13:10.836000000+00:00",
+    "major": "هندسة الاتصالات",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "اتصالات الأقمار الصناعية",
+    "created_at": "2025-12-20T12:10:54.995000000+00:00",
+    "category": "CICC",
+    "name_en": "Satellite Communications",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.9.01",
+    "updated_at": "2025-12-20T12:13:10.854000000+00:00",
+    "major": "هندسة الاتصالات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "الدارات والنظم المكروية",
+    "created_at": "2025-12-20T12:10:55.045000000+00:00",
+    "category": "CICC",
+    "name_en": "Microwave Circuits & Systems",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.9.02",
+    "updated_at": "2025-12-20T12:13:10.863000000+00:00",
+    "major": "هندسة الاتصالات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "الهوائيات وانتشار الأمواج الراديوية",
+    "created_at": "2025-12-20T12:10:55.065000000+00:00",
+    "category": "CICC",
+    "name_en": "Antennas & Radio Wave Propagation",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.9.03",
+    "major": "هندسة الاتصالات",
+    "updated_at": "2025-12-20T12:13:10.872000000+00:00",
+    "year": 5,
+    "level": 9,
+    "credits": 3,
+    "name_ar": "أمن الاتصالات",
+    "created_at": "2025-12-20T12:10:55.085000000+00:00",
+    "category": "CICC",
+    "name_en": "Communications Security",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CICC.9.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Radar Engineering Fundamentals provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "أسس هندسة الرادار",
+    "description": "",
+    "created_at": "2025-12-20T12:10:55.108000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:10.883000000+00:00",
+    "major": "هندسة الاتصالات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر أسس هندسة الرادار المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Radar Engineering Fundamentals",
+    "majors": [
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIEC.0.01",
+    "updated_at": "2025-12-20T12:13:08.157000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "level": 10,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "ضمان جودة البرمجيات",
+    "created_at": "2025-12-20T12:13:08.157000000+00:00",
+    "category": "CICC",
+    "name_en": "Software Quality Assurance",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.5.01",
+    "updated_at": "2025-12-20T12:13:12.863000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 3,
+    "level": 5,
+    "credits": 3,
+    "name_ar": "تصميم المترجمات",
+    "created_at": "2025-12-20T12:10:57.942000000+00:00",
+    "category": "CICC",
+    "name_en": "Compiler Design",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.5.02",
+    "hours_theory": 2,
+    "year": 4,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Software Configuration Management provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "إدارة تشكيلة البرمجيّات",
+    "description": "",
+    "created_at": "2025-12-20T12:13:07.915000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:07.915000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Software Configuration Management",
+    "description_ar": "يقدم هذا المقرر إدارة تشكيلة البرمجيّات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [
+      "mobile_development",
+      "web_development"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "javascript",
+      "docker",
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "web_developer"
+    ]
+  },
+  {
+    "code": "CIEC.6.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Advanced Database teaches database design and management, preparing students for careers in software and systems development.",
+    "name_ar": "قواعد البيانات المتقدمة",
+    "description": "",
+    "created_at": "2025-12-20T12:10:57.986000000+00:00",
+    "critical_path_depth": 4,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.908000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC) - ملاحظة: يرد في المستوى 7 لهذا التخصص",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يعلم هذا المقرر قواعد البيانات المتقدمة تصميم وإدارة قواعد البيانات، مما يؤهل الطالب للعمل في مجال تطوير الأنظمة والبرمجيات.",
+    "name_en": "Advanced Database",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [
+      "networking",
+      "security",
+      "database_design"
+    ],
+    "topics": [
+      "transactions",
+      "cryptography",
+      "indexing",
+      "intrusion_detection",
+      "sql",
+      "authentication",
+      "relational_model",
+      "normalization",
+      "security",
+      "firewalls",
+      "database_systems"
+    ],
+    "tools": [
+      "mysql",
+      "wireshark",
+      "sql",
+      "docker",
+      "linux",
+      "mongodb"
+    ],
+    "careers": [
+      "network_engineer",
+      "cybersecurity_engineer"
+    ]
+  },
+  {
+    "code": "CIEC.6.02",
+    "updated_at": "2025-12-20T12:13:12.916000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "level": 6,
+    "year": 3,
+    "credits": 3,
+    "name_ar": "النظم الموزّعة والحوسبة السحابية",
+    "created_at": "2025-12-20T12:10:57.994000000+00:00",
+    "category": "CICC",
+    "name_en": "Distributed Systems and Cloud Computing",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.7.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Software Testing provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "اختبار البرمجيات",
+    "description": "",
+    "created_at": "2025-12-20T12:13:07.998000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:07.998000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر اختبار البرمجيات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Software Testing",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [
+      "mobile_development"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIEC.7.03",
+    "updated_at": "2025-12-20T12:13:08.011000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "level": 7,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "تطوير تطبيقات الويب",
+    "created_at": "2025-12-20T12:13:08.011000000+00:00",
+    "category": "CICC",
+    "name_en": "Web Application Development",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.8.01",
+    "hours_theory": 2,
+    "level": 9,
+    "year": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "description_en": "This course Agile Software Development provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "التطوير الرشيق للبرمجيات",
+    "description": "",
+    "created_at": "2025-12-20T12:13:08.052000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:08.052000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Agile Software Development",
+    "description_ar": "يقدم هذا المقرر التطوير الرشيق للبرمجيات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "differential_equations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIEC.8.02",
+    "updated_at": "2025-12-20T12:13:08.061000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "level": 8,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "تطوير تطبيقات الموبايل",
+    "created_at": "2025-12-20T12:13:08.061000000+00:00",
+    "category": "CICC",
+    "name_en": "Mobile Application Development",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.8.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Software Quality Assurance provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "ضمان جودة البرمجيات",
+    "description": "",
+    "created_at": "2025-12-20T12:13:08.070000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:08.070000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر ضمان جودة البرمجيات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Software Quality Assurance",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIEC.8.04",
+    "updated_at": "2025-12-20T12:13:08.081000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "level": 8,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "إدارة تشكيلة البرمجيّات",
+    "created_at": "2025-12-20T12:13:08.081000000+00:00",
+    "category": "CICC",
+    "name_en": "Software Configuration Management",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.9.01",
+    "updated_at": "2025-12-20T12:13:08.103000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "year": 5,
+    "level": 9,
+    "credits": 3,
+    "name_ar": "نماذج نضج البرمجيات",
+    "created_at": "2025-12-20T12:13:08.103000000+00:00",
+    "category": "CICC",
+    "name_en": "Software Maturity Models",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.9.02",
+    "updated_at": "2025-12-20T12:13:08.116000000+00:00",
+    "major": "هندسة البرمجيات ونظم المعلومات",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "التطوير الرشيق للبرمجيات",
+    "created_at": "2025-12-20T12:13:08.116000000+00:00",
+    "category": "CICC",
+    "name_en": "Agile Software Development",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIEC.9.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Introduction to Big Data provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "مدخل إلى البيانات الكبيرة",
+    "description": "",
+    "created_at": "2025-12-20T12:10:58.046000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.961000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر مدخل إلى البيانات الكبيرة المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Introduction to Big Data",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.0.01",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:13.114000000+00:00",
+    "year": 5,
+    "level": 10,
+    "credits": 3,
+    "name_ar": "مشروع تخرج 2",
+    "created_at": "2025-12-20T12:10:55.185000000+00:00",
+    "category": "CIFC",
+    "name_en": "Senior Project II",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIFC.1.01",
+    "hours_theory": 2,
+    "year": 1,
+    "level": 2,
+    "objectives_en": "1. Understand programming and algorithms fundamentals. 2. Develop problem-solving skills. 3. Master programming tools. 4. Build practical programming projects.",
+    "is_bottleneck": false,
+    "name_ar": "البرمجة 1",
+    "description_en": "This course Programming I introduces programming fundamentals and algorithms, enabling students to understand problem-solving using computers and develop logical and analytical thinking skills.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:53.894000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.545000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم أساسيات البرمجة والخوارزميات. 2. تطوير مهارات حل المشكلات. 3. إتقان استخدام أدوات البرمجة. 4. بناء مشاريع برمجية عملية.",
+    "name_en": "Programming I",
+    "description_ar": "يقدم هذا المقرر البرمجة 1 أساسيات البرمجة والخوارزميات، مما يؤهل الطالب لفهم كيفية حل المشكلات باستخدام الحاسوب وتطوير مهارات التفكير المنطقي والتحليلي.",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات",
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [
+      "algorithms",
+      "programming",
+      "analytical_thinking"
+    ],
+    "topics": [
+      "debugging",
+      "searching",
+      "control_structures",
+      "programming",
+      "complexity_analysis",
+      "object_oriented",
+      "dynamic_programming",
+      "recursion",
+      "functions",
+      "algorithms"
+    ],
+    "tools": [
+      "git",
+      "jupyter",
+      "python"
+    ],
+    "careers": [
+      "software_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.1.02",
+    "hours_theory": 2,
+    "year": 2,
+    "level": 4,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": true,
+    "name_ar": "نظرية الحوسبة",
+    "description_en": "This course Computational Theory provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.101000000+00:00",
+    "critical_path_depth": 20,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.555000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر نظرية الحوسبة المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Computational Theory",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "circuit_design",
+      "mathematics",
+      "analytical_thinking"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "set_theory",
+      "combinatorics",
+      "logic",
+      "graph_theory",
+      "discrete_mathematics"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux",
+      "latex",
+      "matlab",
+      "python",
+      "mathematica"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.1.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 1,
+    "year": 1,
+    "is_bottleneck": false,
+    "description_en": "This course Linear Algebra and Matrix Theory provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الجبر الخطي ونظرية المصفوفات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.112000000+00:00",
+    "critical_path_depth": 0,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.566000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الجبر الخطي ونظرية المصفوفات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Linear Algebra and Matrix Theory",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "mathematics"
+    ],
+    "topics": [
+      "determinants",
+      "matrices",
+      "eigenvalues",
+      "vector_spaces",
+      "linear_algebra"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.1.04",
+    "hours_theory": 2,
+    "year": 1,
+    "level": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "description_en": "This course Electric Circuits I provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الدارات الكهربائية 1",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.142000000+00:00",
+    "critical_path_depth": 10,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.576000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Electric Circuits I",
+    "description_ar": "يقدم هذا المقرر الدارات الكهربائية 1 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "circuit_design",
+      "physics"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.1.05",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 1,
+    "level": 2,
+    "is_bottleneck": false,
+    "description_en": "This course Calculus II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "التحليل الرياضي 2",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.204000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.587000000+00:00",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر التحليل الرياضي 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Calculus II",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "mathematics"
+    ],
+    "topics": [
+      "derivatives",
+      "limits",
+      "series",
+      "integrals",
+      "calculus"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.2.01",
+    "hours_theory": 2,
+    "level": 3,
+    "year": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": true,
+    "description_en": "This course Fundamentals of Databases teaches database design and management, preparing students for careers in software and systems development.",
+    "name_ar": "أساسيات قواعد البيانات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.285000000+00:00",
+    "critical_path_depth": 15,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.606000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Fundamentals of Databases",
+    "description_ar": "يعلم هذا المقرر أساسيات قواعد البيانات تصميم وإدارة قواعد البيانات، مما يؤهل الطالب للعمل في مجال تطوير الأنظمة والبرمجيات.",
+    "majors": [
+      "هندسة الاتصالات",
+      "هندسة التحكم والروبوت",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [
+      "programming",
+      "analytical_thinking",
+      "algorithms",
+      "data_structures",
+      "database_design"
+    ],
+    "topics": [
+      "algorithms",
+      "data_structures",
+      "functions",
+      "object_oriented",
+      "programming",
+      "control_structures",
+      "debugging",
+      "recursion",
+      "dynamic_programming",
+      "trees",
+      "hash_tables",
+      "complexity_analysis",
+      "graphs",
+      "searching",
+      "sorting",
+      "normalization",
+      "relational_model",
+      "database_systems",
+      "sql",
+      "indexing",
+      "transactions"
+    ],
+    "tools": [
+      "python",
+      "jupyter",
+      "git",
+      "linux",
+      "cad",
+      "mongodb",
+      "sql",
+      "mysql"
+    ],
+    "careers": [
+      "software_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.2.02",
+    "hours_theory": 2,
+    "level": 6,
+    "year": 3,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "التحليل العددي",
+    "description_en": "This course Numerical Analysis provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.358000000+00:00",
+    "critical_path_depth": 13,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.621000000+00:00",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر التحليل العددي المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Numerical Analysis",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "control_systems",
+      "analytical_thinking",
+      "statistics"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "distributions",
+      "statistics",
+      "random_variables",
+      "hypothesis_testing",
+      "control_theory",
+      "probability"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "control_systems_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.2.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 3,
+    "year": 2,
+    "is_bottleneck": false,
+    "description_en": "This course Computer Architecture I provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "بنيان الحواسيب 1",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.374000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.636000000+00:00",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر بنيان الحواسيب 1 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Computer Architecture I",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "software_engineering"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.2.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 6,
+    "is_bottleneck": false,
+    "description_en": "This course Theoretical Mechanics provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الميكانيك النظري",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.393000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.652000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Theoretical Mechanics",
+    "description_ar": "يقدم هذا المقرر الميكانيك النظري المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "physics",
+      "circuit_design"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.2.05",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 6,
+    "is_bottleneck": false,
+    "description_en": "This course Electric Circuits II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الدارات الكهربائية 2",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.409000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.664000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CICC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الدارات الكهربائية 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Electric Circuits II",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "circuit_design"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.3.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand programming and algorithms fundamentals. 2. Develop problem-solving skills. 3. Master programming tools. 4. Build practical programming projects.",
+    "year": 2,
+    "level": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Programming III introduces programming fundamentals and algorithms, enabling students to understand problem-solving using computers and develop logical and analytical thinking skills.",
+    "name_ar": "البرمجة 3",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.446000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.689000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم أساسيات البرمجة والخوارزميات. 2. تطوير مهارات حل المشكلات. 3. إتقان استخدام أدوات البرمجة. 4. بناء مشاريع برمجية عملية.",
+    "description_ar": "يقدم هذا المقرر البرمجة 3 أساسيات البرمجة والخوارزميات، مما يؤهل الطالب لفهم كيفية حل المشكلات باستخدام الحاسوب وتطوير مهارات التفكير المنطقي والتحليلي.",
+    "name_en": "Programming III",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "algorithms",
+      "analytical_thinking",
+      "programming"
+    ],
+    "topics": [
+      "debugging",
+      "control_structures",
+      "programming",
+      "object_oriented",
+      "algorithms",
+      "functions"
+    ],
+    "tools": [
+      "git",
+      "jupyter",
+      "python"
+    ],
+    "careers": [
+      "software_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.3.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 8,
+    "year": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Statistical Techniques for Data Science provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "تقانات إحصائية في علوم البيانات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.461000000+00:00",
+    "critical_path_depth": 6,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.700000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر تقانات إحصائية في علوم البيانات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Statistical Techniques for Data Science",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "statistics"
+    ],
+    "topics": [
+      "basics",
+      "fundamentals",
+      "foundations",
+      "introduction",
+      "calculus",
+      "differential_equations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.3.03",
+    "hours_theory": 2,
+    "year": 3,
+    "level": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "بنيان الحواسيب 2",
+    "description_en": "This course Computer Architecture II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.486000000+00:00",
+    "critical_path_depth": 11,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.714000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Computer Architecture II",
+    "description_ar": "يقدم هذا المقرر بنيان الحواسيب 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "security",
+      "networking",
+      "software_engineering",
+      "communications",
+      "communication"
+    ],
+    "topics": [
+      "tcp_ip",
+      "switching",
+      "protocols",
+      "routing",
+      "osi_model",
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "computer_networks"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux",
+      "wireshark",
+      "cisco_packet_tracer"
+    ],
+    "careers": [
+      "cybersecurity_engineer",
+      "network_engineer",
+      "communications_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.3.04",
+    "hours_theory": 2,
+    "level": 5,
+    "year": 3,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": true,
+    "name_ar": "نظم التشغيل 1",
+    "description_en": "This course Operating Systems I provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.502000000+00:00",
+    "critical_path_depth": 15,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.723000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Operating Systems I",
+    "description_ar": "يقدم هذا المقرر نظم التشغيل 1 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "data_structures",
+      "algorithms",
+      "analytical_thinking"
+    ],
+    "topics": [
+      "basics",
+      "fundamentals",
+      "foundations",
+      "introduction",
+      "sorting",
+      "searching",
+      "graphs",
+      "complexity_analysis",
+      "hash_tables",
+      "trees",
+      "dynamic_programming",
+      "recursion",
+      "operating_systems",
+      "data_structures",
+      "algorithms"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.3.05",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 6,
+    "is_bottleneck": false,
+    "description_en": "This course Database Systems teaches database design and management, preparing students for careers in software and systems development.",
+    "name_ar": "نظم قواعد البيانات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.518000000+00:00",
+    "critical_path_depth": 8,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.735000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يعلم هذا المقرر نظم قواعد البيانات تصميم وإدارة قواعد البيانات، مما يؤهل الطالب للعمل في مجال تطوير الأنظمة والبرمجيات.",
+    "name_en": "Database Systems",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "database_design",
+      "software_engineering"
+    ],
+    "topics": [
+      "transactions",
+      "indexing",
+      "sql",
+      "relational_model",
+      "normalization",
+      "sdlc",
+      "uml",
+      "agile",
+      "testing",
+      "design_patterns",
+      "database_systems",
+      "software_engineering"
+    ],
+    "tools": [
+      "mysql",
+      "sql",
+      "mongodb",
+      "cad",
+      "kubernetes",
+      "docker",
+      "git"
+    ],
+    "careers": [
+      "software_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.3.06",
+    "updated_at": "2025-12-20T12:13:12.743000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 2,
+    "level": 3,
+    "credits": 2,
+    "name_ar": "الإنكليزية للمهندسين",
+    "created_at": "2025-12-20T12:10:54.533000000+00:00",
+    "category": "CIFC",
+    "name_en": "English for Engineers",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIFC.4.01",
+    "updated_at": "2025-12-20T12:13:12.753000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 2,
+    "level": 4,
+    "credits": 3,
+    "name_ar": "البرمجة 3",
+    "created_at": "2025-12-20T12:10:54.548000000+00:00",
+    "category": "CIFC",
+    "name_en": "Programming III",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIFC.4.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Compiler Design provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "تصميم المترجمات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.568000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.763000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC) - مشترك مع البرمجيات",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر تصميم المترجمات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Compiler Design",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.4.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 5,
+    "year": 3,
+    "is_bottleneck": false,
+    "description_en": "This course Software Architecture provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "بنيان البرمجيات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.587000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.774000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر بنيان البرمجيات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Software Architecture",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "software_engineering"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.4.04",
+    "hours_theory": 2,
+    "year": 3,
+    "level": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "نظرية الألعاب",
+    "description_en": "This course Game Theory provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.607000000+00:00",
+    "critical_path_depth": 6,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.785000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Game Theory",
+    "description_ar": "يقدم هذا المقرر نظرية الألعاب المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "analytical_thinking",
+      "ai_ml"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "machine_learning",
+      "supervised_learning",
+      "unsupervised_learning",
+      "neural_networks",
+      "deep_learning"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux",
+      "python",
+      "jupyter",
+      "tensorflow"
+    ],
+    "careers": [
+      "ai_engineer",
+      "data_scientist"
+    ]
+  },
+  {
+    "code": "CIFC.4.05",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 7,
+    "year": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Numerical Modeling provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "النمذجة العددية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.624000000+00:00",
+    "critical_path_depth": 4,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.796000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر النمذجة العددية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Numerical Modeling",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "differential_equations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.5.01",
+    "hours_theory": 2,
+    "year": 3,
+    "objectives_en": "1. Understand computer network architecture. 2. Master fundamental protocols. 3. Apply network security concepts. 4. Design and manage networks.",
+    "level": 6,
+    "is_bottleneck": false,
+    "name_ar": "شبكات الحاسوب",
+    "description_en": "This course Computer Networks covers computer networks fundamentals and protocols, preparing students for careers in network administration and cybersecurity.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.658000000+00:00",
+    "critical_path_depth": 10,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.817000000+00:00",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم بنية شبكات الحاسوب. 2. إتقان البروتوكولات الأساسية. 3. تطبيق مفاهيم الأمن الشبكي. 4. تصميم وإدارة الشبكات.",
+    "description_ar": "يغطي هذا المقرر شبكات الحاسوب أساسيات شبكات الحاسوب والبروتوكولات، مما يؤهل الطالب للعمل في مجال إدارة الشبكات والأمن السيبراني.",
+    "name_en": "Computer Networks",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "security",
+      "networking"
+    ],
+    "topics": [
+      "tcp_ip",
+      "switching",
+      "protocols",
+      "routing",
+      "osi_model",
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "computer_networks"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux",
+      "wireshark",
+      "cisco_packet_tracer"
+    ],
+    "careers": [
+      "cybersecurity_engineer",
+      "network_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.5.02",
+    "hours_theory": 2,
+    "year": 4,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Computer Aided Design CAD provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "التصميم بمساعدة الحاسوب",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.676000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.832000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Computer Aided Design CAD",
+    "description_ar": "يقدم هذا المقرر التصميم بمساعدة الحاسوب المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "embedded_systems",
+      "control_systems"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "git",
+      "linux",
+      "c",
+      "cad",
+      "raspberry_pi",
+      "arduino"
+    ],
+    "careers": [
+      "control_systems_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.5.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 3,
+    "level": 6,
+    "is_bottleneck": false,
+    "description_en": "This course Distributed Systems and Cloud Computing provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "النظم الموزّعة والحوسبة السحابية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.692000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.842000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Distributed Systems and Cloud Computing",
+    "description_ar": "يقدم هذا المقرر النظم الموزّعة والحوسبة السحابية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة الاتصالات",
+      "هندسة التحكم والروبوت",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [
+      "cloud_computing",
+      "programming",
+      "security",
+      "analytical_thinking",
+      "algorithms",
+      "networking"
+    ],
+    "topics": [
+      "operating_systems",
+      "foundations",
+      "fundamentals",
+      "basics",
+      "introduction",
+      "functions",
+      "algorithms",
+      "object_oriented",
+      "programming",
+      "control_structures",
+      "debugging",
+      "firewalls",
+      "security",
+      "authentication",
+      "intrusion_detection",
+      "cryptography",
+      "encryption"
+    ],
+    "tools": [
+      "linux",
+      "git",
+      "cad",
+      "docker",
+      "python",
+      "wireshark"
+    ],
+    "careers": [
+      "software_engineer",
+      "cybersecurity_engineer",
+      "network_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.5.04",
+    "hours_theory": 2,
+    "level": 9,
+    "year": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "النظم الخبيرة",
+    "description_en": "This course Expert Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.705000000+00:00",
+    "critical_path_depth": 7,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.853000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر النظم الخبيرة المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Expert Systems",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "analytical_thinking",
+      "robotics",
+      "ai_ml"
+    ],
+    "topics": [
+      "supervised_learning",
+      "unsupervised_learning",
+      "neural_networks",
+      "deep_learning",
+      "basics",
+      "fundamentals",
+      "foundations",
+      "introduction",
+      "natural_language_processing",
+      "robotics",
+      "machine_learning"
+    ],
+    "tools": [
+      "python",
+      "jupyter",
+      "tensorflow",
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "robotics_engineer",
+      "ai_engineer",
+      "data_scientist"
+    ]
+  },
+  {
+    "code": "CIFC.6.01",
+    "updated_at": "2025-12-20T12:13:12.881000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "year": 3,
+    "level": 6,
+    "credits": 3,
+    "name_ar": "نظرية المعلومات",
+    "created_at": "2025-12-20T12:10:54.741000000+00:00",
+    "category": "CIFC",
+    "name_en": "Information Theory",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIFC.6.02",
+    "hours_theory": 2,
+    "year": 4,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Image Processing and Analysis provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "معالجة الصور وتحليلها",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.757000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.891000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIAC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر معالجة الصور وتحليلها المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Image Processing and Analysis",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "analytical_thinking"
+    ],
+    "topics": [
+      "basics",
+      "fundamentals",
+      "foundations",
+      "introduction",
+      "computer_vision"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.6.03",
+    "hours_theory": 2,
+    "year": 4,
+    "objectives_en": "1. Understand computer network architecture. 2. Master fundamental protocols. 3. Apply network security concepts. 4. Design and manage networks.",
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Computer Networks Management covers computer networks fundamentals and protocols, preparing students for careers in network administration and cybersecurity.",
+    "name_ar": "إدارة الشبكات الحاسوبية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.779000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.900000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم بنية شبكات الحاسوب. 2. إتقان البروتوكولات الأساسية. 3. تطبيق مفاهيم الأمن الشبكي. 4. تصميم وإدارة الشبكات.",
+    "description_ar": "يغطي هذا المقرر إدارة الشبكات الحاسوبية أساسيات شبكات الحاسوب والبروتوكولات، مما يؤهل الطالب للعمل في مجال إدارة الشبكات والأمن السيبراني.",
+    "name_en": "Computer Networks Management",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "security",
+      "algorithms",
+      "analytical_thinking",
+      "programming",
+      "networking"
+    ],
+    "topics": [
+      "tcp_ip",
+      "control_structures",
+      "programming",
+      "switching",
+      "protocols",
+      "routing",
+      "osi_model",
+      "object_oriented",
+      "algorithms",
+      "functions",
+      "computer_networks"
+    ],
+    "tools": [
+      "git",
+      "docker",
+      "linux",
+      "python",
+      "wireshark",
+      "cisco_packet_tracer"
+    ],
+    "careers": [
+      "cybersecurity_engineer",
+      "software_engineer",
+      "network_engineer"
+    ]
+  },
+  {
+    "code": "CIFC.7.01",
+    "hours_theory": 1,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 7,
+    "year": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Applications provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "تطبيقات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.931000000+00:00",
+    "critical_path_depth": 0,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.981000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 2,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر تطبيقات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Applications",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.8.01",
+    "hours_theory": 1,
+    "level": 9,
+    "year": 5,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "is_bottleneck": false,
+    "name_ar": "مشروع تخرج 1",
+    "description_en": "This course Senior Project I provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "description": "",
+    "created_at": "2025-12-20T12:10:55.019000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 4,
+    "updated_at": "2025-12-20T12:13:13.038000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "name_en": "Senior Project I",
+    "description_ar": "يقدم هذا المقرر مشروع تخرج 1 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "teamwork",
+      "project_management"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFC.9.01",
+    "hours_theory": 1,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Senior Project II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "مشروع تخرج 2",
+    "description": "",
+    "created_at": "2025-12-20T12:10:55.132000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 4,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:13.092000000+00:00",
+    "credits": 3,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر مشروع تخرج 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Senior Project II",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "teamwork",
+      "project_management"
+    ],
+    "topics": [
+      "introduction",
+      "basics",
+      "fundamentals",
+      "foundations"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIFE.7.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 8,
+    "year": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Software Project Management provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "إدارة المشاريع البرمجيّة",
+    "description": "",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIEC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر إدارة المشاريع البرمجيّة المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Software Project Management",
+    "majors": [
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [
+      "teamwork",
+      "project_management"
+    ],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIRC.0.01",
+    "updated_at": "2025-12-20T12:13:12.074000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "level": 10,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "نظم التحكّم اللاخطي",
+    "created_at": "2025-12-20T12:10:56.816000000+00:00",
+    "category": "CICC",
+    "name_en": "Non Linear Control Systems",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.6.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand programming and algorithms fundamentals. 2. Develop problem-solving skills. 3. Master programming tools. 4. Build practical programming projects.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Programmable Logic Controller PLC introduces programming fundamentals and algorithms, enabling students to understand problem-solving using computers and develop logical and analytical thinking skills.",
+    "name_ar": "المتحكمات المنطقية القابلة للبرمجة",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.898000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.869000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم أساسيات البرمجة والخوارزميات. 2. تطوير مهارات حل المشكلات. 3. إتقان استخدام أدوات البرمجة. 4. بناء مشاريع برمجية عملية.",
+    "description_ar": "يقدم هذا المقرر المتحكمات المنطقية القابلة للبرمجة أساسيات البرمجة والخوارزميات، مما يؤهل الطالب لفهم كيفية حل المشكلات باستخدام الحاسوب وتطوير مهارات التفكير المنطقي والتحليلي.",
+    "name_en": "Programmable Logic Controller PLC",
+    "majors": [
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [
+      "algorithms",
+      "analytical_thinking",
+      "programming",
+      "control_systems"
+    ],
+    "topics": [
+      "debugging",
+      "control_structures",
+      "programming",
+      "object_oriented",
+      "algorithms",
+      "functions",
+      "automation"
+    ],
+    "tools": [
+      "git",
+      "python",
+      "docker"
+    ],
+    "careers": [
+      "control_systems_engineer",
+      "software_engineer"
+    ]
+  },
+  {
+    "code": "CIRC.6.03",
+    "updated_at": "2025-12-20T12:13:11.879000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 3,
+    "level": 6,
+    "credits": 3,
+    "name_ar": "الميكانيك النظري",
+    "created_at": "2025-12-20T12:10:56.659000000+00:00",
+    "category": "CICC",
+    "name_en": "Theoretical Mechanics",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.7.01",
+    "updated_at": "2025-12-20T12:13:11.891000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "level": 7,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "نظرية التحكم",
+    "created_at": "2025-12-20T12:10:56.668000000+00:00",
+    "category": "CICC",
+    "name_en": "Control Theory",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.7.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Mechatronics Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "النظم الميكاإلكترونية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:56.678000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.944000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر النظم الميكاإلكترونية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Mechatronics Systems",
+    "majors": [
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [
+      "robotics"
+    ],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "robotics"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "robotics_engineer"
+    ]
+  },
+  {
+    "code": "CIRC.7.03",
+    "updated_at": "2025-12-20T12:13:11.912000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 4,
+    "level": 7,
+    "credits": 3,
+    "name_ar": "الحسّاسات والتحسّس",
+    "created_at": "2025-12-20T12:10:56.687000000+00:00",
+    "category": "CICC",
+    "name_en": "Sensors and Sensing",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.7.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 8,
+    "is_bottleneck": false,
+    "description_en": "This course Mechanics and Machines provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الميكانيك والآلات",
+    "description": "",
+    "created_at": "2025-12-20T12:10:56.699000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.922000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الميكانيك والآلات المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Mechanics and Machines",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [
+      "physics"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CIRC.8.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 9,
+    "is_bottleneck": false,
+    "description_en": "This course Digital Control Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "نظم التحكّم الرقمي",
+    "description": "",
+    "created_at": "2025-12-20T12:10:56.727000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:11.954000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر نظم التحكّم الرقمي المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Digital Control Systems",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [
+      "robotics",
+      "control_systems"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced",
+      "robotics"
+    ],
+    "tools": [
+      "cad",
+      "linux",
+      "git"
+    ],
+    "careers": [
+      "robotics_engineer",
+      "control_systems_engineer"
+    ]
+  },
+  {
+    "code": "CIRC.8.02",
+    "updated_at": "2025-12-20T12:13:11.964000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "الميكانيك والآلات",
+    "created_at": "2025-12-20T12:10:56.737000000+00:00",
+    "category": "CICC",
+    "name_en": "Mechanics and Machines",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.8.03",
+    "updated_at": "2025-12-20T12:13:11.976000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "التصميم بمساعدة الحاسوب",
+    "created_at": "2025-12-20T12:10:56.745000000+00:00",
+    "category": "CICC",
+    "name_en": "Computer Aided Design CAD",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.8.04",
+    "updated_at": "2025-12-20T12:13:11.989000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 4,
+    "level": 8,
+    "credits": 3,
+    "name_ar": "النظم الميكاإلكترونية",
+    "created_at": "2025-12-20T12:10:56.754000000+00:00",
+    "category": "CICC",
+    "name_en": "Mechatronics Systems",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.9.01",
+    "updated_at": "2025-12-20T12:13:12.015000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "نظم التحكم الصناعي",
+    "created_at": "2025-12-20T12:10:56.773000000+00:00",
+    "category": "CICC",
+    "name_en": "Industrial Control Systems",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.9.02",
+    "updated_at": "2025-12-20T12:13:12.029000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "year": 5,
+    "level": 9,
+    "credits": 3,
+    "name_ar": "الروبوتية النقّالة",
+    "created_at": "2025-12-20T12:10:56.781000000+00:00",
+    "category": "CICC",
+    "name_en": "Mobile Robotics",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.9.03",
+    "updated_at": "2025-12-20T12:13:12.040000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "المتحكمات المنطقية القابلة للبرمجة",
+    "created_at": "2025-12-20T12:10:56.789000000+00:00",
+    "category": "CICC",
+    "name_en": "Programmable Logic Controller PLC",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CIRC.9.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Non Linear Control Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "نظم التحكّم اللاخطي",
+    "description": "",
+    "created_at": "2025-12-20T12:10:56.797000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:12.050000000+00:00",
+    "major": "هندسة التحكم والروبوت",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CIRC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر نظم التحكّم اللاخطي المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Non Linear Control Systems",
+    "majors": [
+      "هندسة التحكم والروبوت"
+    ],
+    "skills": [
+      "control_systems"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": [
+      "control_systems_engineer"
+    ]
+  },
+  {
+    "code": "CISC.0.01",
+    "updated_at": "2025-12-20T12:13:09.462000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 10,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "الاختراق الأخلاقي والدفاع عن الأنظمة",
+    "created_at": "2025-12-20T12:13:09.462000000+00:00",
+    "category": "CICC",
+    "name_en": "Ethical Hacking and Systems Defense",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.5.02",
+    "updated_at": "2025-12-20T12:13:09.223000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 5,
+    "year": 3,
+    "credits": 3,
+    "name_ar": "بروتوكولات الشبكات الحاسوبية",
+    "created_at": "2025-12-20T12:13:09.223000000+00:00",
+    "category": "CICC",
+    "name_en": "Computer Networks Protocols",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.6.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 7,
+    "year": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Operating Systems II provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "نظم التشغيل 2",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.262000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:09.262000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر نظم التشغيل 2 المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Operating Systems II",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "applications",
+      "specialization",
+      "advanced",
+      "operating_systems"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CISC.7.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Applied Cryptography provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "التعمية التطبيقية",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.295000000+00:00",
+    "critical_path_depth": 3,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:09.295000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر التعمية التطبيقية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Applied Cryptography",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [
+      "security",
+      "networking"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced",
+      "cryptography",
+      "intrusion_detection",
+      "switching",
+      "protocols",
+      "computer_networks",
+      "authentication",
+      "routing",
+      "osi_model",
+      "security",
+      "firewalls"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "docker",
+      "linux",
+      "wireshark",
+      "cisco_packet_tracer"
+    ],
+    "careers": [
+      "cybersecurity_engineer",
+      "network_engineer"
+    ]
+  },
+  {
+    "code": "CISC.7.02",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 9,
+    "is_bottleneck": false,
+    "description_en": "This course Real Time Systems provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "نظم الزمن الحقيقي",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.305000000+00:00",
+    "critical_path_depth": 2,
+    "hours_lab": 2,
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "updated_at": "2025-12-20T12:13:09.305000000+00:00",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر نظم الزمن الحقيقي المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Real Time Systems",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [
+      "networking",
+      "security"
+    ],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced",
+      "encryption",
+      "cryptography",
+      "intrusion_detection",
+      "authentication",
+      "firewalls",
+      "security",
+      "operating_systems"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "docker",
+      "wireshark",
+      "linux"
+    ],
+    "careers": [
+      "network_engineer",
+      "cybersecurity_engineer"
+    ]
+  },
+  {
+    "code": "CISC.7.03",
+    "updated_at": "2025-12-20T12:13:09.316000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 7,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "برمجة التطبيقات الشبكيّة",
+    "created_at": "2025-12-20T12:13:09.316000000+00:00",
+    "category": "CICC",
+    "name_en": "Programming of Network Applications",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.7.04",
+    "updated_at": "2025-12-20T12:13:09.325000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "year": 4,
+    "level": 7,
+    "credits": 3,
+    "name_ar": "أمن نظم قواعد البيانات",
+    "created_at": "2025-12-20T12:13:08.021000000+00:00",
+    "category": "CICC",
+    "name_en": "Database Systems Security",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.8.01",
+    "updated_at": "2025-12-20T12:13:09.356000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 8,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "أمن الشبكات والأمن السيبراني",
+    "created_at": "2025-12-20T12:13:09.356000000+00:00",
+    "category": "CICC",
+    "name_en": "Network and Cyber Security",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.8.02",
+    "updated_at": "2025-12-20T12:13:09.365000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 8,
+    "year": 4,
+    "credits": 3,
+    "name_ar": "أمن نظم التشغيل",
+    "created_at": "2025-12-20T12:13:09.365000000+00:00",
+    "category": "CICC",
+    "name_en": "Operating Systems Security",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.8.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand computer network architecture. 2. Master fundamental protocols. 3. Apply network security concepts. 4. Design and manage networks.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Wireless Networks covers computer networks fundamentals and protocols, preparing students for careers in network administration and cybersecurity.",
+    "name_ar": "الشبكات اللاسلكية",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.375000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:09.375000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم بنية شبكات الحاسوب. 2. إتقان البروتوكولات الأساسية. 3. تطبيق مفاهيم الأمن الشبكي. 4. تصميم وإدارة الشبكات.",
+    "description_ar": "يغطي هذا المقرر الشبكات اللاسلكية أساسيات شبكات الحاسوب والبروتوكولات، مما يؤهل الطالب للعمل في مجال إدارة الشبكات والأمن السيبراني.",
+    "name_en": "Wireless Networks",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [
+      "security",
+      "communications",
+      "networking"
+    ],
+    "topics": [
+      "tcp_ip",
+      "switching",
+      "protocols",
+      "computer_networks",
+      "routing",
+      "osi_model"
+    ],
+    "tools": [
+      "linux",
+      "wireshark",
+      "cisco_packet_tracer"
+    ],
+    "careers": [
+      "cybersecurity_engineer",
+      "communications_engineer",
+      "network_engineer"
+    ]
+  },
+  {
+    "code": "CISC.8.04",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 9,
+    "year": 5,
+    "is_bottleneck": false,
+    "description_en": "This course Compliance and Risk Management provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "إدارة المخاطر والامتثال",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.385000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:09.385000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر إدارة المخاطر والامتثال المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Compliance and Risk Management",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CISC.9.01",
+    "updated_at": "2025-12-20T12:13:09.405000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "year": 5,
+    "level": 9,
+    "credits": 3,
+    "name_ar": "نظم الزمن الحقيقي",
+    "created_at": "2025-12-20T12:13:09.405000000+00:00",
+    "category": "CICC",
+    "name_en": "Real Time Systems",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.9.02",
+    "updated_at": "2025-12-20T12:13:09.418000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "year": 5,
+    "level": 9,
+    "credits": 3,
+    "name_ar": "الشبكات اللاسلكية",
+    "created_at": "2025-12-20T12:13:09.418000000+00:00",
+    "category": "CICC",
+    "name_en": "Wireless Networks",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "CISC.9.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 5,
+    "level": 10,
+    "is_bottleneck": false,
+    "description_en": "This course Ethical Hacking and Systems Defense provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الاختراق الأخلاقي والدفاع عن الأنظمة",
+    "description": "",
+    "created_at": "2025-12-20T12:13:09.432000000+00:00",
+    "critical_path_depth": 1,
+    "hours_lab": 2,
+    "updated_at": "2025-12-20T12:13:09.432000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "credits": 3,
+    "category": "متطلب قسم إجباري (CISC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الاختراق الأخلاقي والدفاع عن الأنظمة المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Ethical Hacking and Systems Defense",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [
+      "practicals",
+      "specialization",
+      "applications",
+      "advanced"
+    ],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "CISC.9.04",
+    "updated_at": "2025-12-20T12:13:09.442000000+00:00",
+    "major": "هندسة أمن النظم والشبكات الحاسوبية",
+    "level": 9,
+    "year": 5,
+    "credits": 3,
+    "name_ar": "إدارة المخاطر والامتثال",
+    "created_at": "2025-12-20T12:13:09.442000000+00:00",
+    "category": "CICC",
+    "name_en": "Compliance and Risk Management",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [],
+    "careers": []
+  },
+  {
+    "code": "REQU.1.01",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 1,
+    "level": 2,
+    "is_bottleneck": false,
+    "description_en": "This course English Language (2) provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "اللغة الانكليزية (2)",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.250000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 0,
+    "updated_at": "2025-12-20T12:13:12.596000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 2,
+    "category": "متطلب جامعة إجباري (REQU)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر اللغة الانكليزية (2) المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "English Language (2)",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "REQU.1.03",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 2,
+    "level": 4,
+    "is_bottleneck": false,
+    "description_en": "This course Computer Skills provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "مهارات الحاسوب",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.641000000+00:00",
+    "critical_path_depth": 0,
+    "hours_lab": 2,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.806000000+00:00",
+    "credits": 3,
+    "category": "متطلب جامعة إجباري (REQU)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر مهارات الحاسوب المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Computer Skills",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  },
+  {
+    "code": "REQU.1.05",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "year": 4,
+    "level": 7,
+    "is_bottleneck": false,
+    "description_en": "This course Arabic Language provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "اللغة العربية",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.913000000+00:00",
+    "critical_path_depth": 0,
+    "hours_lab": 0,
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "updated_at": "2025-12-20T12:13:12.971000000+00:00",
+    "credits": 2,
+    "category": "متطلب جامعة إجباري (REQU)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر اللغة العربية المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "Arabic Language",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux",
+      "c"
+    ],
+    "careers": []
+  },
+  {
+    "code": "REQU.2.07",
+    "hours_theory": 2,
+    "objectives_en": "1. Understand course fundamental concepts. 2. Apply knowledge in practical contexts. 3. Develop analytical skills. 4. Prepare students for the next level.",
+    "level": 3,
+    "year": 2,
+    "is_bottleneck": false,
+    "description_en": "This course English for Engineers provides fundamental knowledge and skills in its field, contributing to building a solid foundation for students in their academic and professional journey.",
+    "name_ar": "الإنكليزية للمهندسين",
+    "description": "",
+    "created_at": "2025-12-20T12:10:54.427000000+00:00",
+    "critical_path_depth": 5,
+    "hours_lab": 0,
+    "updated_at": "2025-12-20T12:13:12.675000000+00:00",
+    "major": "هندسة الذكاء الصنعي وعلوم البيانات",
+    "credits": 2,
+    "category": "متطلب كلية إجباري (CIFC)",
+    "objectives_ar": "1. فهم المفاهيم الأساسية للمقرر. 2. تطبيق المعرفة في سياقات عملية. 3. تطوير المهارات التحليلية. 4. إعداد الطالب للمستوى التالي.",
+    "description_ar": "يقدم هذا المقرر الإنكليزية للمهندسين المعرفة والمهارات الأساسية في مجاله، مما يساهم في بناء قاعدة صلبة للطالب في مسيرته الأكاديمية والمهنية.",
+    "name_en": "English for Engineers",
+    "majors": [
+      "هندسة أمن النظم والشبكات الحاسوبية",
+      "هندسة البرمجيات ونظم المعلومات",
+      "هندسة الذكاء الصنعي وعلوم البيانات",
+      "هندسة التحكم والروبوت",
+      "هندسة الاتصالات"
+    ],
+    "skills": [],
+    "topics": [],
+    "tools": [
+      "cad",
+      "git",
+      "linux"
+    ],
+    "careers": []
+  }
+]

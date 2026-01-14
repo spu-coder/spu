@@ -1,0 +1,194 @@
+[
+  {
+    "category": null,
+    "name_en": "Artificial Intelligence & Machine Learning",
+    "description": null,
+    "name_ar": "ذكاء صنعي",
+    "name": "ai_ml",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Algorithms",
+    "description": null,
+    "name_ar": "خوارزميات",
+    "name": "algorithms",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Analytical Thinking",
+    "description": null,
+    "name_ar": "تفكير تحليلي",
+    "name": "analytical_thinking",
+    "type": "soft"
+  },
+  {
+    "category": null,
+    "name_en": "Circuit Design",
+    "description": null,
+    "name_ar": "circuit_design",
+    "name": "circuit_design",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Cloud Computing",
+    "description": null,
+    "name_ar": "cloud_computing",
+    "name": "cloud_computing",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Communication",
+    "description": null,
+    "name_ar": "communication",
+    "name": "communication",
+    "type": "soft"
+  },
+  {
+    "category": null,
+    "name_en": "Communications",
+    "description": null,
+    "name_ar": "communications",
+    "name": "communications",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Control Systems",
+    "description": null,
+    "name_ar": "control_systems",
+    "name": "control_systems",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Data Structures",
+    "description": null,
+    "name_ar": "data_structures",
+    "name": "data_structures",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Database Design",
+    "description": null,
+    "name_ar": "database_design",
+    "name": "database_design",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Embedded Systems",
+    "description": null,
+    "name_ar": "embedded_systems",
+    "name": "embedded_systems",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Mathematics",
+    "description": null,
+    "name_ar": "mathematics",
+    "name": "mathematics",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Mobile Development",
+    "description": null,
+    "name_ar": "mobile_development",
+    "name": "mobile_development",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Networking",
+    "description": null,
+    "name_ar": "شبكات",
+    "name": "networking",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Physics",
+    "description": null,
+    "name_ar": "physics",
+    "name": "physics",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Programming",
+    "description": null,
+    "name_ar": "برمجة",
+    "name": "programming",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Project Management",
+    "description": null,
+    "name_ar": "إدارة المشاريع",
+    "name": "project_management",
+    "type": "soft"
+  },
+  {
+    "category": null,
+    "name_en": "Robotics",
+    "description": null,
+    "name_ar": "robotics",
+    "name": "robotics",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Security",
+    "description": null,
+    "name_ar": "أمن",
+    "name": "security",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Signal Processing",
+    "description": null,
+    "name_ar": "signal_processing",
+    "name": "signal_processing",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Software Engineering",
+    "description": null,
+    "name_ar": "software_engineering",
+    "name": "software_engineering",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Statistics",
+    "description": null,
+    "name_ar": "statistics",
+    "name": "statistics",
+    "type": "technical"
+  },
+  {
+    "category": null,
+    "name_en": "Teamwork",
+    "description": null,
+    "name_ar": "عمل جماعي",
+    "name": "teamwork",
+    "type": "soft"
+  },
+  {
+    "category": null,
+    "name_en": "Web Development",
+    "description": null,
+    "name_ar": "web_development",
+    "name": "web_development",
+    "type": "technical"
+  }
+]

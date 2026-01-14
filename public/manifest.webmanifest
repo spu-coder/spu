@@ -1,0 +1,26 @@
+{
+  "name": "المرشد الأكاديمي الذكي - IntelliPath",
+  "short_name": "IntelliPath",
+  "description": "نظام استشارات أكاديمية ذكي لطلاب الهندسة في الجامعة السورية الخاصة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E3A8A",
+  "theme_color": "#1E3A8A",
+  "lang": "ar",
+  "scope": "/",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/logo_SPU.png",
+      "sizes": "124x120",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo_SPU.png",
+      "sizes": "124x120",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

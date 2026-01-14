@@ -1,0 +1,21 @@
+{
+  "export_timestamp": "2026-01-09T00:19:43.298660",
+  "output_directory": "C:\\Users\\tareq\\Desktop\\Syrian_Private_University\\public\\data",
+  "files_created": [
+    "knowledge_graph.json",
+    "courses.json",
+    "prerequisites.json",
+    "all_relationships.json",
+    "majors.json",
+    "skills.json",
+    "topics.json",
+    "tools.json",
+    "career_paths.json"
+  ],
+  "statistics": {
+    "total_nodes": 251,
+    "total_relationships": 1267,
+    "node_labels_count": 6,
+    "relationship_types_count": 7
+  }
+}

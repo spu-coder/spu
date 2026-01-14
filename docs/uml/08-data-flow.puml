@@ -1,0 +1,116 @@
+@startuml تدفق البيانات
+title تدفق البيانات - Data Flow\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+actor "User\nالمستخدم" as User #E3F5FD
+
+rectangle "Frontend\nالواجهة الأمامية" as Frontend #E8F5E9 {
+  [React Components] as Components
+  [React Query] as Query
+  [Zustand Stores] as Stores
+}
+
+rectangle "API Layer\nطبقة API" as API #FFF3E0 {
+  [API Client] as APIClient
+  [Endpoints] as Endpoints
+}
+
+rectangle "Supabase\nالخلفية" as Supabase #F3E5F5 {
+  [Edge Functions] as EdgeFuncs
+  [PostgreSQL] as Postgres
+  [Realtime] as Realtime
+  [Storage] as Storage
+}
+
+rectangle "External Data Sources\nمصادر البيانات الخارجية" as External #FFE0B2 {
+  [Neo4j\nGraph DB] as Neo4j
+  [Qdrant\nVector DB] as Qdrant
+  [AI Services] as AI
+}
+
+' Read Flow
+User -> Components : "1. User Action\nعمل المستخدم"
+Components -> Query : "2. Data Request\nطلب البيانات"
+Query -> APIClient : "3. API Call\nاستدعاء API"
+APIClient -> Endpoints : "4. Route Request\nتوجيه الطلب"
+Endpoints -> EdgeFuncs : "5. Call Edge Function\nاستدعاء دالة الحافة"
+EdgeFuncs -> Postgres : "6. Query Database\nاستعلام قاعدة البيانات"
+Postgres --> EdgeFuncs : "7. Return Data\nإرجاع البيانات"
+EdgeFuncs -> Neo4j : "8. Graph Query (if needed)\nاستعلام بياني (إن لزم)"
+Neo4j --> EdgeFuncs : "9. Graph Data\nالبيانات البيانية"
+EdgeFuncs -> Qdrant : "10. Vector Search (if needed)\nالبحث المتجهي (إن لزم)"
+Qdrant --> EdgeFuncs : "11. Vector Results\nنتائج المتجهات"
+EdgeFuncs -> AI : "12. AI Processing (if needed)\nمعالجة الذكاء الاصطناعي (إن لزم)"
+AI --> EdgeFuncs : "13. AI Response\nرد الذكاء الاصطناعي"
+EdgeFuncs --> Endpoints : "14. Processed Data\nالبيانات المعالجة"
+Endpoints --> APIClient : "15. Response\nالرد"
+APIClient -> Query : "16. Cache & Return\nالتخزين المؤقت والإرجاع"
+Query -> Stores : "17. Update State\nتحديث الحالة"
+Query --> Components : "18. Render Data\nعرض البيانات"
+Components --> User : "19. Display Result\nعرض النتيجة"
+
+' Write Flow
+User -> Components : "20. Submit Form\nإرسال النموذج"
+Components -> Query : "21. Mutation Request\nطلب التغيير"
+Query -> APIClient : "22. API Call\nاستدعاء API"
+APIClient -> Endpoints : "23. Route Request\nتوجيه الطلب"
+Endpoints -> EdgeFuncs : "24. Call Edge Function\nاستدعاء دالة الحافة"
+EdgeFuncs -> Postgres : "25. Insert/Update\nإدراج/تحديث"
+Postgres --> EdgeFuncs : "26. Success\nنجح"
+EdgeFuncs -> Realtime : "27. Broadcast Update\nبث التحديث"
+Realtime --> Query : "28. Realtime Update\nتحديث فوري"
+EdgeFuncs --> Endpoints : "29. Success Response\nرد النجاح"
+Endpoints --> APIClient : "30. Return Result\nإرجاع النتيجة"
+APIClient -> Query : "31. Invalidate Cache\nإبطال التخزين المؤقت"
+Query -> Components : "32. Update UI\nتحديث الواجهة"
+Components --> User : "33. Show Success\nعرض النجاح"
+
+' File Upload Flow
+User -> Components : "34. Upload File\nرفع ملف"
+Components -> APIClient : "35. Upload Request\nطلب الرفع"
+APIClient -> Storage : "36. Upload File\nرفع الملف"
+Storage --> APIClient : "37. File URL\nرابط الملف"
+APIClient -> EdgeFuncs : "38. Process File\nمعالجة الملف"
+EdgeFuncs -> Postgres : "39. Save Metadata\nحفظ البيانات الوصفية"
+Postgres --> EdgeFuncs : "40. Saved\nمحفوظ"
+EdgeFuncs -> Qdrant : "41. Generate Embeddings\nإنشاء التضمينات"
+Qdrant --> EdgeFuncs : "42. Embeddings Saved\nالتضمينات محفوظة"
+EdgeFuncs --> APIClient : "43. Processing Complete\nاكتمال المعالجة"
+APIClient --> Components : "44. File Processed\nتم معالجة الملف"
+Components --> User : "45. Show Status\nعرض الحالة"
+
+' Realtime Updates
+Realtime -> Query : "46. Subscription Update\nتحديث الاشتراك"
+Query -> Components : "47. Update Component\nتحديث المكون"
+Components --> User : "48. Live Update\nتحديث مباشر"
+
+note right of Query
+  **React Query**
+  - التخزين المؤقت التلقائي
+  - إعادة الجلب التلقائي
+  - إدارة الحالة
+  - إبطال التخزين المؤقت
+end note
+
+note right of EdgeFuncs
+  **Edge Functions**
+  - معالجة الأعمال
+  - التحقق من الصلاحيات
+  - RLS Policies
+  - معالجة متقدمة
+end note
+
+note right of Realtime
+  **Supabase Realtime**
+  - تحديثات مباشرة
+  - إشعارات فورية
+  - مزامنة البيانات
+end note
+
+@enduml

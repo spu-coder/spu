@@ -1,0 +1,265 @@
+@startuml خدمة استيراد البيانات
+title خدمة استيراد البيانات - Data Import Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Frontend - Admin" as Frontend #E3F5FD {
+  [Student Import Center] as ImportCenter
+  [Course Data Import] as CourseImportPage
+  [Academic Records Import] as RecordsImportPage
+}
+
+package "API Endpoints" as API #E8F5E9 {
+  [adminApi] as AdminAPI
+}
+
+package "Edge Functions" as EdgeFuncs #FFF3E0 {
+  
+  component "student-data-import\nاستيراد بيانات الطلاب" as StudentImport #E1F5FE {
+    
+    package "File Processing\nمعالجة الملفات" as FileProcessing #B3E5FC {
+      [parseExcelFile] as ParseExcel
+      [validateData] as ValidateData
+      [normalizeData] as NormalizeData
+      [mapColumns] as MapColumns
+    }
+    
+    package "Data Validation\nالتحقق من البيانات" as Validation #81D4FA {
+      [validateStudentID] as ValidateID
+      [validateEmail] as ValidateEmail
+      [checkDuplicates] as CheckDuplicates
+      [validateRequired] as ValidateRequired
+    }
+    
+    package "User Creation\nإنشاء المستخدمين" as UserCreation #4FC3F7 {
+      [createUsers] as CreateUsers
+      [setPasswords] as SetPasswords
+      [assignRoles] as AssignRoles
+    }
+    
+    package "Profile Creation\nإنشاء الملفات الشخصية" as ProfileCreation #29B6F6 {
+      [createProfiles] as CreateProfiles
+      [createStudentRecords] as CreateRecords
+      [linkAccounts] as LinkAccounts
+    }
+  }
+  
+  component "course-data-import\nاستيراد بيانات المقررات" as CourseImport #03A9F4 {
+    
+    package "Course Processing\nمعالجة المقررات" as CourseProcessing #0277BD {
+      [parseCourseFile] as ParseCourseFile
+      [validateCourses] as ValidateCourses
+      [extractPrerequisites] as ExtractPrereq
+      [mapCourseData] as MapCourseData
+    }
+    
+    package "Course Storage\nتخزين المقررات" as CourseStorage #01579B {
+      [saveCourses] as SaveCourses
+      [updateExisting] as UpdateExisting
+      [linkPrerequisites] as LinkPrereq
+    }
+  }
+  
+  component "import-student-records\nاستيراد السجلات الأكاديمية" as RecordsImport #00897B {
+    
+    package "Record Processing\nمعالجة السجلات" as RecordProcessing #00695C {
+      [parseRecordsFile] as ParseRecordsFile
+      [validateRecords] as ValidateRecords
+      [normalizeGrades] as NormalizeGrades
+      [processSemesters] as ProcessSemesters
+    }
+    
+    package "Record Storage\nتخزين السجلات" as RecordStorage #004D40 {
+      [saveRecords] as SaveRecords
+      [createEnrollments] as CreateEnrollments
+      [updateGPA] as UpdateGPA
+      [calculateProgress] as CalcProgress
+    }
+  }
+  
+  component "extract-course-pdf\nاستخراج بيانات المقررات من PDF" as ExtractPDF #00796B {
+    [extractPDFText] as ExtractPDFText
+    [parseSyllabus] as ParseSyllabus
+    [extractCourseInfo] as ExtractCourseInfo
+    [extractPrerequisites] as ExtractPrereqPDF
+  }
+  
+  component "link-student\nربط الطالب" as LinkStudent #00695C {
+    [findStudentByID] as FindStudent
+    [linkToUser] as LinkToUser
+    [updateProfile] as UpdateProfile
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [auth.users] as AuthUsers
+  [profiles] as Profiles
+  [students] as Students
+  [user_roles] as UserRoles
+  [courses] as Courses
+  [prerequisites] as Prerequisites
+  [student_academic_records] as AcademicRecords
+  [enrollments] as Enrollments
+}
+
+cloud "Neo4j" as Neo4j #F3E5F5 {
+  [Course Graph] as CourseGraph
+  [Prerequisites Graph] as PrereqGraph
+}
+
+' Student Import flow
+ImportCenter --> AdminAPI : "Upload Student File\nرفع ملف الطلاب"
+AdminAPI --> StudentImport : "Import Request\nطلب الاستيراد"
+
+ParseExcel --> ParseExcel : "Read Excel File\nقراءة ملف Excel"
+ParseExcel --> MapColumns : "Map Columns\nربط الأعمدة"
+MapColumns --> NormalizeData : "Normalize Data\nتوحيد البيانات"
+NormalizeData --> ValidateData : "Validate Data\nالتحقق من البيانات"
+
+ValidateData --> ValidateID : "Validate Student IDs\nالتحقق من الأرقام الجامعية"
+ValidateID --> ValidateID : "Check Format\nالتحقق من التنسيق"
+ValidateData --> ValidateEmail : "Validate Emails\nالتحقق من البريد الإلكتروني"
+ValidateEmail --> ValidateEmail : "Check Format\nالتحقق من التنسيق"
+ValidateData --> CheckDuplicates : "Check Duplicates\nالتحقق من التكرارات"
+CheckDuplicates --> DB : "Query Existing Students\nاستعلام الطلاب الموجودين"
+DB --> Students : "Query Students\nاستعلام الطلاب"
+Students --> CheckDuplicates : "Existing IDs\nالمعرفات الموجودة"
+CheckDuplicates --> CheckDuplicates : "Filter Duplicates\nتصفية التكرارات"
+ValidateData --> ValidateRequired : "Validate Required Fields\nالتحقق من الحقول المطلوبة"
+ValidateRequired --> ValidateRequired : "Check Completeness\nالتحقق من الاكتمال"
+
+ValidateData --> CreateUsers : "Create User Accounts\nإنشاء حسابات المستخدمين"
+CreateUsers --> DB : "Create Users in Auth\nإنشاء المستخدمين في المصادقة"
+DB --> AuthUsers : "Insert Users\nإدراج المستخدمين"
+AuthUsers --> CreateUsers : "Users Created\nتم إنشاء المستخدمين"
+CreateUsers --> SetPasswords : "Set Default Passwords\nتعيين كلمات مرور افتراضية"
+SetPasswords --> SetPasswords : "Generate Passwords\nإنشاء كلمات المرور"
+CreateUsers --> AssignRoles : "Assign Student Role\nتعيين دور الطالب"
+AssignRoles --> DB : "Create User Roles\nإنشاء أدوار المستخدمين"
+DB --> UserRoles : "Insert Roles\nإدراج الأدوار"
+UserRoles --> AssignRoles : "Roles Assigned\nتم تعيين الأدوار"
+
+CreateUsers --> CreateProfiles : "Create Profiles\nإنشاء الملفات الشخصية"
+CreateProfiles --> DB : "Create Profile Records\nإنشاء سجلات الملفات"
+DB --> Profiles : "Insert Profiles\nإدراج الملفات"
+Profiles --> CreateProfiles : "Profiles Created\nتم إنشاء الملفات"
+
+CreateProfiles --> CreateRecords : "Create Student Records\nإنشاء سجلات الطلاب"
+CreateRecords --> DB : "Create Student Records\nإنشاء سجلات الطلاب"
+DB --> Students : "Insert Students\nإدراج الطلاب"
+Students --> CreateRecords : "Records Created\nتم إنشاء السجلات"
+
+CreateRecords --> LinkAccounts : "Link Accounts\nربط الحسابات"
+LinkAccounts --> DB : "Link Users to Students\nربط المستخدمين بالطلاب"
+DB --> Students : "Update Links\nتحديث الروابط"
+
+' Course Import flow
+CourseImportPage --> AdminAPI : "Upload Course File\nرفع ملف المقررات"
+AdminAPI --> CourseImport : "Import Request\nطلب الاستيراد"
+
+ParseCourseFile --> ParseCourseFile : "Read Course File\nقراءة ملف المقررات"
+ParseCourseFile --> MapCourseData : "Map Course Data\nربط بيانات المقررات"
+MapCourseData --> ValidateCourses : "Validate Courses\nالتحقق من المقررات"
+ValidateCourses --> ExtractPrereq : "Extract Prerequisites\nاستخراج المتطلبات السابقة"
+ExtractPrereq --> ExtractPrereq : "Parse Prerequisite Lists\nتحليل قوائم المتطلبات"
+
+ValidateCourses --> SaveCourses : "Save Courses\nحفظ المقررات"
+SaveCourses --> DB : "Check Existing Courses\nالتحقق من المقررات الموجودة"
+DB --> Courses : "Query Courses\nاستعلام المقررات"
+Courses --> SaveCourses : "Existing Courses\nالمقررات الموجودة"
+SaveCourses --> UpdateExisting : "Update Existing\nتحديث الموجودة"
+UpdateExisting --> DB : "Update Course Data\nتحديث بيانات المقررات"
+DB --> Courses : "Update Records\nتحديث السجلات"
+SaveCourses --> SaveCourses : "Insert New Courses\nإدراج مقررات جديدة"
+SaveCourses --> DB : "Insert Courses\nإدراج المقررات"
+DB --> Courses : "Save Courses\nحفظ المقررات"
+
+ExtractPrereq --> LinkPrereq : "Link Prerequisites\nربط المتطلبات السابقة"
+LinkPrereq --> DB : "Create Prerequisite Links\nإنشاء روابط المتطلبات"
+DB --> Prerequisites : "Insert Prerequisites\nإدراج المتطلبات"
+LinkPrereq --> Neo4j : "Update Course Graph\nتحديث رسم المقررات"
+Neo4j --> CourseGraph : "Update Graph\nتحديث الرسم البياني"
+CourseGraph --> PrereqGraph : "Update Prerequisites\nتحديث المتطلبات"
+
+' Records Import flow
+RecordsImportPage --> AdminAPI : "Upload Records File\nرفع ملف السجلات"
+AdminAPI --> RecordsImport : "Import Request\nطلب الاستيراد"
+
+ParseRecordsFile --> ParseRecordsFile : "Read Records File\nقراءة ملف السجلات"
+ParseRecordsFile --> ProcessSemesters : "Process by Semester\nالمعالجة حسب الفصل"
+ProcessSemesters --> NormalizeGrades : "Normalize Grades\nتوحيد الدرجات"
+NormalizeGrades --> ValidateRecords : "Validate Records\nالتحقق من السجلات"
+ValidateRecords --> ValidateRecords : "Check Student IDs\nالتحقق من الأرقام الجامعية"
+ValidateRecords --> ValidateRecords : "Check Course Codes\nالتحقق من رموز المقررات"
+
+ValidateRecords --> SaveRecords : "Save Academic Records\nحفظ السجلات الأكاديمية"
+SaveRecords --> DB : "Insert Records\nإدراج السجلات"
+DB --> AcademicRecords : "Save Records\nحفظ السجلات"
+
+SaveRecords --> CreateEnrollments : "Create Enrollments\nإنشاء التسجيلات"
+CreateEnrollments --> DB : "Create Enrollment Records\nإنشاء سجلات التسجيل"
+DB --> Enrollments : "Insert Enrollments\nإدراج التسجيلات"
+
+CreateEnrollments --> UpdateGPA : "Update Student GPA\nتحديث معدل الطالب"
+UpdateGPA --> DB : "Calculate GPA\nحساب المعدل"
+DB --> Students : "Query Student Records\nاستعلام سجلات الطالب"
+Students --> UpdateGPA : "Student Data\nبيانات الطالب"
+UpdateGPA --> UpdateGPA : "Calculate New GPA\nحساب المعدل الجديد"
+UpdateGPA --> DB : "Update GPA\nتحديث المعدل"
+DB --> Students : "Update Student Record\nتحديث سجل الطالب"
+
+UpdateGPA --> CalcProgress : "Calculate Progress\nحساب التقدم"
+CalcProgress --> DB : "Calculate Completion %\nحساب نسبة الإنجاز"
+CalcProgress --> DB : "Update Progress\nتحديث التقدم"
+
+' Extract PDF flow
+ExtractPDF --> ExtractPDFText : "Extract Text from PDF\nاستخراج النص من PDF"
+ExtractPDFText --> ParseSyllabus : "Parse Syllabus\nتحليل المنهج"
+ParseSyllabus --> ExtractCourseInfo : "Extract Course Information\nاستخراج معلومات المقرر"
+ExtractCourseInfo --> ExtractPrereqPDF : "Extract Prerequisites\nاستخراج المتطلبات السابقة"
+ExtractPrereqPDF --> CourseImport : "Import Course Data\nاستيراد بيانات المقرر"
+
+' Link Student flow
+LinkStudent --> FindStudent : "Find Student by ID\nالبحث عن الطالب بالرقم"
+FindStudent --> DB : "Query Student\nاستعلام الطالب"
+DB --> Students : "Search by Student ID\nالبحث بالرقم الجامعي"
+Students --> FindStudent : "Student Found\nتم العثور على الطالب"
+FindStudent --> LinkToUser : "Link to User Account\nربط بحساب المستخدم"
+LinkToUser --> DB : "Link Student Record\nربط سجل الطالب"
+DB --> Students : "Update User Link\nتحديث رابط المستخدم"
+LinkToUser --> UpdateProfile : "Update Profile\nتحديث الملف الشخصي"
+UpdateProfile --> DB : "Update Profile Data\nتحديث بيانات الملف"
+DB --> Profiles : "Update Profile\nتحديث الملف"
+
+' Return results
+StudentImport --> AdminAPI : "Return Import Results\nإرجاع نتائج الاستيراد"
+CourseImport --> AdminAPI : "Return Import Results\nإرجاع نتائج الاستيراد"
+RecordsImport --> AdminAPI : "Return Import Results\nإرجاع نتائج الاستيراد"
+
+note right of StudentImport
+  **استيراد بيانات الطلاب**
+  - معالجة ملفات Excel
+  - التحقق من البيانات
+  - إنشاء الحسابات
+  - ربط الحسابات بالسجلات
+end note
+
+note right of CourseImport
+  **استيراد بيانات المقررات**
+  - استخراج المتطلبات السابقة
+  - ربط المقررات
+  - تحديث Neo4j
+end note
+
+note right of RecordsImport
+  **استيراد السجلات الأكاديمية**
+  - معالجة السجلات
+  - تحديث المعدل
+  - حساب التقدم
+end note
+
+@enduml

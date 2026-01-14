@@ -1,0 +1,189 @@
+@startuml خدمة الإرشاد المهني
+title خدمة الإرشاد المهني - Career AI Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+skinparam ArrowColor {
+  Request #2196F3
+  Response #4CAF50
+  Internal #FF9800
+}
+
+package "Frontend" as Frontend #E3F5FD {
+  [Career Page] as CareerPage
+  [MyCareerProfile] as CareerProfile
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [careerApi] as CareerAPI
+  [pathsApi] as PathsAPI
+}
+
+package "Edge Function" as EdgeFunc #FFF3E0 {
+  
+  component "career-ai\nالإرشاد المهني" as CareerAI #E1F5FE {
+    
+    package "Profile Analysis\nتحليل الملف الشخصي" as ProfileAnalysis #B3E5FC {
+      [analyzeStudentProfile] as AnalyzeProfile
+      [extractSkills] as ExtractSkills
+      [identifyInterests] as IdentifyInterests
+      [assessStrengths] as AssessStrengths
+    }
+    
+    package "Career Matching\nمطابقة المهنة" as CareerMatching #81D4FA {
+      [matchCareerPaths] as MatchPaths
+      [calculateCompatibility] as CalcCompatibility
+      [rankOpportunities] as RankOpps
+    }
+    
+    package "Path Analysis\nتحليل المسار" as PathAnalysis #4FC3F7 {
+      [analyzePath] as AnalyzePath
+      [requiredSkills] as RequiredSkills
+      [skillGaps] as SkillGaps
+      [recommendations] as Recommend
+    }
+    
+    package "AI Integration\nتكامل الذكاء الاصطناعي" as AIIntegration #29B6F6 {
+      [generateInsights] as GenerateInsights
+      [personalizedAdvice] as PersonalizedAdvice
+      [futurePlanning] as FuturePlanning
+    }
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [enrollments] as Enrollments
+  [courses] as Courses
+  [talent_ledger] as TalentLedger
+  [achievements] as Achievements
+}
+
+cloud "Neo4j" as Neo4j #F3E5F5 {
+  [career_paths] as CareerPaths
+  [skills] as Skills
+  [career_courses] as CareerCourses
+  [job_market] as JobMarket
+}
+
+cloud "AI Service" as AI #FFF9C4 {
+  [OpenAI/Anthropic] as AIProvider
+}
+
+' Frontend connections (request/response)
+CareerPage -[#2196F3]-> CareerAPI : "Get Career Profile\nالحصول على الملف المهني"
+CareerAPI -[#4CAF50]-> CareerPage : "Profile Data\nبيانات الملف"
+
+CareerPage -[#2196F3]-> CareerAPI : "Get Recommendations\nالحصول على التوصيات"
+CareerAPI -[#4CAF50]-> CareerPage : "Recommendations\nالتوصيات"
+
+CareerProfile -[#2196F3]-> CareerAPI : "Update Profile\nتحديث الملف الشخصي"
+CareerAPI -[#4CAF50]-> CareerProfile : "Updated\nمحدث"
+
+CareerPage -[#2196F3]-> PathsAPI : "Get Career Paths\nالحصول على المسارات المهنية"
+PathsAPI -[#4CAF50]-> CareerPage : "Career Paths\nالمسارات المهنية"
+
+' API to Edge Function (request/response)
+CareerAPI -[#2196F3]-> CareerAI : "Career Operations\nالعمليات المهنية"
+CareerAI -[#4CAF50]-> CareerAPI : "Results\nالنتائج"
+
+PathsAPI -[#2196F3]-> Neo4j : "Query Career Paths\nاستعلام المسارات المهنية"
+Neo4j -[#4CAF50]-> PathsAPI : "Career Paths\nالمسارات المهنية"
+
+' Profile Analysis flow (request/response)
+AnalyzeProfile -[#2196F3]-> DB : "Get Student Data\nالحصول على بيانات الطالب"
+DB -[#4CAF50]-> AnalyzeProfile : "Student Info\nمعلومات الطالب"
+
+AnalyzeProfile --> DB : "Get Enrollments\nالحصول على التسجيلات"
+DB --> AnalyzeProfile : "Enrollments\nالتسجيلات"
+
+AnalyzeProfile --> DB : "Get Talent Ledger\nالحصول على سجل المواهب"
+DB --> AnalyzeProfile : "Talent Ledger\nسجل المواهب"
+
+AnalyzeProfile --> ExtractSkills : "Extract Skills\nاستخراج المهارات"
+ExtractSkills --> DB : "Query Courses\nاستعلام المقررات"
+DB --> ExtractSkills : "Course Skills\nمهارات المقررات"
+ExtractSkills --> Neo4j : "Query Skill Graph\nاستعلام رسم المهارات"
+Neo4j --> ExtractSkills : "Skill Relationships\nعلاقات المهارات"
+ExtractSkills --> AnalyzeProfile : "Skills List\nقائمة المهارات"
+
+AnalyzeProfile --> IdentifyInterests : "Identify Interests\nتحديد الاهتمامات"
+IdentifyInterests --> DB : "Analyze Course Preferences\nتحليل تفضيلات المقررات"
+DB --> IdentifyInterests : "Course Preferences\nتفضيلات المقررات"
+IdentifyInterests --> AnalyzeProfile : "Interests\nالاهتمامات"
+
+AnalyzeProfile --> AssessStrengths : "Assess Strengths\nتقييم نقاط القوة"
+AssessStrengths --> AnalyzeProfile : "Strengths\nنقاط القوة"
+
+' Career Matching flow
+MatchPaths --> Neo4j : "Query Career Paths\nاستعلام المسارات المهنية"
+Neo4j --> MatchPaths : "Career Paths\nالمسارات المهنية"
+
+MatchPaths --> CalcCompatibility : "Calculate Compatibility\nحساب التوافق"
+CalcCompatibility --> AnalyzeProfile : "Get Student Profile\nالحصول على ملف الطالب"
+AnalyzeProfile --> CalcCompatibility : "Profile Data\nبيانات الملف"
+CalcCompatibility --> MatchPaths : "Compatibility Scores\nدرجات التوافق"
+
+MatchPaths --> RankOpps : "Rank Opportunities\nترتيب الفرص"
+RankOpps --> Neo4j : "Query Job Market\nاستعلام سوق العمل"
+Neo4j --> RankOpps : "Job Market Data\nبيانات سوق العمل"
+RankOpps --> MatchPaths : "Ranked Paths\nالمسارات المرتبة"
+
+' Path Analysis flow
+AnalyzePath --> Neo4j : "Get Career Path Details\nالحصول على تفاصيل المسار المهني"
+Neo4j --> AnalyzePath : "Path Structure\nهيكل المسار"
+
+AnalyzePath --> RequiredSkills : "Get Required Skills\nالحصول على المهارات المطلوبة"
+RequiredSkills --> Neo4j : "Query Skills Graph\nاستعلام رسم المهارات"
+Neo4j --> RequiredSkills : "Required Skills\nالمهارات المطلوبة"
+RequiredSkills --> AnalyzePath : "Skills List\nقائمة المهارات"
+
+AnalyzePath --> SkillGaps : "Identify Skill Gaps\nتحديد فجوات المهارات"
+SkillGaps --> ExtractSkills : "Get Current Skills\nالحصول على المهارات الحالية"
+ExtractSkills --> SkillGaps : "Current Skills\nالمهارات الحالية"
+SkillGaps --> RequiredSkills : "Compare with Required\nالمقارنة مع المطلوبة"
+RequiredSkills --> SkillGaps : "Gap Analysis\nتحليل الفجوات"
+SkillGaps --> AnalyzePath : "Gaps Identified\nتم تحديد الفجوات"
+
+AnalyzePath --> Recommend : "Generate Recommendations\nإنشاء التوصيات"
+Recommend --> DB : "Query Courses\nاستعلام المقررات"
+DB --> Recommend : "Available Courses\nالمقررات المتاحة"
+Recommend --> Neo4j : "Query Skill-Course Mapping\nاستعلام ربط المهارات-المقررات"
+Neo4j --> Recommend : "Course Recommendations\nتوصيات المقررات"
+Recommend --> AnalyzePath : "Recommendations\nالتوصيات"
+
+' AI Integration
+GenerateInsights --> AIProvider : "Generate Career Insights\nإنشاء رؤى مهنية"
+AIProvider --> GenerateInsights : "AI Insights\nرؤى الذكاء الاصطناعي"
+
+PersonalizedAdvice --> AIProvider : "Get Personalized Advice\nالحصول على نصائح مخصصة"
+AIProvider --> PersonalizedAdvice : "AI Advice\nنصائح الذكاء الاصطناعي"
+
+FuturePlanning --> AIProvider : "Plan Future Career\nتخطيط المستقبل المهني"
+AIProvider --> FuturePlanning : "Career Plan\nالخطة المهنية"
+
+' Return results
+CareerAI --> CareerAPI : "Return Results\nإرجاع النتائج"
+
+note right of CareerAI
+  **الإرشاد المهني**
+  - تحليل الملف الشخصي
+  - مطابقة المسارات المهنية
+  - تحديد فجوات المهارات
+  - توصيات مخصصة
+  - تخطيط المستقبل
+end note
+
+note right of Neo4j
+  **قاعدة البيانات البيانية**
+  - المسارات المهنية
+  - علاقات المهارات
+  - ربط المقررات بالمهن
+  - بيانات سوق العمل
+end note
+
+@enduml

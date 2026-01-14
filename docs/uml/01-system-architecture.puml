@@ -1,0 +1,175 @@
+@startuml نظام المعمارية العامة
+!define RECTANGLE class
+
+title معمارية النظام العامة - System Architecture\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam roundcorner 15
+skinparam shadowing true
+skinparam linetype ortho
+
+skinparam ArrowColor {
+  Request #2196F3
+  Response #4CAF50
+  Internal #FF9800
+}
+
+rectangle "Frontend Layer - طبقة الواجهة" #E3F2FD {
+  
+  rectangle "React App\nVite + TypeScript" as Frontend #BBDEFB
+    
+  rectangle "Pages - الصفحات" #90CAF9 {
+    [Dashboard] as DashboardPage
+    [Chat] as ChatPage
+    [Courses] as CoursesPage
+    [Admin] as AdminPage
+    [Career] as CareerPage
+    [Knowledge Graph] as KGPage
+  }
+  
+  rectangle "Components - المكونات" #64B5F6 {
+    [UI Components] as UI
+    [Layout Components] as Layout
+    [Chat Components] as ChatComp
+    [Admin Components] as AdminComp
+  }
+  
+  rectangle "State Management" #42A5F5 {
+    [Zustand Stores] as Stores
+    [React Query] as Query
+  }
+  
+  rectangle "API Layer - طبقة API" #2196F3 {
+    [API Client] as APIClient
+    [Endpoints] as Endpoints
+  }
+}
+
+rectangle "Backend Layer - طبقة الخلفية" #FFF3E0 {
+  [Supabase Platform] as Supabase #FFB74D
+  
+  rectangle "Authentication - المصادقة" #FFE0B2 {
+    [Auth Service] as Auth
+    [JWT Tokens] as JWT
+    [Row Level Security] as RLS
+  }
+  
+  rectangle "Database - قاعدة البيانات" #FFCC80 {
+    [PostgreSQL] as Postgres
+    database "Tables" as Tables {
+      [profiles]
+      [students]
+      [courses]
+      [enrollments]
+      [achievements]
+      [chat_conversations]
+    }
+  }
+  
+  rectangle "Edge Functions - دوال الحافة" #FFB74D {
+    [agentic-chat] as ChatFunc
+    [academic-analysis] as AnalysisFunc
+    [career-ai] as CareerFunc
+    [rag-query] as RAGFunc
+    [wellness-ai] as WellnessFunc
+    [35+ Functions] as MoreFuncs
+  }
+  
+  rectangle "Storage - التخزين" #FFA726 {
+    [File Storage] as Storage
+    [Document Storage] as DocStorage
+  }
+}
+
+rectangle "External Services - خدمات خارجية" #F3E5F5 {
+  [Neo4j\nGraph Database] as Neo4j
+  [Qdrant\nVector Database] as Qdrant
+  [AI Services\nOpenAI/Anthropic] as AI
+}
+
+' Frontend internal flow (two-way)
+Frontend <--> Pages : "Render\nعرض"
+Pages <--> DashboardPage
+Pages <--> ChatPage
+Pages <--> CoursesPage
+Pages <--> AdminPage
+
+Frontend <--> Components : "Use\nاستخدام"
+Components <--> UI
+Components <--> Layout
+Components <--> ChatComp
+Components <--> AdminComp
+
+Frontend <--> Stores : "State\nالحالة"
+Frontend <--> Query : "Data\nالبيانات"
+Query <--> APIClient : "Requests\nالطلبات"
+APIClient <--> Endpoints : "Route\nالتوجيه"
+
+' API to Backend (request/response)
+Endpoints -[#2196F3]-> Supabase : "HTTP Request\nطلب HTTP"
+Supabase -[#4CAF50]-> Endpoints : "Response\nالاستجابة"
+
+' Backend internal connections (two-way)
+Supabase <--> Auth : "Authenticate\nالمصادقة"
+Auth <--> JWT : "Generate/Validate\nإنشاء/التحقق"
+Auth <--> RLS : "Enforce\nتطبيق"
+
+Supabase <--> Postgres : "Query\nالاستعلام"
+Postgres <--> Tables : "Read/Write\nقراءة/كتابة"
+
+Supabase <--> ChatFunc : "Invoke\nاستدعاء"
+Supabase <--> AnalysisFunc : "Invoke\nاستدعاء"
+Supabase <--> CareerFunc : "Invoke\nاستدعاء"
+Supabase <--> RAGFunc : "Invoke\nاستدعاء"
+Supabase <--> WellnessFunc : "Invoke\nاستدعاء"
+Supabase <--> MoreFuncs : "Invoke\nاستدعاء"
+
+Supabase <--> Storage : "Upload/Download\nرفع/تحميل"
+Storage <--> DocStorage : "Store\nتخزين"
+
+' Edge Functions to External Services (request/response)
+ChatFunc -[#2196F3]-> AI : "LLM Request\nطلب LLM"
+AI -[#4CAF50]-> ChatFunc : "AI Response\nرد AI"
+
+RAGFunc -[#2196F3]-> Qdrant : "Vector Query\nاستعلام متجهي"
+Qdrant -[#4CAF50]-> RAGFunc : "Results\nالنتائج"
+
+AnalysisFunc -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> AnalysisFunc : "Graph Data\nالبيانات البيانية"
+
+CareerFunc -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> CareerFunc : "Career Paths\nالمسارات المهنية"
+
+MoreFuncs -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> MoreFuncs : "Results\nالنتائج"
+
+MoreFuncs -[#2196F3]-> Qdrant : "Vector Query\nاستعلام متجهي"
+Qdrant -[#4CAF50]-> MoreFuncs : "Results\nالنتائج"
+
+note right of Frontend
+  **الواجهة الأمامية**
+  - React 18 + TypeScript
+  - Vite للبناء
+  - Tailwind CSS للتصميم
+  - 29 صفحة رئيسية
+  - 50+ مكون UI
+end note
+
+note right of Supabase
+  **منصة الخلفية**
+  - PostgreSQL قاعدة البيانات
+  - Edge Functions (Deno)
+  - Authentication
+  - Storage
+  - 35+ Edge Function
+end note
+
+note right of Neo4j
+  **قواعد بيانات خارجية**
+  - Neo4j للعلاقات البيانية
+  - Qdrant للبحث المتجهي
+  - AI Services للذكاء الاصطناعي
+end note
+
+@enduml

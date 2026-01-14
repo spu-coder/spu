@@ -1,0 +1,488 @@
+[
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "advanced"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "agile"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "algorithms"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "applications"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "authentication"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "automation"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "basics"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "calculus"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "combinatorics"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "complexity_analysis"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "computer_networks"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "computer_vision"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "control_structures"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "control_theory"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "cryptography"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "data_structures"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "database_systems"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "debugging"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "deep_learning"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "derivatives"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "design_patterns"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "determinants"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "differential_equations"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "digital_signal_processing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "discrete_mathematics"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "distributions"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "dynamic_programming"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "eigenvalues"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "encryption"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "firewalls"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "foundations"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "functions"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "fundamentals"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "graph_theory"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "graphs"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "hash_tables"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "hypothesis_testing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "indexing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "integrals"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "introduction"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "intrusion_detection"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "limits"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "linear_algebra"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "logic"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "machine_learning"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "matrices"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "natural_language_processing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "neural_networks"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "normalization"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "object_oriented"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "operating_systems"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "osi_model"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "practicals"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "probability"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "programming"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "protocols"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "random_variables"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "recursion"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "relational_model"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "robotics"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "routing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "sdlc"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "searching"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "security"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "series"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "set_theory"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "software_engineering"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "sorting"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "specialization"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "sql"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "statistics"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "supervised_learning"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "switching"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "tcp_ip"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "testing"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "transactions"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "trees"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "uml"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "unsupervised_learning"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "vector_spaces"
+  },
+  {
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "wireless_communications"
+  }
+]

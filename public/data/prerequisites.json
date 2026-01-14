@@ -1,0 +1,1362 @@
+[
+  {
+    "to_code": "CIAC.6.03",
+    "from_code": "CIAC.6.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.04",
+    "from_code": "CIAC.6.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.9.03",
+    "from_code": "CIAC.6.03",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.6.03",
+    "from_code": "CIAC.7.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.9.03",
+    "from_code": "CIAC.7.01",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.0.01",
+    "from_code": "CIAC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.01",
+    "from_code": "CIAC.8.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.04",
+    "from_code": "CIAC.8.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.9.01",
+    "from_code": "CIAC.8.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.5.01",
+    "from_code": "CICC.5.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.6.02",
+    "from_code": "CICC.5.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.01",
+    "from_code": "CICC.5.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.5.02",
+    "from_code": "CICC.5.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.6.01",
+    "from_code": "CICC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.6.01",
+    "from_code": "CICC.6.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.03",
+    "from_code": "CICC.6.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.04",
+    "from_code": "CICC.6.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.6.02",
+    "from_code": "CICC.6.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.02",
+    "from_code": "CICC.6.02",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.03",
+    "from_code": "CICC.6.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.02",
+    "from_code": "CICC.6.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.01",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.8.01",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.8.03",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.8.04",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.9.03",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.9.04",
+    "from_code": "CICC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.02",
+    "from_code": "CICC.7.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.8.02",
+    "from_code": "CICC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.8.02",
+    "from_code": "CICC.8.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.9.01",
+    "from_code": "CICC.8.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.9.02",
+    "from_code": "CICC.8.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.0.01",
+    "from_code": "CICC.9.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.9.04",
+    "from_code": "CICC.9.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.5.02",
+    "from_code": "CIEC.5.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.7.02",
+    "from_code": "CIEC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.7.03",
+    "from_code": "CIEC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.04",
+    "from_code": "CIEC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.6.01",
+    "from_code": "CIEC.6.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.9.04",
+    "from_code": "CIEC.6.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.04",
+    "from_code": "CIEC.6.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.7.02",
+    "from_code": "CIEC.7.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.01",
+    "from_code": "CIEC.7.02",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.02",
+    "from_code": "CIEC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.03",
+    "from_code": "CIEC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFE.7.01",
+    "from_code": "CIEC.7.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.01",
+    "from_code": "CIEC.8.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.9.01",
+    "from_code": "CIEC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.9.02",
+    "from_code": "CIEC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.0.01",
+    "from_code": "CIEC.8.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.8.03",
+    "from_code": "CIEC.8.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.03",
+    "from_code": "CIEC.9.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.9.04",
+    "from_code": "CIEC.9.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.01",
+    "from_code": "CIFC.1.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.01",
+    "from_code": "CIFC.1.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.02",
+    "from_code": "CIFC.1.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.03",
+    "from_code": "CIFC.1.02",
+    "properties": {
+      "requirement_type": "AND (يجب تحقيق الاثنين معاً)"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.02",
+    "from_code": "CIFC.1.02",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.02",
+    "from_code": "CIFC.1.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.04",
+    "from_code": "CIFC.1.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.03",
+    "from_code": "CIFC.1.04",
+    "properties": {
+      "requirement_type": "AND (يجب تحقيق الاثنين معاً)"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.04",
+    "from_code": "CIFC.1.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.05",
+    "from_code": "CIFC.1.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.05",
+    "from_code": "CIFC.1.05",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.02",
+    "from_code": "CIFC.1.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.01",
+    "from_code": "CIFC.2.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.01",
+    "from_code": "CIFC.2.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.04",
+    "from_code": "CIFC.2.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.05",
+    "from_code": "CIFC.2.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.7.02",
+    "from_code": "CIFC.2.02",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.02",
+    "from_code": "CIFC.2.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.02",
+    "from_code": "CIFC.2.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.6.02",
+    "from_code": "CIFC.2.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.01",
+    "from_code": "CIFC.2.02",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.03",
+    "from_code": "CIFC.2.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.03",
+    "from_code": "CIFC.2.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.5.02",
+    "from_code": "CIFC.2.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.04",
+    "from_code": "CIFC.2.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.6.03",
+    "from_code": "CIFC.2.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.6.03",
+    "from_code": "CIFC.2.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.05",
+    "from_code": "CIFC.2.05",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.1.02",
+    "from_code": "CIFC.3.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.01",
+    "from_code": "CIFC.3.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.01",
+    "from_code": "CIFC.3.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.02",
+    "from_code": "CIFC.3.01",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.02",
+    "from_code": "CIFC.3.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.02",
+    "from_code": "CIFC.3.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.05",
+    "from_code": "CIFC.3.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.03",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.04",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.01",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.02",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.03",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.5.02",
+    "from_code": "CIFC.3.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.04",
+    "from_code": "CIFC.3.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.04",
+    "from_code": "CIFC.3.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.03",
+    "from_code": "CIFC.3.04",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.6.01",
+    "from_code": "CIFC.3.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.05",
+    "from_code": "CIFC.3.05",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.03",
+    "from_code": "CIFC.3.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.5.01",
+    "from_code": "CIFC.4.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.02",
+    "from_code": "CIFC.4.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.5.02",
+    "from_code": "CIFC.4.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.03",
+    "from_code": "CIFC.4.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.5.02",
+    "from_code": "CIFC.4.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.04",
+    "from_code": "CIFC.4.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.04",
+    "from_code": "CIFC.4.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.7.03",
+    "from_code": "CIFC.4.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CICC.5.01",
+    "from_code": "CIFC.4.05",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.4.05",
+    "from_code": "CIFC.4.05",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.01",
+    "from_code": "CIFC.5.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.6.01",
+    "from_code": "CIFC.5.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.6.03",
+    "from_code": "CIFC.5.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.02",
+    "from_code": "CIFC.5.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.6.02",
+    "from_code": "CIFC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.8.03",
+    "from_code": "CIFC.5.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIEC.6.02",
+    "from_code": "CIFC.5.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.03",
+    "from_code": "CIFC.5.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.6.01",
+    "from_code": "CIFC.5.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.01",
+    "from_code": "CIFC.5.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.6.03",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.8.01",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.9.02",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.9.04",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.5.04",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.02",
+    "from_code": "CIFC.5.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIAC.7.01",
+    "from_code": "CIFC.6.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.6.02",
+    "from_code": "CIFC.6.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.6.03",
+    "from_code": "CIFC.6.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.03",
+    "from_code": "CIFC.6.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.03",
+    "from_code": "CIFC.6.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.8.01",
+    "from_code": "CIFC.8.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.9.01",
+    "from_code": "CIFC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.0.01",
+    "from_code": "CIFC.9.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.9.01",
+    "from_code": "CIFC.9.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFE.7.01",
+    "from_code": "CIFE.7.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.6.02",
+    "from_code": "CIRC.6.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.9.03",
+    "from_code": "CIRC.6.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.2.02",
+    "from_code": "CIRC.6.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.01",
+    "from_code": "CIRC.6.03",
+    "properties": {
+      "requirement_type": "AND"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.02",
+    "from_code": "CIRC.7.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.8.01",
+    "from_code": "CIRC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.8.04",
+    "from_code": "CIRC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.7.04",
+    "from_code": "CIRC.7.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.8.02",
+    "from_code": "CIRC.7.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.8.01",
+    "from_code": "CIRC.8.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.9.01",
+    "from_code": "CIRC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.9.02",
+    "from_code": "CIRC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.9.04",
+    "from_code": "CIRC.8.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.0.01",
+    "from_code": "CIRC.9.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIRC.9.04",
+    "from_code": "CIRC.9.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.6.01",
+    "from_code": "CISC.6.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.02",
+    "from_code": "CISC.6.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.01",
+    "from_code": "CISC.7.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.01",
+    "from_code": "CISC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.04",
+    "from_code": "CISC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.9.03",
+    "from_code": "CISC.7.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.7.02",
+    "from_code": "CISC.7.02",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.02",
+    "from_code": "CISC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.9.01",
+    "from_code": "CISC.7.02",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.03",
+    "from_code": "CISC.8.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.9.02",
+    "from_code": "CISC.8.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.8.04",
+    "from_code": "CISC.8.04",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.9.04",
+    "from_code": "CISC.8.04",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.0.01",
+    "from_code": "CISC.9.03",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CISC.9.03",
+    "from_code": "CISC.9.03",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "REQU.1.01",
+    "from_code": "REQU.1.01",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "REQU.2.07",
+    "from_code": "REQU.1.01",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "CIFC.3.06",
+    "from_code": "REQU.2.07",
+    "properties": {
+      "requirement_type": "SINGLE"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  },
+  {
+    "to_code": "REQU.2.07",
+    "from_code": "REQU.2.07",
+    "properties": {
+      "type": "required"
+    },
+    "type": "IS_PREREQUISITE_FOR"
+  }
+]

@@ -1,0 +1,254 @@
+@startuml خدمة RAG
+title خدمة البحث المعرفي (RAG) - RAG Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Frontend" as Frontend #E3F5FD {
+  [RAG Upload Page] as RAGUploadPage
+  [Chat Page] as ChatPage
+}
+
+package "API Endpoints" as API #E8F5E9 {
+  [ragApi] as RAGAPI
+  [chatApi] as ChatAPI
+}
+
+package "Edge Functions" as EdgeFuncs #FFF3E0 {
+  
+  component "rag-upload\nرفع المستندات" as RAGUpload #E1F5FE {
+    
+    package "File Processing\nمعالجة الملفات" as FileProcessing #B3E5FC {
+      [uploadFile] as UploadFile
+      [extractText] as ExtractText
+      [chunkDocument] as ChunkDocument
+      [processImages] as ProcessImages
+      [extractTables] as ExtractTables
+    }
+    
+    package "Embedding Generation\nإنشاء التضمينات" as EmbeddingGen #81D4FA {
+      [generateEmbeddings] as GenerateEmbeddings
+      [batchEmbeddings] as BatchEmbeddings
+      [storeEmbeddings] as StoreEmbeddings
+    }
+    
+    package "Metadata Management\nإدارة البيانات الوصفية" as Metadata #4FC3F7 {
+      [saveMetadata] as SaveMetadata
+      [updateStatus] as UpdateStatus
+      [linkToStudent] as LinkToStudent
+    }
+  }
+  
+  component "generate-embeddings\nإنشاء التضمينات" as GenEmbeddings #29B6F6 {
+    [createEmbeddings] as CreateEmbeddings
+    [normalizeText] as NormalizeText
+    [vectorize] as Vectorize
+  }
+  
+  component "rag-query\nاستعلام RAG" as RAGQuery #03A9F4 {
+    
+    package "Query Processing\nمعالجة الاستعلام" as QueryProcessing #0277BD {
+      [processQuery] as ProcessQuery
+      [generateQueryEmbedding] as GenQueryEmbedding
+      [expandQuery] as ExpandQuery
+    }
+    
+    package "Vector Search\nالبحث المتجهي" as VectorSearch #01579B {
+      [searchVectors] as SearchVectors
+      [similaritySearch] as SimilaritySearch
+      [rerankResults] as RerankResults
+    }
+    
+    package "Result Formatting\nتنسيق النتائج" as ResultFormatting #004D40 {
+      [formatResults] as FormatResults
+      [addContext] as AddContext
+      [combineResults] as CombineResults
+    }
+  }
+  
+  component "hybrid-rag\nRAG الهجين" as HybridRAG #00897B {
+    
+    package "Multi-Source Search\nبحث متعدد المصادر" as MultiSource #00695C {
+      [combineSearches] as CombineSearches
+      [vectorSearch] as VectorSearchHybrid
+      [graphSearch] as GraphSearchHybrid
+      [fuseResults] as FuseResults
+    }
+    
+    package "Context Enrichment\nإثراء السياق" as ContextEnrichment #004D40 {
+      [enrichContext] as EnrichContext
+      [addGraphContext] as AddGraphContext
+      [combineContexts] as CombineContexts
+    }
+  }
+  
+  component "unified-knowledge-query\nاستعلام موحد" as UnifiedQuery #00796B {
+    [routeQuery] as RouteQuery
+    [aggregateResults] as AggregateResults
+    [rankResults] as RankResults
+  }
+  
+  component "vector-search\nالبحث المتجهي" as VectorSearchFunc #00695C {
+    [search] as Search
+    [filterByMetadata] as FilterMetadata
+    [semanticSearch] as SemanticSearch
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [rag_documents] as RAGDocuments
+  [rag_processing_queue] as ProcessingQueue
+  [students] as Students
+}
+
+cloud "External Services" as External #F3E5F5 {
+  [Qdrant\nVector DB] as Qdrant
+  [Neo4j\nGraph DB] as Neo4j
+  [OpenAI/Anthropic\nAI] as AI
+}
+
+' Upload flow
+RAGUploadPage --> RAGAPI : "Upload Document\nرفع مستند"
+RAGAPI --> RAGUpload : "Upload Request\nطلب الرفع"
+
+UploadFile --> UploadFile : "Receive File\nاستقبال الملف"
+UploadFile --> ExtractText : "Extract Text\nاستخراج النص"
+ExtractText --> ExtractText : "OCR if Needed\nOCR إذا لزم"
+ExtractText --> ChunkDocument : "Chunk Document\nتقسيم المستند"
+ChunkDocument --> ChunkDocument : "Split into Chunks\nتقسيم إلى أجزاء"
+ChunkDocument --> ProcessImages : "Process Images\nمعالجة الصور"
+ProcessImages --> ProcessImages : "Extract Image Text\nاستخراج نص الصور"
+ChunkDocument --> ExtractTables : "Extract Tables\nاستخراج الجداول"
+ExtractTables --> ExtractTables : "Parse Table Data\nتحليل بيانات الجداول"
+
+ChunkDocument --> GenerateEmbeddings : "Get Chunks\nالحصول على الأجزاء"
+GenerateEmbeddings --> GenEmbeddings : "Generate Embeddings\nإنشاء التضمينات"
+GenEmbeddings --> NormalizeText : "Normalize Text\nتوحيد النص"
+NormalizeText --> Vectorize : "Vectorize\nتحويل لمتجهات"
+Vectorize --> AI : "Call Embedding API\nاستدعاء API التضمينات"
+AI --> Vectorize : "Embeddings\nالتضمينات"
+Vectorize --> GenEmbeddings : "Vectors Created\nتم إنشاء المتجهات"
+GenEmbeddings --> BatchEmbeddings : "Batch Process\nمعالجة مجمعة"
+BatchEmbeddings --> StoreEmbeddings : "Store Embeddings\nتخزين التضمينات"
+StoreEmbeddings --> Qdrant : "Store in Vector DB\nتخزين في قاعدة البيانات المتجهية"
+Qdrant --> StoreEmbeddings : "Stored\nمحفوظ"
+StoreEmbeddings --> GenerateEmbeddings : "Embeddings Stored\nتم تخزين التضمينات"
+
+GenerateEmbeddings --> SaveMetadata : "Save Document Metadata\nحفظ البيانات الوصفية"
+SaveMetadata --> DB : "Save to Database\nحفظ في قاعدة البيانات"
+DB --> RAGDocuments : "Store Metadata\nتخزين البيانات الوصفية"
+RAGDocuments --> SaveMetadata : "Saved\nمحفوظ"
+
+SaveMetadata --> UpdateStatus : "Update Status\nتحديث الحالة"
+UpdateStatus --> DB : "Update Processing Status\nتحديث حالة المعالجة"
+UpdateStatus --> LinkToStudent : "Link to Student\nربط بالطالب"
+LinkToStudent --> DB : "Link Document\nربط المستند"
+DB --> Students : "Link to Student Record\nربط بسجل الطالب"
+
+' Query flow
+ChatPage --> ChatAPI : "Query\nاستعلام"
+ChatAPI --> UnifiedQuery : "Route Query\nتوجيه الاستعلام"
+
+UnifiedQuery --> RouteQuery : "Determine Query Type\nتحديد نوع الاستعلام"
+RouteQuery --> HybridRAG : "Hybrid Query\nاستعلام هجين"
+RouteQuery --> RAGQuery : "Vector Query\nاستعلام متجهي"
+
+' Hybrid RAG flow
+HybridRAG --> ProcessQuery : "Process Query\nمعالجة الاستعلام"
+ProcessQuery --> GenQueryEmbedding : "Generate Query Embedding\nإنشاء تضمين الاستعلام"
+GenQueryEmbedding --> AI : "Embed Query\nتضمين الاستعلام"
+AI --> GenQueryEmbedding : "Query Embedding\nتضمين الاستعلام"
+GenQueryEmbedding --> ProcessQuery : "Embedding Created\nتم إنشاء التضمين"
+
+HybridRAG --> VectorSearchHybrid : "Vector Search\nالبحث المتجهي"
+VectorSearchHybrid --> VectorSearchFunc : "Search Vectors\nبحث المتجهات"
+VectorSearchFunc --> Qdrant : "Query Vector DB\nاستعلام قاعدة البيانات المتجهية"
+Qdrant --> VectorSearchFunc : "Similar Vectors\nمتجهات مشابهة"
+VectorSearchFunc --> SemanticSearch : "Semantic Search\nبحث دلالي"
+SemanticSearch --> VectorSearchFunc : "Results\nالنتائج"
+VectorSearchFunc --> VectorSearchHybrid : "Vector Results\nنتائج المتجهات"
+
+HybridRAG --> GraphSearchHybrid : "Graph Search\nالبحث البياني"
+GraphSearchHybrid --> Neo4j : "Query Graph DB\nاستعلام قاعدة البيانات البيانية"
+Neo4j --> GraphSearchHybrid : "Graph Results\nالنتائج البيانية"
+
+HybridRAG --> CombineSearches : "Combine Results\nدمج النتائج"
+CombineSearches --> VectorSearchHybrid : "Get Vector Results\nالحصول على نتائج المتجهات"
+VectorSearchHybrid --> CombineSearches : "Vector Results\nنتائج المتجهات"
+CombineSearches --> GraphSearchHybrid : "Get Graph Results\nالحصول على النتائج البيانية"
+GraphSearchHybrid --> CombineSearches : "Graph Results\nالنتائج البيانية"
+CombineSearches --> FuseResults : "Fuse Results\nدمج النتائج"
+FuseResults --> FuseResults : "Rank and Combine\nترتيب ودمج"
+
+FuseResults --> EnrichContext : "Enrich Context\nإثراء السياق"
+EnrichContext --> AddGraphContext : "Add Graph Context\nإضافة السياق البياني"
+AddGraphContext --> Neo4j : "Get Related Nodes\nالحصول على العقد ذات الصلة"
+Neo4j --> AddGraphContext : "Related Data\nالبيانات ذات الصلة"
+AddGraphContext --> EnrichContext : "Graph Context Added\nتم إضافة السياق البياني"
+EnrichContext --> CombineContexts : "Combine Contexts\nدمج السياقات"
+CombineContexts --> HybridRAG : "Enriched Results\nالنتائج المثراة"
+
+' RAG Query flow
+RAGQuery --> ProcessQuery : "Process Query\nمعالجة الاستعلام"
+ProcessQuery --> GenQueryEmbedding : "Generate Embedding\nإنشاء التضمين"
+GenQueryEmbedding --> AI : "Embed Query\nتضمين الاستعلام"
+AI --> GenQueryEmbedding : "Embedding\nالتضمين"
+GenQueryEmbedding --> ProcessQuery : "Embedding Ready\nالتضمين جاهز"
+
+RAGQuery --> SearchVectors : "Search Vectors\nبحث المتجهات"
+SearchVectors --> Qdrant : "Query Vector DB\nاستعلام قاعدة البيانات المتجهية"
+Qdrant --> SearchVectors : "Candidate Results\nالنتائج المرشحة"
+
+SearchVectors --> SimilaritySearch : "Calculate Similarity\nحساب التشابه"
+SimilaritySearch --> SimilaritySearch : "Score Results\nتقييم النتائج"
+SimilaritySearch --> RerankResults : "Rerank\nإعادة الترتيب"
+RerankResults --> RerankResults : "Top Results\nأفضل النتائج"
+
+RerankResults --> FormatResults : "Format Results\nتنسيق النتائج"
+FormatResults --> AddContext : "Add Context\nإضافة السياق"
+AddContext --> DB : "Get Document Context\nالحصول على سياق المستند"
+DB --> RAGDocuments : "Query Documents\nاستعلام المستندات"
+RAGDocuments --> AddContext : "Document Context\nسياق المستند"
+AddContext --> FormatResults : "Context Added\nتم إضافة السياق"
+FormatResults --> CombineResults : "Combine Results\nدمج النتائج"
+CombineResults --> RAGQuery : "Formatted Results\nالنتائج المنسقة"
+
+' Return results
+HybridRAG --> UnifiedQuery : "Hybrid Results\nالنتائج الهجينة"
+RAGQuery --> UnifiedQuery : "Vector Results\nالنتائج المتجهية"
+UnifiedQuery --> AggregateResults : "Aggregate Results\nتجميع النتائج"
+AggregateResults --> RankResults : "Rank Results\nترتيب النتائج"
+RankResults --> UnifiedQuery : "Final Results\nالنتائج النهائية"
+UnifiedQuery --> ChatAPI : "Return Results\nإرجاع النتائج"
+ChatAPI --> ChatPage : "Display Results\nعرض النتائج"
+
+note right of RAGUpload
+  **رفع المستندات**
+  - استخراج النص
+  - تقسيم المستند
+  - معالجة الصور والجداول
+  - إنشاء التضمينات
+  - التخزين في Qdrant
+end note
+
+note right of HybridRAG
+  **RAG الهجين**
+  - بحث متجهي (Vector)
+  - بحث بياني (Graph)
+  - دمج النتائج
+  - إثراء السياق
+  - ترتيب ذكي
+end note
+
+note right of Qdrant
+  **قاعدة البيانات المتجهية**
+  - تخزين التضمينات
+  - بحث دلالي
+  - تشابه المتجهات
+  - فلترة بالبيانات الوصفية
+end note
+
+@enduml

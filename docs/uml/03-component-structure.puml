@@ -1,0 +1,215 @@
+@startuml هيكل المكونات
+title هيكل المكونات والواجهة - Component Structure\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+package "App.tsx\nالتطبيق الرئيسي" #E1F5FE {
+  [App] as AppRoot
+}
+
+package "Providers - المزودات" #B3E5FC {
+  [QueryClientProvider] as QueryProvider
+  [ThemeProvider] as ThemeProv
+  [AuthProvider] as AuthProv
+  [TooltipProvider] as TooltipProv
+}
+
+package "Pages - الصفحات (29 صفحة)" #81D4FA {
+  
+  package "Student Pages\nصفحات الطلاب" #4FC3F7 {
+    [Dashboard] as DashboardPage
+    [Chat] as ChatPage
+    [Courses] as CoursesPage
+    [AcademicRecord] as AcademicRecordPage
+    [Achievements] as AchievementsPage
+    [Career] as CareerPage
+    [KnowledgeGraph] as KGPage
+    [Profile] as ProfilePage
+    [Settings] as SettingsPage
+    [LearningStyle] as LearningStylePage
+    [PeerMatching] as PeerMatchingPage
+    [Deadlines] as DeadlinesPage
+    [TalentLedger] as TalentLedgerPage
+    [WellnessCheck] as WellnessPage
+    [SkillsExplorer] as SkillsPage
+  }
+  
+  package "Advisor Pages\nصفحات المرشدين" #29B6F6 {
+    [AdvisorDashboard] as AdvisorPage
+    [ChatAnalytics] as ChatAnalyticsPage
+  }
+  
+  package "Admin Pages\nصفحات المسؤولين" #03A9F4 {
+    [Admin] as AdminPage
+    [SyncManagement] as SyncPage
+    [Analytics] as AnalyticsPage
+  }
+  
+  package "Shared Pages\nصفحات مشتركة" #0277BD {
+    [Auth] as AuthPage
+    [Index] as IndexPage
+    [About] as AboutPage
+    [NotFound] as NotFoundPage
+  }
+}
+
+package "Layout Components\nمكونات التخطيط" #FFF9C4 {
+  [MainLayout] as MainLayout
+  [AppSidebar] as Sidebar
+  [Navbar] as Navbar
+  [MobileNavigation] as MobileNav
+}
+
+package "Feature Components\nمكونات الميزات" #FFECB3 {
+  
+  package "Chat Components\nمكونات الدردشة" #FFE082 {
+    [ChatInput] as ChatInput
+    [ChatMessage] as ChatMessage
+    [ChatSidebar] as ChatSidebar
+    [SuggestedQuestions] as SuggestedQ
+    [ThinkingProcess] as Thinking
+    [TypingIndicator] as Typing
+  }
+  
+  package "Dashboard Components\nمكونات لوحة التحكم" #FFD54F {
+    [StudentDashboard] as StudentDash
+    [ExportReportButton] as ExportBtn
+  }
+  
+  package "Admin Components\nمكونات الإدارة" #FFC107 {
+    [StudentDataImport] as StudentImport
+    [CourseDataImport] as CourseImport
+    [Neo4jDataSync] as Neo4jSync
+    [RAGDocumentUpload] as RAGUpload
+    [AchievementsManagement] as AchieveMgmt
+  }
+  
+  package "Career Components\nمكونات المهنة" #FFB300 {
+    [MyCareerProfile] as CareerProfile
+  }
+}
+
+package "UI Components\nمكونات الواجهة (50+)" #F3E5F5 {
+  [Button] as Button
+  [Card] as Card
+  [Dialog] as Dialog
+  [Form] as Form
+  [Input] as Input
+  [Select] as Select
+  [Table] as Table
+  [Toast] as Toast
+  [50+ More UI Components] as MoreUI
+}
+
+package "Stores - إدارة الحالة" #E8F5E9 {
+  [authStore] as AuthStore
+  [languageStore] as LangStore
+  [themeStore] as ThemeStore
+}
+
+package "Hooks - الخطافات (50+)" #C8E6C9 {
+  [useAuth] as UseAuth
+  [useChat] as UseChat
+  [useCourses] as UseCourses
+  [useAchievements] as UseAchieve
+  [50+ More Hooks] as MoreHooks
+}
+
+package "API Layer\nطبقة API" #FFCDD2 {
+  [API Client] as APIClient
+  [Endpoints] as Endpoints
+}
+
+' App structure
+AppRoot --> QueryProvider
+QueryProvider --> TooltipProv
+TooltipProv --> ThemeProv
+ThemeProv --> AuthProv
+AuthProv --> MainLayout
+
+' Layout structure
+MainLayout --> Sidebar
+MainLayout --> Navbar
+MainLayout --> MobileNav
+MainLayout --> Pages
+
+' Pages connections
+Pages --> DashboardPage
+Pages --> ChatPage
+Pages --> CoursesPage
+Pages --> AdminPage
+Pages --> OtherPages : "... 25 more pages"
+
+' Component usage
+ChatPage --> ChatInput
+ChatPage --> ChatMessage
+ChatPage --> ChatSidebar
+ChatPage --> SuggestedQ
+
+DashboardPage --> StudentDash
+DashboardPage --> ExportBtn
+
+AdminPage --> StudentImport
+AdminPage --> CourseImport
+AdminPage --> Neo4jSync
+
+' UI Components usage
+Pages --> UI
+ChatInput --> Input
+ChatInput --> Button
+ChatMessage --> Card
+StudentDash --> Card
+StudentDash --> Table
+
+' State management
+Pages --> Hooks
+Hooks --> UseAuth
+Hooks --> UseChat
+Hooks --> UseCourses
+UseAuth --> AuthStore
+UseChat --> LangStore
+MoreHooks --> ThemeStore
+
+' API connections
+Hooks --> APIClient
+APIClient --> Endpoints
+
+note right of AppRoot
+  **التطبيق الرئيسي**
+  - QueryClientProvider
+  - ThemeProvider
+  - AuthProvider
+  - Router setup
+end note
+
+note right of Pages
+  **29 صفحة رئيسية**
+  - صفحات الطلاب (15)
+  - صفحات المرشدين (2)
+  - صفحات المسؤولين (3)
+  - صفحات مشتركة (4)
+end note
+
+note right of UI
+  **50+ مكون UI**
+  من مكتبة shadcn/ui
+  - Button, Card, Dialog
+  - Form, Input, Select
+  - Table, Toast, etc.
+end note
+
+note right of Hooks
+  **50+ React Hook**
+  - useAuth
+  - useChat
+  - useCourses
+  - useAchievements
+  - ... وأكثر
+end note
+
+@enduml

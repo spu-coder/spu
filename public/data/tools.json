@@ -1,0 +1,142 @@
+[
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "arduino"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "c"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "cad"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "cisco_packet_tracer"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "docker"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "git"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "javascript"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "jupyter"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "kubernetes"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "latex"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "linux"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "mathematica"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "matlab"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "mongodb"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "mysql"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "python"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "raspberry_pi"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "sql"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "tensorflow"
+  },
+  {
+    "category": null,
+    "name_en": null,
+    "description": null,
+    "name_ar": null,
+    "name": "wireshark"
+  }
+]

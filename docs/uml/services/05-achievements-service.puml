@@ -1,0 +1,194 @@
+@startuml خدمة الإنجازات
+title خدمة الإنجازات - Achievements Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Frontend" as Frontend #E3F5FD {
+  [Achievements Page] as AchievementsPage
+  [Dashboard] as Dashboard
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [gamificationApi] as GamificationAPI
+}
+
+package "Edge Functions" as EdgeFuncs #FFF3E0 {
+  
+  component "check-achievements\nالتحقق من الإنجازات" as CheckAchievements #E1F5FE {
+    
+    package "Achievement Checker\nمحقق الإنجازات" as AchievementChecker #B3E5FC {
+      [checkAllAchievements] as CheckAll
+      [checkCategory] as CheckCategory
+      [evaluateConditions] as EvaluateConditions
+      [validateUnlock] as ValidateUnlock
+    }
+    
+    package "Condition Evaluators\nمقيمات الشروط" as Evaluators #81D4FA {
+      [checkLoginStreak] as CheckStreak
+      [checkGPAMilestone] as CheckGPA
+      [checkCoursesCompleted] as CheckCourses
+      [checkChatUsage] as CheckChat
+      [checkProfileCompletion] as CheckProfile
+      [checkDaysActive] as CheckDaysActive
+      [checkCreditsEarned] as CheckCredits
+    }
+    
+    package "Reward System\nنظام المكافآت" as RewardSystem #4FC3F7 {
+      [awardXP] as AwardXP
+      [unlockAchievement] as UnlockAchievement
+      [updateLevel] as UpdateLevel
+      [sendNotification] as SendNotification
+    }
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [achievements] as Achievements
+  [student_achievements] as StudentAchievements
+  [enrollments] as Enrollments
+  [chat_conversations] as Conversations
+  [profiles] as Profiles
+}
+
+' Frontend connections
+AchievementsPage --> GamificationAPI : "Get Achievements\nالحصول على الإنجازات"
+AchievementsPage --> GamificationAPI : "Get Student Progress\nالحصول على تقدم الطالب"
+Dashboard --> GamificationAPI : "Check New Achievements\nالتحقق من الإنجازات الجديدة"
+
+' API to Edge Function
+GamificationAPI --> CheckAchievements : "Check Achievements\nالتحقق من الإنجازات"
+
+' Main check flow
+CheckAll --> DB : "Get All Achievements\nالحصول على كل الإنجازات"
+DB --> Achievements : "Query Achievements\nاستعلام الإنجازات"
+Achievements --> CheckAll : "Achievement List\nقائمة الإنجازات"
+
+CheckAll --> DB : "Get Student Achievements\nالحصول على إنجازات الطالب"
+DB --> StudentAchievements : "Query Student Achievements\nاستعلام إنجازات الطالب"
+StudentAchievements --> CheckAll : "Unlocked Achievements\nالإنجازات المُفتوحة"
+
+CheckAll --> CheckAll : "Filter Unlocked\nتصفية المُفتوحة"
+CheckAll --> CheckCategory : "Check by Category\nالتحقق حسب الفئة"
+
+' Category checking
+CheckCategory --> EvaluateConditions : "Evaluate Conditions\nتقييم الشروط"
+EvaluateConditions --> CheckStreak : "Check Login Streak\nالتحقق من سلسلة تسجيلات الدخول"
+EvaluateConditions --> CheckGPA : "Check GPA Milestone\nالتحقق من معلم المعدل"
+EvaluateConditions --> CheckCourses : "Check Courses Completed\nالتحقق من المقررات المنجزة"
+EvaluateConditions --> CheckChat : "Check Chat Usage\nالتحقق من استخدام الدردشة"
+EvaluateConditions --> CheckProfile : "Check Profile Completion\nالتحقق من اكتمال الملف"
+EvaluateConditions --> CheckDaysActive : "Check Days Active\nالتحقق من الأيام النشطة"
+EvaluateConditions --> CheckCredits : "Check Credits Earned\nالتحقق من الساعات المكتسبة"
+
+' Streak checking
+CheckStreak --> DB : "Get Student Data\nالحصول على بيانات الطالب"
+DB --> Students : "Query Students\nاستعلام الطلاب"
+Students --> CheckStreak : "Student Data\nبيانات الطالب"
+CheckStreak --> CheckStreak : "Calculate Streak\nحساب السلسلة"
+CheckStreak --> EvaluateConditions : "Streak Result\nنتيجة السلسلة"
+
+' GPA checking
+CheckGPA --> DB : "Get Student GPA\nالحصول على معدل الطالب"
+DB --> Students : "Query GPA\nاستعلام المعدل"
+Students --> CheckGPA : "GPA Value\nقيمة المعدل"
+CheckGPA --> CheckGPA : "Check Milestone\nالتحقق من المعلم"
+CheckGPA --> EvaluateConditions : "GPA Result\nنتيجة المعدل"
+
+' Courses checking
+CheckCourses --> DB : "Get Completed Courses\nالحصول على المقررات المنجزة"
+DB --> Enrollments : "Query Enrollments\nاستعلام التسجيلات"
+Enrollments --> CheckCourses : "Enrollments Data\nبيانات التسجيلات"
+CheckCourses --> CheckCourses : "Count Completed\nعدد المنجزة"
+CheckCourses --> EvaluateConditions : "Courses Result\nنتيجة المقررات"
+
+' Chat checking
+CheckChat --> DB : "Get Chat Usage\nالحصول على استخدام الدردشة"
+DB --> Conversations : "Query Conversations\nاستعلام المحادثات"
+Conversations --> CheckChat : "Conversations Count\nعدد المحادثات"
+CheckChat --> CheckChat : "Count Messages\nعدد الرسائل"
+CheckChat --> EvaluateConditions : "Chat Result\nنتيجة الدردشة"
+
+' Profile checking
+CheckProfile --> DB : "Get Profile Data\nالحصول على بيانات الملف"
+DB --> Profiles : "Query Profile\nاستعلام الملف"
+Profiles --> CheckProfile : "Profile Data\nبيانات الملف"
+CheckProfile --> CheckProfile : "Check Completion\nالتحقق من الاكتمال"
+CheckProfile --> EvaluateConditions : "Profile Result\nنتيجة الملف"
+
+' Days active checking
+CheckDaysActive --> DB : "Get Activity Data\nالحصول على بيانات النشاط"
+DB --> Students : "Query Activity\nاستعلام النشاط"
+Students --> CheckDaysActive : "Activity Data\nبيانات النشاط"
+CheckDaysActive --> CheckDaysActive : "Calculate Active Days\nحساب الأيام النشطة"
+CheckDaysActive --> EvaluateConditions : "Days Active Result\nنتيجة الأيام النشطة"
+
+' Credits checking
+CheckCredits --> DB : "Get Credits Data\nالحصول على بيانات الساعات"
+DB --> Enrollments : "Query Credits\nاستعلام الساعات"
+Enrollments --> CheckCredits : "Credits Data\nبيانات الساعات"
+CheckCredits --> CheckCredits : "Sum Credits\nجمع الساعات"
+CheckCredits --> EvaluateConditions : "Credits Result\nنتيجة الساعات"
+
+' Condition evaluation
+EvaluateConditions --> EvaluateConditions : "Evaluate All Conditions\nتقييم كل الشروط"
+EvaluateConditions --> ValidateUnlock : "Conditions Met\nتم استيفاء الشروط"
+
+' Validation and unlocking
+ValidateUnlock --> DB : "Check if Already Unlocked\nالتحقق إذا كان مُفتوحاً بالفعل"
+DB --> StudentAchievements : "Query Achievement\nاستعلام الإنجاز"
+StudentAchievements --> ValidateUnlock : "Unlock Status\nحالة الفتح"
+
+ValidateUnlock --> UnlockAchievement : "Unlock Achievement\nفتح الإنجاز"
+UnlockAchievement --> DB : "Insert Achievement Record\nإدراج سجل الإنجاز"
+DB --> StudentAchievements : "Save Achievement\nحفظ الإنجاز"
+StudentAchievements --> UnlockAchievement : "Saved\nمحفوظ"
+
+UnlockAchievement --> AwardXP : "Award XP Points\nمنح نقاط XP"
+AwardXP --> DB : "Get Achievement XP\nالحصول على نقاط XP للإنجاز"
+DB --> Achievements : "Query Achievement\nاستعلام الإنجاز"
+Achievements --> AwardXP : "XP Reward\nمكافأة XP"
+
+AwardXP --> DB : "Update Student XP\nتحديث نقاط XP للطالب"
+DB --> Students : "Update XP\nتحديث XP"
+Students --> AwardXP : "Updated\nمحدث"
+
+AwardXP --> UpdateLevel : "Check Level Up\nالتحقق من الصعود للمستوى"
+UpdateLevel --> DB : "Get Current Level\nالحصول على المستوى الحالي"
+DB --> Students : "Query Level\nاستعلام المستوى"
+Students --> UpdateLevel : "Current Level\nالمستوى الحالي"
+UpdateLevel --> UpdateLevel : "Calculate New Level\nحساب المستوى الجديد"
+UpdateLevel --> DB : "Update Level if Needed\nتحديث المستوى إذا لزم"
+DB --> Students : "Update Level\nتحديث المستوى"
+
+UnlockAchievement --> SendNotification : "Send Notification\nإرسال إشعار"
+SendNotification --> SendNotification : "Send Achievement Notification\nإرسال إشعار الإنجاز"
+
+' Return results
+CheckAchievements --> GamificationAPI : "Return Results\nإرجاع النتائج"
+
+note right of CheckAchievements
+  **خدمة الإنجازات**
+  - فحص تلقائي للشروط
+  - فتح الإنجازات عند الاستيفاء
+  - منح نقاط XP
+  - تحديث المستويات
+  - إرسال إشعارات
+end note
+
+note right of Evaluators
+  **مقيمات الشروط**
+  - سلسلة تسجيلات الدخول
+  - معالم المعدل
+  - المقررات المنجزة
+  - استخدام الدردشة
+  - اكتمال الملف الشخصي
+  - الأيام النشطة
+  - الساعات المكتسبة
+end note
+
+@enduml

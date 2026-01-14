@@ -1,0 +1,185 @@
+@startuml خدمة التحليل الأكاديمي
+title خدمة التحليل الأكاديمي - Academic Analysis Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+skinparam ArrowColor {
+  Request #2196F3
+  Response #4CAF50
+  Internal #FF9800
+}
+
+package "Frontend" as Frontend #E3F5FD {
+  [Academic Tools Page] as ToolsPage
+  [Dashboard] as Dashboard
+  [Academic Record] as AcademicRecord
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [academicApi] as AcademicAPI
+}
+
+package "Edge Function" as EdgeFunc #FFF3E0 {
+  
+  component "academic-analysis\nالتحليل الأكاديمي" as AcademicAnalysis #E1F5FE {
+    
+    package "GPA Calculation\nحساب المعدل" as GPACalc #B3E5FC {
+      [calculateGPA] as CalcGPA
+      [convertGrade] as ConvertGrade
+      [weightedAverage] as WeightedAvg
+    }
+    
+    package "Plan Analysis\nتحليل الخطة" as PlanAnalysis #81D4FA {
+      [analyzePlan] as AnalyzePlan
+      [calculateProgress] as CalcProgress
+      [checkPrerequisites] as CheckPrereq
+      [estimateCompletion] as EstimateComplete
+    }
+    
+    package "Simulation\nالمحاكاة" as Simulation #4FC3F7 {
+      [simulateDrop] as SimDrop
+      [simulateRetake] as SimRetake
+      [projectGrades] as ProjectGrades
+      [riskAssessment] as RiskAssess
+    }
+    
+    package "Critical Path\nالمسار الحرج" as CriticalPath #29B6F6 {
+      [findCriticalPath] as FindPath
+      [analyzeDependencies] as AnalyzeDeps
+      [optimizeSchedule] as OptimizeSchedule
+    }
+    
+    package "Data Processing\nمعالجة البيانات" as DataProc #03A9F4 {
+      [fetchStudentData] as FetchData
+      [processRecords] as ProcessRecords
+      [normalizeGrades] as NormalizeGrades
+    }
+  }
+  
+  component "simulator-ai\nمحاكي AI" as SimulatorAI #0277BD {
+    [Scenario Generator] as ScenarioGen
+    [Impact Analyzer] as ImpactAnalyzer
+    [Recommendation Engine] as Recommendation
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [student_academic_records] as Records
+  [enrollments] as Enrollments
+  [courses] as Courses
+}
+
+cloud "Neo4j" as Neo4j #F3E5F5 {
+  [Course Graph] as CourseGraph
+  [Prerequisites] as Prereq
+}
+
+' Frontend connections (request/response)
+ToolsPage -[#2196F3]-> AcademicAPI : "Calculate GPA\nحساب المعدل"
+AcademicAPI -[#4CAF50]-> ToolsPage : "GPA Result\nنتيجة المعدل"
+
+ToolsPage -[#2196F3]-> AcademicAPI : "Analyze Plan\nتحليل الخطة"
+AcademicAPI -[#4CAF50]-> ToolsPage : "Analysis Result\nنتيجة التحليل"
+
+ToolsPage -[#2196F3]-> AcademicAPI : "Simulate Scenarios\nمحاكاة السيناريوهات"
+AcademicAPI -[#4CAF50]-> ToolsPage : "Simulation Results\nنتائج المحاكاة"
+
+Dashboard -[#2196F3]-> AcademicAPI : "Get Progress\nالحصول على التقدم"
+AcademicAPI -[#4CAF50]-> Dashboard : "Progress Data\nبيانات التقدم"
+
+AcademicRecord -[#2196F3]-> AcademicAPI : "Load Records\nتحميل السجلات"
+AcademicAPI -[#4CAF50]-> AcademicRecord : "Records Data\nبيانات السجلات"
+
+' API to Edge Functions (request/response)
+AcademicAPI -[#2196F3]-> AcademicAnalysis : "Academic Operations\nالعمليات الأكاديمية"
+AcademicAnalysis -[#4CAF50]-> AcademicAPI : "Results\nالنتائج"
+
+AcademicAPI -[#2196F3]-> SimulatorAI : "AI Simulation\nمحاكاة AI"
+SimulatorAI -[#4CAF50]-> AcademicAPI : "AI Results\nنتائج AI"
+
+' GPA Calculation flow (two-way)
+CalcGPA -[#2196F3]-> FetchData : "Get Student Data\nالحصول على بيانات الطالب"
+FetchData -[#2196F3]-> DB : "Query Students\nاستعلام الطلاب"
+DB -[#4CAF50]-> FetchData : "Student Data\nبيانات الطالب"
+FetchData -[#4CAF50]-> CalcGPA : "Data Retrieved\nتم استرجاع البيانات"
+
+CalcGPA -[#2196F3]-> FetchData : "Get Academic Records\nالحصول على السجلات"
+FetchData -[#2196F3]-> DB : "Query Records\nاستعلام السجلات"
+DB -[#4CAF50]-> FetchData : "Records\nالسجلات"
+FetchData -[#4CAF50]-> CalcGPA : "Records Retrieved\nتم استرجاع السجلات"
+
+CalcGPA -[#FF9800]-> ProcessRecords : "Process Records\nمعالجة السجلات"
+ProcessRecords -[#FF9800]-> NormalizeGrades : "Normalize Grades\nتوحيد الدرجات"
+NormalizeGrades -[#FF9800]-> ConvertGrade : "Convert to Points\nتحويل للنقاط"
+ConvertGrade -[#FF9800]-> WeightedAvg : "Calculate Average\nحساب المتوسط"
+WeightedAvg -[#FF9800]-> CalcGPA : "GPA Calculated\nتم حساب المعدل"
+
+' Plan Analysis flow
+AnalyzePlan --> FetchData : "Get Student Plan\nالحصول على خطة الطالب"
+FetchData --> DB : "Query Enrollments\nاستعلام التسجيلات"
+DB --> FetchData : "Enrollments\nالتسجيلات"
+FetchData --> AnalyzePlan : "Plan Data\nبيانات الخطة"
+
+AnalyzePlan --> CalcProgress : "Calculate Progress\nحساب التقدم"
+CalcProgress --> AnalyzePlan : "Progress %\nنسبة التقدم"
+
+AnalyzePlan --> CheckPrereq : "Check Prerequisites\nالتحقق من المتطلبات"
+CheckPrereq --> Neo4j : "Query Prerequisites\nاستعلام المتطلبات"
+Neo4j --> CheckPrereq : "Prerequisite Graph\nالرسم البياني للمتطلبات"
+CheckPrereq --> AnalyzePlan : "Prerequisites Status\nحالة المتطلبات"
+
+AnalyzePlan --> EstimateComplete : "Estimate Completion\nتقدير الإنجاز"
+EstimateComplete --> AnalyzePlan : "Completion Estimate\nتقدير الإنجاز"
+
+' Simulation flow
+SimDrop --> FetchData : "Get Current Status\nالحصول على الحالة الحالية"
+SimDrop --> ImpactAnalyzer : "Analyze Drop Impact\nتحليل تأثير الانسحاب"
+ImpactAnalyzer --> SimDrop : "Impact Analysis\nتحليل التأثير"
+
+SimRetake --> FetchData : "Get Course History\nالحصول على تاريخ المقرر"
+SimRetake --> ImpactAnalyzer : "Analyze Retake Impact\nتحليل تأثير إعادة المقرر"
+ImpactAnalyzer --> SimRetake : "Impact Analysis\nتحليل التأثير"
+
+ProjectGrades --> ScenarioGen : "Generate Scenarios\nإنشاء السيناريوهات"
+ScenarioGen --> ImpactAnalyzer : "Analyze Each Scenario\nتحليل كل سيناريو"
+ImpactAnalyzer --> Recommendation : "Generate Recommendations\nإنشاء التوصيات"
+Recommendation --> ProjectGrades : "Recommendations\nالتوصيات"
+
+RiskAssess --> FetchData : "Get Risk Factors\nالحصول على عوامل الخطر"
+RiskAssess --> ImpactAnalyzer : "Assess Risk\nتقييم المخاطر"
+ImpactAnalyzer --> RiskAssess : "Risk Level\nمستوى المخاطر"
+
+' Critical Path flow
+FindPath --> Neo4j : "Query Course Graph\nاستعلام رسم المقررات"
+Neo4j --> FindPath : "Course Dependencies\nتبعيات المقررات"
+FindPath --> AnalyzeDeps : "Analyze Dependencies\nتحليل التبعيات"
+AnalyzeDeps --> OptimizeSchedule : "Optimize Schedule\nتحسين الجدول"
+OptimizeSchedule --> FindPath : "Optimal Path\nالمسار الأمثل"
+
+' Save results
+AcademicAnalysis --> DB : "Save Analysis\nحفظ التحليل"
+AcademicAnalysis --> AcademicAPI : "Return Results\nإرجاع النتائج"
+
+note right of AcademicAnalysis
+  **التحليل الأكاديمي**
+  - حساب المعدل التراكمي
+  - تحليل الخطة الدراسية
+  - محاكاة السيناريوهات
+  - تحليل المسار الحرج
+  - تقييم المخاطر
+end note
+
+note right of SimulatorAI
+  **المحاكي الذكي**
+  - إنشاء سيناريوهات متعددة
+  - تحليل التأثير
+  - توليد توصيات
+  - تقييم المخاطر
+end note
+
+@enduml

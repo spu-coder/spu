@@ -1,0 +1,225 @@
+@startuml خدمة مطابقة الأقران
+title خدمة مطابقة الأقران - Peer Matching Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Frontend" as Frontend #E3F5FD {
+  [Peer Matching Page] as PeerMatchingPage
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [peerMatchingApi] as PeerMatchingAPI
+}
+
+package "Edge Function" as EdgeFunc #FFF3E0 {
+  
+  component "peer-matching-ai\nمطابقة الأقران" as PeerMatching #E1F5FE {
+    
+    package "Profile Collection\nجمع الملفات الشخصية" as ProfileCollection #B3E5FC {
+      [getStudentProfile] as GetProfile
+      [getAllStudents] as GetAllStudents
+      [filterEligibleStudents] as FilterEligible
+    }
+    
+    package "Matching Algorithm\nخوارزمية المطابقة" as MatchingAlgorithm #81D4FA {
+      [calculateCompatibility] as CalcCompatibility
+      [matchByInterests] as MatchInterests
+      [matchByCourses] as MatchCourses
+      [matchByGoals] as MatchGoals
+      [matchByLearningStyle] as MatchLearningStyle
+      [matchBySchedule] as MatchSchedule
+      [weightedScoring] as WeightedScoring
+    }
+    
+    package "AI Enhancement\nتحسين الذكاء الاصطناعي" as AIEnhancement #4FC3F7 {
+      [analyzeProfiles] as AnalyzeProfiles
+      [generateMatches] as GenerateMatches
+      [rankMatches] as RankMatches
+      [personalizedRecommendations] as PersonalizedRecs
+    }
+    
+    package "Results Processing\nمعالجة النتائج" as ResultsProcessing #29B6F6 {
+      [formatResults] as FormatResults
+      [addMatchReasons] as AddReasons
+      [calculateConfidence] as CalcConfidence
+    }
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [profiles] as Profiles
+  [enrollments] as Enrollments
+  [courses] as Courses
+  [learning_styles] as LearningStyles
+  [career_profiles] as CareerProfiles
+  [peer_matches] as PeerMatches
+}
+
+cloud "AI Service" as AI #F3E5F5 {
+  [OpenAI/Anthropic] as AIProvider
+}
+
+' Frontend connections
+PeerMatchingPage --> PeerMatchingAPI : "Find Matches\nالبحث عن مطابقات"
+PeerMatchingPage --> PeerMatchingAPI : "Get Match Details\nالحصول على تفاصيل المطابقة"
+PeerMatchingPage --> PeerMatchingAPI : "Save Match Preference\nحفظ تفضيل المطابقة"
+
+' API to Edge Function
+PeerMatchingAPI --> PeerMatching : "Match Request\nطلب المطابقة"
+
+' Profile Collection flow
+GetProfile --> DB : "Get Current Student\nالحصول على الطالب الحالي"
+DB --> Students : "Query Student\nاستعلام الطالب"
+Students --> GetProfile : "Student Data\nبيانات الطالب"
+
+GetProfile --> DB : "Get Student Profile\nالحصول على ملف الطالب"
+DB --> Profiles : "Query Profile\nاستعلام الملف"
+Profiles --> GetProfile : "Profile Data\nبيانات الملف"
+
+GetProfile --> DB : "Get Enrollments\nالحصول على التسجيلات"
+DB --> Enrollments : "Query Enrollments\nاستعلام التسجيلات"
+Enrollments --> GetProfile : "Enrollments\nالتسجيلات"
+
+GetProfile --> DB : "Get Learning Style\nالحصول على نمط التعلم"
+DB --> LearningStyles : "Query Learning Style\nاستعلام نمط التعلم"
+LearningStyles --> GetProfile : "Learning Style\nنمط التعلم"
+
+GetProfile --> DB : "Get Career Profile\nالحصول على الملف المهني"
+DB --> CareerProfiles : "Query Career Profile\nاستعلام الملف المهني"
+CareerProfiles --> GetProfile : "Career Profile\nالملف المهني"
+
+GetAllStudents --> DB : "Get All Students\nالحصول على كل الطلاب"
+DB --> Students : "Query All Students\nاستعلام كل الطلاب"
+Students --> GetAllStudents : "All Students\nكل الطلاب"
+
+FilterEligible --> GetAllStudents : "Get All Students\nالحصول على كل الطلاب"
+GetAllStudents --> FilterEligible : "Students List\nقائمة الطلاب"
+FilterEligible --> GetProfile : "Exclude Current Student\nاستبعاد الطالب الحالي"
+GetProfile --> FilterEligible : "Current Student ID\nمعرف الطالب الحالي"
+FilterEligible --> FilterEligible : "Filter Eligible\nتصفية المؤهلين"
+FilterEligible --> CalcCompatibility : "Eligible Students\nالطلاب المؤهلون"
+
+' Matching Algorithm flow
+CalcCompatibility --> GetProfile : "Get Current Profile\nالحصول على الملف الحالي"
+GetProfile --> CalcCompatibility : "Current Profile\nالملف الحالي"
+
+CalcCompatibility --> MatchInterests : "Match by Interests\nالمطابقة حسب الاهتمامات"
+MatchInterests --> GetProfile : "Get Interests\nالحصول على الاهتمامات"
+GetProfile --> MatchInterests : "Current Interests\nالاهتمامات الحالية"
+MatchInterests --> FilterEligible : "Get Other Profiles\nالحصول على الملفات الأخرى"
+FilterEligible --> MatchInterests : "Other Profiles\nالملفات الأخرى"
+MatchInterests --> MatchInterests : "Compare Interests\nمقارنة الاهتمامات"
+MatchInterests --> CalcCompatibility : "Interest Score\nدرجة الاهتمامات"
+
+CalcCompatibility --> MatchCourses : "Match by Courses\nالمطابقة حسب المقررات"
+MatchCourses --> GetProfile : "Get Enrollments\nالحصول على التسجيلات"
+GetProfile --> MatchCourses : "Current Courses\nالمقررات الحالية"
+MatchCourses --> FilterEligible : "Get Other Enrollments\nالحصول على التسجيلات الأخرى"
+FilterEligible --> MatchCourses : "Other Enrollments\nالتسجيلات الأخرى"
+MatchCourses --> MatchCourses : "Compare Courses\nمقارنة المقررات"
+MatchCourses --> CalcCompatibility : "Course Score\nدرجة المقررات"
+
+CalcCompatibility --> MatchGoals : "Match by Goals\nالمطابقة حسب الأهداف"
+MatchGoals --> GetProfile : "Get Career Goals\nالحصول على الأهداف المهنية"
+GetProfile --> MatchGoals : "Current Goals\nالأهداف الحالية"
+MatchGoals --> FilterEligible : "Get Other Goals\nالحصول على الأهداف الأخرى"
+FilterEligible --> MatchGoals : "Other Goals\nالأهداف الأخرى"
+MatchGoals --> MatchGoals : "Compare Goals\nمقارنة الأهداف"
+MatchGoals --> CalcCompatibility : "Goal Score\nدرجة الأهداف"
+
+CalcCompatibility --> MatchLearningStyle : "Match by Learning Style\nالمطابقة حسب نمط التعلم"
+MatchLearningStyle --> GetProfile : "Get Learning Style\nالحصول على نمط التعلم"
+GetProfile --> MatchLearningStyle : "Current Learning Style\nنمط التعلم الحالي"
+MatchLearningStyle --> FilterEligible : "Get Other Learning Styles\nالحصول على أنماط التعلم الأخرى"
+FilterEligible --> MatchLearningStyle : "Other Learning Styles\nأنماط التعلم الأخرى"
+MatchLearningStyle --> MatchLearningStyle : "Compare Learning Styles\nمقارنة أنماط التعلم"
+MatchLearningStyle --> CalcCompatibility : "Learning Style Score\nدرجة نمط التعلم"
+
+CalcCompatibility --> MatchSchedule : "Match by Schedule\nالمطابقة حسب الجدول"
+MatchSchedule --> GetProfile : "Get Schedule\nالحصول على الجدول"
+GetProfile --> MatchSchedule : "Current Schedule\nالجدول الحالي"
+MatchSchedule --> FilterEligible : "Get Other Schedules\nالحصول على الجداول الأخرى"
+FilterEligible --> MatchSchedule : "Other Schedules\nالجداول الأخرى"
+MatchSchedule --> MatchSchedule : "Compare Schedules\nمقارنة الجداول"
+MatchSchedule --> CalcCompatibility : "Schedule Score\nدرجة الجدول"
+
+CalcCompatibility --> WeightedScoring : "Calculate Weighted Score\nحساب الدرجة المرجحة"
+WeightedScoring --> MatchInterests : "Get Interest Score\nالحصول على درجة الاهتمامات"
+MatchInterests --> WeightedScoring : "Interest Score\nدرجة الاهتمامات"
+WeightedScoring --> MatchCourses : "Get Course Score\nالحصول على درجة المقررات"
+MatchCourses --> WeightedScoring : "Course Score\nدرجة المقررات"
+WeightedScoring --> MatchGoals : "Get Goal Score\nالحصول على درجة الأهداف"
+MatchGoals --> WeightedScoring : "Goal Score\nدرجة الأهداف"
+WeightedScoring --> MatchLearningStyle : "Get Learning Style Score\nالحصول على درجة نمط التعلم"
+MatchLearningStyle --> WeightedScoring : "Learning Style Score\nدرجة نمط التعلم"
+WeightedScoring --> MatchSchedule : "Get Schedule Score\nالحصول على درجة الجدول"
+MatchSchedule --> WeightedScoring : "Schedule Score\nدرجة الجدول"
+WeightedScoring --> WeightedScoring : "Calculate Weighted Total\nحساب المجموع المرجح"
+WeightedScoring --> CalcCompatibility : "Compatibility Score\nدرجة التوافق"
+
+' AI Enhancement flow
+AnalyzeProfiles --> AIProvider : "Analyze Profiles\nتحليل الملفات الشخصية"
+AIProvider --> AnalyzeProfiles : "Profile Insights\nرؤى الملفات"
+
+GenerateMatches --> AnalyzeProfiles : "Get Insights\nالحصول على الرؤى"
+AnalyzeProfiles --> GenerateMatches : "Profile Insights\nرؤى الملفات"
+GenerateMatches --> CalcCompatibility : "Get Compatibility Scores\nالحصول على درجات التوافق"
+CalcCompatibility --> GenerateMatches : "Compatibility Scores\nدرجات التوافق"
+GenerateMatches --> GenerateMatches : "Generate AI Matches\nإنشاء مطابقات AI"
+
+RankMatches --> GenerateMatches : "Get Matches\nالحصول على المطابقات"
+GenerateMatches --> RankMatches : "AI Matches\nمطابقات AI"
+RankMatches --> CalcCompatibility : "Get Compatibility Scores\nالحصول على درجات التوافق"
+CalcCompatibility --> RankMatches : "Scores\nالدرجات"
+RankMatches --> RankMatches : "Rank Matches\nترتيب المطابقات"
+
+PersonalizedRecs --> RankMatches : "Get Top Matches\nالحصول على أفضل المطابقات"
+RankMatches --> PersonalizedRecs : "Ranked Matches\nالمطابقات المرتبة"
+PersonalizedRecs --> AIProvider : "Generate Recommendations\nإنشاء التوصيات"
+AIProvider --> PersonalizedRecs : "AI Recommendations\nتوصيات AI"
+
+' Results Processing flow
+FormatResults --> RankMatches : "Get Ranked Matches\nالحصول على المطابقات المرتبة"
+RankMatches --> FormatResults : "Matches\nالمطابقات"
+FormatResults --> FormatResults : "Format Results\nتنسيق النتائج"
+
+AddReasons --> FormatResults : "Get Formatted Results\nالحصول على النتائج المنسقة"
+FormatResults --> AddReasons : "Formatted Results\nالنتائج المنسقة"
+AddReasons --> MatchInterests : "Get Match Reasons\nالحصول على أسباب المطابقة"
+MatchInterests --> AddReasons : "Reasons\nالأسباب"
+AddReasons --> AddReasons : "Add Reasons to Results\nإضافة الأسباب للنتائج"
+
+CalcConfidence --> WeightedScoring : "Get Weighted Score\nالحصول على الدرجة المرجحة"
+WeightedScoring --> CalcConfidence : "Score\nالدرجة"
+CalcConfidence --> CalcConfidence : "Calculate Confidence\nحساب الثقة"
+
+' Save matches
+PeerMatching --> DB : "Save Matches\nحفظ المطابقات"
+DB --> PeerMatches : "Store Matches\nتخزين المطابقات"
+
+PeerMatching --> PeerMatchingAPI : "Return Matches\nإرجاع المطابقات"
+
+note right of PeerMatching
+  **مطابقة الأقران**
+  - مطابقة متعددة المعايير
+  - خوارزمية مرجحة
+  - تحسين بالذكاء الاصطناعي
+  - توصيات مخصصة
+  - ترتيب ذكي
+end note
+
+note right of MatchingAlgorithm
+  **خوارزمية المطابقة**
+  - الاهتمامات المشتركة
+  - المقررات المشتركة
+  - الأهداف المشتركة
+  - أنماط التعلم المتوافقة
+  - الجداول المتوافقة
+end note
+
+@enduml

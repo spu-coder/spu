@@ -1,0 +1,101 @@
+@startuml تدفق المصادقة
+title تدفق المصادقة والصلاحيات - Authentication & Authorization Flow\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+actor "User\nالمستخدم" as User #E3F2FD
+
+rectangle "Frontend\nالواجهة الأمامية" as Frontend {
+  [Auth Page] as AuthPage
+  [ProtectedRoute] as ProtectedRoute
+  [AuthProvider] as AuthProvider
+}
+
+rectangle "Supabase Auth\nمصادقة Supabase" as SupabaseAuth #FFF3E0 {
+  [Auth Service] as AuthService
+  [JWT Token] as JWT
+}
+
+database "PostgreSQL\nقاعدة البيانات" as Database #E8F5E9 {
+  [auth.users] as AuthUsers
+  [profiles] as Profiles
+  [user_roles] as UserRoles
+  [students] as Students
+}
+
+rectangle "Row Level Security\n(RLS)" as RLS #FFCDD2
+
+' Authentication Flow
+User -> AuthPage : "1. Login Request\nطلب تسجيل الدخول"
+AuthPage -> AuthService : "2. Authenticate\nالمصادقة"
+AuthService -> AuthUsers : "3. Verify Credentials\nالتحقق من البيانات"
+AuthUsers --> AuthService : "4. User Verified\nالمستخدم موثق"
+AuthService -> JWT : "5. Generate JWT\nإنشاء JWT"
+JWT --> AuthService : "6. Token Created\nالرمز تم إنشاؤه"
+AuthService --> AuthPage : "7. Return Token\nإرجاع الرمز"
+AuthPage -> AuthProvider : "8. Store Token\nتخزين الرمز"
+AuthProvider --> User : "9. Login Success\nنجح تسجيل الدخول"
+
+' Profile & Role Loading
+AuthProvider -> Database : "10. Fetch Profile\nجلب الملف الشخصي"
+Database -> Profiles : "11. Query Profile\nاستعلام الملف"
+Profiles --> Database : "12. Profile Data\nبيانات الملف"
+Database -> UserRoles : "13. Query Roles\nاستعلام الأدوار"
+UserRoles --> Database : "14. Roles Data\nبيانات الأدوار"
+Database -> Students : "15. Query Student Data\nاستعلام بيانات الطالب"
+Students --> Database : "16. Student Data\nبيانات الطالب"
+Database --> AuthProvider : "17. Complete Profile\nالملف الكامل"
+AuthProvider --> Frontend : "18. Update State\nتحديث الحالة"
+
+' Protected Route Access
+User -> Frontend : "19. Access Protected Page\nالوصول لصفحة محمية"
+Frontend -> ProtectedRoute : "20. Check Access\nالتحقق من الوصول"
+ProtectedRoute -> AuthProvider : "21. Get User & Role\nالحصول على المستخدم والدور"
+AuthProvider --> ProtectedRoute : "22. User & Role Info\nمعلومات المستخدم والدور"
+
+alt "User has required role\nالمستخدم لديه الدور المطلوب"
+  ProtectedRoute -> RLS : "23. RLS Check\nالتحقق من RLS"
+  RLS -> Database : "24. Apply RLS Policies\nتطبيق سياسات RLS"
+  Database --> RLS : "25. Filtered Data\nالبيانات المفلترة"
+  RLS --> ProtectedRoute : "26. Access Granted\nتم السماح بالوصول"
+  ProtectedRoute --> User : "27. Render Protected Page\nعرض الصفحة المحمية"
+else "User lacks required role\nالمستخدم لا يملك الدور المطلوب"
+  ProtectedRoute --> User : "28. Access Denied\nرفض الوصول\nRedirect to Dashboard\nإعادة التوجيه للوحة التحكم"
+end
+
+' Role Types
+note right of UserRoles
+  **أدوار المستخدمين**
+  - student: طالب
+  - advisor: مرشد أكاديمي
+  - admin: مسؤول
+  
+  يمكن للمستخدم أن يكون لديه
+  عدة أدوار في نفس الوقت
+end note
+
+note right of RLS
+  **Row Level Security**
+  يضمن أن كل مستخدم يرى
+  فقط البيانات المسموح له بها
+  
+  مثال:
+  - الطالب يرى بياناته فقط
+  - المرشد يرى بيانات طلابه
+  - المسؤول يرى كل البيانات
+end note
+
+note right of ProtectedRoute
+  **حماية الطرق**
+  يتحقق من:
+  1. وجود جلسة نشطة
+  2. الدور المطلوب (اختياري)
+  3. تطبيق RLS على البيانات
+end note
+
+@enduml

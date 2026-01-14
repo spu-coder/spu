@@ -1,0 +1,156 @@
+@startuml خدمة الدردشة
+title خدمة الدردشة الذكية - Chat Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+skinparam ArrowColor {
+  Request #2196F3
+  Response #4CAF50
+  Internal #FF9800
+}
+
+package "Frontend - Chat Page" as Frontend #E3F5FD {
+  [ChatInput] as Input
+  [ChatMessage] as Message
+  [ChatSidebar] as Sidebar
+}
+
+package "API Endpoint" as API #E8F5E9 {
+  [chatApi] as ChatAPI
+}
+
+package "Edge Functions" as EdgeFuncs #FFF3E0 {
+  
+  component "agentic-chat\nالدردشة الذكية الرئيسية" as AgenticChat #E1F5FE {
+    [Request Handler] as Handler
+    [Context Builder] as ContextBuilder
+    [Plan-Execute-Reflect] as PER
+    [Response Generator] as ResponseGen
+    [Tool Manager] as ToolMgr
+  }
+  
+  component "chat\nالدردشة البسيطة" as SimpleChat #B3E5FC {
+    [Chat Handler] as ChatHandler
+  }
+  
+  component "rag-query\nاستعلام RAG" as RAGQuery #81D4FA {
+    [Vector Search] as VectorSearch
+    [Document Retrieval] as DocRetrieval
+  }
+  
+  component "hybrid-rag\nRAG الهجين" as HybridRAG #4FC3F7 {
+    [Hybrid Search] as HybridSearch
+    [Result Fusion] as ResultFusion
+  }
+  
+  component "memory-service\nخدمة الذاكرة" as MemoryService #29B6F6 {
+    [Conversation History] as History
+    [Memory Retrieval] as MemoryRetrieval
+  }
+  
+  component "secure-chat-context\nالسياق الآمن" as SecureContext #03A9F4 {
+    [Student Context] as StudentContext
+    [RLS Check] as RLSCheck
+  }
+  
+  component "unified-knowledge-query\nاستعلام موحد" as UnifiedQuery #0277BD {
+    [Query Router] as QueryRouter
+    [Knowledge Aggregator] as KnowledgeAgg
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [chat_conversations] as Conversations
+  [chat_messages] as Messages
+  [students] as Students
+  [enrollments] as Enrollments
+}
+
+cloud "External Services" as External #F3E5F5 {
+  [Qdrant\nVector DB] as Qdrant
+  [Neo4j\nGraph DB] as Neo4j
+  [OpenAI/Anthropic\nAI] as AI
+}
+
+' Frontend connections (two-way)
+Input -[#2196F3]-> ChatAPI : "Send Message\nإرسال رسالة"
+ChatAPI -[#4CAF50]-> Message : "Display Response\nعرض الرد"
+ChatAPI <--> Sidebar : "Load Conversations\nتحميل المحادثات"
+
+' API to Edge Functions (request/response)
+ChatAPI -[#2196F3]-> AgenticChat : "Agentic Query\nاستعلام ذكي"
+AgenticChat -[#4CAF50]-> ChatAPI : "Response\nالاستجابة"
+
+ChatAPI -[#2196F3]-> SimpleChat : "Simple Query\nاستعلام بسيط"
+SimpleChat -[#4CAF50]-> ChatAPI : "Response\nالاستجابة"
+
+ChatAPI <--> MemoryService : "Get History\nالحصول على التاريخ"
+
+' Agentic Chat flow (two-way)
+Handler -[#2196F3]-> SecureContext : "Get Student Context\nالحصول على سياق الطالب"
+SecureContext -[#2196F3]-> DB : "Query Student Data\nاستعلام بيانات الطالب"
+DB -[#4CAF50]-> SecureContext : "Student Info\nمعلومات الطالب"
+SecureContext -[#4CAF50]-> Handler : "Secure Context\nالسياق الآمن"
+
+Handler -[#2196F3]-> MemoryService : "Get Conversation History\nالحصول على تاريخ المحادثة"
+MemoryService -[#2196F3]-> DB : "Query Messages\nاستعلام الرسائل"
+DB -[#4CAF50]-> MemoryService : "Previous Messages\nالرسائل السابقة"
+MemoryService -[#4CAF50]-> Handler : "Conversation History\nتاريخ المحادثة"
+
+Handler -[#2196F3]-> UnifiedQuery : "Knowledge Query\nاستعلام المعرفة"
+UnifiedQuery -[#2196F3]-> HybridRAG : "Hybrid Search\nبحث هجين"
+HybridRAG -[#2196F3]-> RAGQuery : "Vector Search\nبحث متجهي"
+RAGQuery -[#2196F3]-> Qdrant : "Query Vectors\nاستعلام المتجهات"
+Qdrant -[#4CAF50]-> RAGQuery : "Relevant Docs\nمستندات ذات صلة"
+RAGQuery -[#4CAF50]-> HybridRAG : "Vector Results\nنتائج المتجهات"
+HybridRAG -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> HybridRAG : "Graph Results\nنتائج بيانية"
+HybridRAG -[#4CAF50]-> UnifiedQuery : "Combined Results\nنتائج مجمعة"
+UnifiedQuery -[#4CAF50]-> Handler : "Knowledge Base\nقاعدة المعرفة"
+
+Handler -[#FF9800]-> PER : "Plan-Execute-Reflect\nتخطيط-تنفيذ-تفكير"
+PER -[#FF9800]-> ToolMgr : "Execute Tools\nتنفيذ الأدوات"
+ToolMgr -[#FF9800]-> PER : "Tool Results\nنتائج الأدوات"
+PER -[#FF9800]-> ResponseGen : "Generate Response\nإنشاء الرد"
+ResponseGen -[#2196F3]-> AI : "LLM Request\nطلب LLM"
+AI -[#4CAF50]-> ResponseGen : "AI Response\nرد الذكاء الاصطناعي"
+ResponseGen -[#FF9800]-> PER : "Formatted Response\nالرد المنسق"
+PER -[#FF9800]-> Handler : "Final Response\nالرد النهائي"
+
+Handler -[#2196F3]-> DB : "Save Messages\nحفظ الرسائل"
+DB -[#FF9800]-> Conversations : "Save Conversation\nحفظ المحادثة"
+DB -[#FF9800]-> Messages : "Save Messages\nحفظ الرسائل"
+DB -[#4CAF50]-> Handler : "Saved\nمحفوظ"
+
+Handler -[#4CAF50]-> ChatAPI : "Return Response\nإرجاع الرد"
+
+note right of AgenticChat
+  **الدردشة الذكية**
+  - دعم Plan-Execute-Reflect
+  - استخدام الأدوات (Tools)
+  - معالجة متقدمة للسياق
+  - دعم التدفق المباشر (Streaming)
+end note
+
+note right of HybridRAG
+  **RAG الهجين**
+  يجمع بين:
+  - Vector Search (Qdrant)
+  - Graph Search (Neo4j)
+  - Semantic Understanding
+  - Contextual Relevance
+end note
+
+note right of MemoryService
+  **خدمة الذاكرة**
+  - حفظ المحادثات
+  - استرجاع التاريخ
+  - إدارة السياق
+  - تحسين الاستجابات
+end note
+
+@enduml

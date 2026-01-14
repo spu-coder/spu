@@ -1,0 +1,164 @@
+@startuml هيكل API
+title هيكل API والخدمات - API & Services Structure\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+package "Frontend Components\nمكونات الواجهة" as Frontend #E3F5FD {
+  [Pages] as Pages
+  [Hooks] as Hooks
+}
+
+package "API Client Layer\nطبقة عميل API" as APILayer #E8F5E9 {
+  [API Client] as APIClient #C8E6C9
+  [Config] as APIConfig
+}
+
+package "API Endpoints\nنقاط النهاية" as Endpoints #FFF3E0 {
+  
+  package "Authentication\nالمصادقة" #FFE0B2 {
+    [auth.ts] as AuthEndpoint
+  }
+  
+  package "Chat\nالدردشة" #FFCC80 {
+    [chat.ts] as ChatEndpoint
+  }
+  
+  package "Academic\nالأكاديمية" #FFB74D {
+    [academic.ts] as AcademicEndpoint
+    [simulator.ts] as SimulatorEndpoint
+    [learningStyle.ts] as LearningStyleEndpoint
+  }
+  
+  package "Gamification\nالتحفيز" #FFA726 {
+    [gamification.ts] as GamificationEndpoint
+  }
+  
+  package "Career\nالمهنة" #FF9800 {
+    [career.ts] as CareerEndpoint
+    [paths.ts] as PathsEndpoint
+  }
+  
+  package "Wellness\nالرفاهية" #FB8C00 {
+    [wellness.ts] as WellnessEndpoint
+  }
+  
+  package "Peer Matching\nمطابقة الأقران" #F57C00 {
+    [peerMatching.ts] as PeerMatchingEndpoint
+  }
+  
+  package "Memory\nالذاكرة" #E65100 {
+    [memory.ts] as MemoryEndpoint
+  }
+  
+  package "Talent Ledger\nسجل المواهب" #FF6F00 {
+    [talentLedger.ts] as TalentLedgerEndpoint
+  }
+  
+  package "Feedback\nالتغذية الراجعة" #E65100 {
+    [feedback.ts] as FeedbackEndpoint
+  }
+  
+  package "Predictions\nالتوقعات" #BF360C {
+    [predictions.ts] as PredictionsEndpoint
+  }
+  
+  package "Jobs\nالوظائف" #D84315 {
+    [jobs.ts] as JobsEndpoint
+  }
+  
+  package "Health Check\nفحص الصحة" #C62828 {
+    [health.ts] as HealthEndpoint
+  }
+}
+
+rectangle "Supabase Edge Functions\nدوال الحافة" as EdgeFunctions #F3E5F5 {
+  [agentic-chat] as ChatFunc
+  [academic-analysis] as AcademicFunc
+  [career-ai] as CareerFunc
+  [wellness-ai] as WellnessFunc
+  [simulator-ai] as SimulatorFunc
+  [peer-matching-ai] as PeerMatchFunc
+  [memory-service] as MemoryFunc
+  [rag-query] as RAGFunc
+  [More Functions...] as MoreFuncs
+}
+
+database "PostgreSQL\nقاعدة البيانات" as Database #E1F5FE
+
+rectangle "External Services\nالخدمات الخارجية" as External #FFF9C4 {
+  [Neo4j] as Neo4j
+  [Qdrant] as Qdrant
+  [AI Services] as AI
+}
+
+' Frontend to API
+Pages --> Hooks
+Hooks --> APIClient
+APIClient --> APIConfig
+APIClient --> Endpoints
+
+' Endpoints to Edge Functions
+AuthEndpoint --> EdgeFunctions : "Authentication\nالمصادقة"
+ChatEndpoint --> ChatFunc : "Chat Requests\nطلبات الدردشة"
+AcademicEndpoint --> AcademicFunc : "Academic Data\nالبيانات الأكاديمية"
+SimulatorEndpoint --> SimulatorFunc : "Simulation\nالمحاكاة"
+LearningStyleEndpoint --> EdgeFunctions
+GamificationEndpoint --> EdgeFunctions : "Achievements\nالإنجازات"
+CareerEndpoint --> CareerFunc : "Career Guidance\nالإرشاد المهني"
+PathsEndpoint --> Neo4j : "Career Paths\nالمسارات المهنية"
+WellnessEndpoint --> WellnessFunc : "Wellness Analysis\nتحليل الرفاهية"
+PeerMatchingEndpoint --> PeerMatchFunc : "Peer Matching\nمطابقة الأقران"
+MemoryEndpoint --> MemoryFunc : "Memory Operations\nعمليات الذاكرة"
+TalentLedgerEndpoint --> EdgeFunctions
+FeedbackEndpoint --> Database
+PredictionsEndpoint --> AcademicFunc
+JobsEndpoint --> External
+HealthEndpoint --> Database
+
+' Edge Functions connections
+ChatFunc --> AI : "LLM"
+ChatFunc --> RAGFunc : "RAG"
+ChatFunc --> MemoryFunc : "Memory"
+AcademicFunc --> Database
+CareerFunc --> Neo4j
+CareerFunc --> AI
+WellnessFunc --> AI
+SimulatorFunc --> Database
+PeerMatchFunc --> Database
+MemoryFunc --> Database
+RAGFunc --> Qdrant
+
+note right of APIClient
+  **عميل API**
+  - إدارة الطلبات
+  - معالجة الأخطاء
+  - إعادة المحاولة
+  - التخزين المؤقت
+  - Headers & Auth
+end note
+
+note right of Endpoints
+  **19 نقطة نهاية**
+  منظمة حسب الميزات:
+  - Authentication
+  - Chat
+  - Academic
+  - Career
+  - Wellness
+  - وغيرها
+end note
+
+note right of EdgeFunctions
+  **Edge Functions**
+  - معالجة على السيرفر
+  - التفاعل مع قاعدة البيانات
+  - التفاعل مع الخدمات الخارجية
+  - معالجة متقدمة
+end note
+
+@enduml

@@ -1,0 +1,31 @@
+project_id = "irmijpcfimztdxjcdlcx"
+
+[functions.hybrid-rag]
+verify_jwt = false
+
+[functions.qdrant-sync]
+verify_jwt = false
+
+[functions.seed-users]
+verify_jwt = false
+
+[functions.import-student-records]
+verify_jwt = false
+
+[functions.wellness-ai]
+verify_jwt = false
+
+[functions.peer-matching-ai]
+verify_jwt = false
+
+[functions.deadline-ai]
+verify_jwt = false
+
+[functions.simulator-ai]
+verify_jwt = false
+
+[functions.career-ai]
+verify_jwt = false
+
+[functions.admin-operations]
+verify_jwt = false

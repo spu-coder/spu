@@ -1,0 +1,132 @@
+@startuml تسلسل العمليات
+title مثال على تسلسل العمليات - Sequence Diagram Example\nإنشاء حساب طالب جديد
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam sequenceArrowThickness 2
+skinparam ParticipantPadding 20
+skinparam BoxPadding 10
+
+actor "Student\nالطالب" as Student #E3F5FD
+participant "Auth Page\nصفحة المصادقة" as AuthPage #E8F5E9
+participant "AuthProvider\nمزود المصادقة" as AuthProvider #FFF3E0
+participant "Supabase Auth\nمصادقة Supabase" as Supabase #F3E5F5
+database "PostgreSQL\nقاعدة البيانات" as DB #FFE0B2
+participant "Edge Functions\nدوال الحافة" as EdgeFunc #FFCC80
+
+== إنشاء حساب جديد ==
+
+Student -> AuthPage : "1. إدخال البيانات\nEnter Registration Data"
+note right of Student
+  البيانات:
+  - الاسم الكامل
+  - البريد الإلكتروني
+  - كلمة المرور
+  - الرقم الجامعي
+end note
+
+AuthPage -> AuthProvider : "2. طلب التسجيل\nRegister Request"
+
+AuthProvider -> Supabase : "3. إنشاء مستخدم\nCreate User"
+activate Supabase
+
+Supabase -> DB : "4. حفظ في auth.users\nSave to auth.users"
+activate DB
+DB --> Supabase : "5. User Created\nتم إنشاء المستخدم"
+deactivate DB
+
+Supabase --> AuthProvider : "6. JWT Token\nرمز JWT"
+deactivate Supabase
+
+AuthProvider -> EdgeFunc : "7. إنشاء الملف الشخصي\nCreate Profile"
+activate EdgeFunc
+
+EdgeFunc -> DB : "8. إدراج في profiles\nInsert into profiles"
+activate DB
+DB --> EdgeFunc : "9. Profile Created\nتم إنشاء الملف الشخصي"
+deactivate DB
+
+EdgeFunc -> DB : "10. إدراج في students\nInsert into students"
+activate DB
+DB --> EdgeFunc : "11. Student Created\nتم إنشاء الطالب"
+deactivate DB
+
+EdgeFunc -> DB : "12. إضافة دور student\nAdd student role"
+activate DB
+DB --> EdgeFunc : "13. Role Added\nتم إضافة الدور"
+deactivate DB
+
+EdgeFunc --> AuthProvider : "14. Profile Complete\nاكتمل الملف الشخصي"
+deactivate EdgeFunc
+
+AuthProvider -> AuthProvider : "15. تحديث الحالة\nUpdate State"
+note right of AuthProvider
+  تحديث:
+  - بيانات المستخدم
+  - الدور (student)
+  - حالة المصادقة
+end note
+
+AuthProvider --> AuthPage : "16. نجح التسجيل\nRegistration Success"
+AuthPage -> Student : "17. إعادة التوجيه للوحة التحكم\nRedirect to Dashboard"
+
+== تسجيل الدخول ==
+
+Student -> AuthPage : "18. إدخال بيانات الدخول\nEnter Login Credentials"
+
+AuthPage -> AuthProvider : "19. طلب تسجيل الدخول\nLogin Request"
+
+AuthProvider -> Supabase : "20. التحقق من البيانات\nVerify Credentials"
+activate Supabase
+
+alt بيانات صحيحة
+  Supabase -> DB : "21. التحقق من auth.users\nVerify in auth.users"
+  activate DB
+  DB --> Supabase : "22. Credentials Valid\nالبيانات صحيحة"
+  deactivate DB
+  
+  Supabase --> AuthProvider : "23. JWT Token\nرمز JWT"
+  deactivate Supabase
+  
+  AuthProvider -> EdgeFunc : "24. جلب الملف الشخصي\nFetch Profile"
+  activate EdgeFunc
+  
+  EdgeFunc -> DB : "25. استعلام profiles\nQuery profiles"
+  activate DB
+  DB --> EdgeFunc : "26. Profile Data\nبيانات الملف الشخصي"
+  deactivate DB
+  
+  EdgeFunc -> DB : "27. استعلام user_roles\nQuery user_roles"
+  activate DB
+  DB --> EdgeFunc : "28. Roles Data\nبيانات الأدوار"
+  deactivate DB
+  
+  EdgeFunc -> DB : "29. استعلام students\nQuery students"
+  activate DB
+  DB --> EdgeFunc : "30. Student Data\nبيانات الطالب"
+  deactivate DB
+  
+  EdgeFunc --> AuthProvider : "31. Complete Profile\nالملف الشخصي الكامل"
+  deactivate EdgeFunc
+  
+  AuthProvider --> AuthPage : "32. Login Success\nنجح تسجيل الدخول"
+  AuthPage -> Student : "33. إعادة التوجيه للوحة التحكم\nRedirect to Dashboard"
+  
+else بيانات غير صحيحة
+  Supabase --> AuthProvider : "34. Invalid Credentials\nبيانات غير صحيحة"
+  deactivate Supabase
+  AuthProvider --> AuthPage : "35. Error Message\nرسالة خطأ"
+  AuthPage -> Student : "36. عرض رسالة الخطأ\nShow Error Message"
+end
+
+note over Student, DB
+  **ملاحظات:**
+  - جميع الاتصالات مشفرة (HTTPS)
+  - JWT Tokens آمنة
+  - RLS يضمن أمان البيانات
+  - التحقق من الصلاحيات في كل خطوة
+end note
+
+@enduml

@@ -1,0 +1,145 @@
+@startuml تدفق الدردشة
+title تدفق الدردشة الذكية - Intelligent Chat Flow\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+actor "Student\nالطالب" as Student #E3F5FD
+
+rectangle "Frontend - Chat Page\nصفحة الدردشة" as ChatFrontend {
+  [ChatInput] as ChatInput
+  [ChatMessage] as ChatMessage
+  [ChatSidebar] as ChatSidebar
+  [ThinkingProcess] as Thinking
+}
+
+rectangle "API Layer\nطبقة API" as API #E8F5E9 {
+  [Chat API] as ChatAPI
+}
+
+rectangle "Edge Functions\nدوال الحافة" as EdgeFunctions #FFF3E0 {
+  
+  package "agentic-chat\nالدردشة الذكية الرئيسية" #E1F5FE {
+    [Main Chat Handler] as ChatHandler
+    [Context Builder] as ContextBuilder
+    [Response Generator] as ResponseGen
+  }
+  
+  package "RAG Services\nخدمات RAG" #FFF9C4 {
+    [rag-query] as RAGQuery
+    [hybrid-rag] as HybridRAG
+    [urag-query] as URAGQuery
+  }
+  
+  package "Memory Service\nخدمة الذاكرة" #F3E5F5 {
+    [memory-service] as MemoryService
+  }
+  
+  package "Secure Context\nالسياق الآمن" #FFE0B2 {
+    [secure-chat-context] as SecureContext
+  }
+}
+
+database "PostgreSQL\nقاعدة البيانات" as Database #C8E6C9 {
+  [chat_conversations] as Conversations
+  [chat_messages] as Messages
+  [students] as Students
+  [courses] as Courses
+  [enrollments] as Enrollments
+}
+
+rectangle "External Services\nالخدمات الخارجية" as External #F3E5F5 {
+  [Qdrant\nVector DB] as Qdrant
+  [Neo4j\nGraph DB] as Neo4j
+  [OpenAI/Anthropic\nAI] as AI
+}
+
+' Main Chat Flow
+Student -> ChatInput : "1. Type Question\nكتابة السؤال"
+ChatInput -> ChatAPI : "2. Send Message\nإرسال الرسالة"
+ChatAPI -> ChatHandler : "3. Process Request\nمعالجة الطلب"
+
+' Context Building
+ChatHandler -> SecureContext : "4. Get Secure Context\nالحصول على السياق الآمن"
+SecureContext -> Database : "5. Query Student Data\nاستعلام بيانات الطالب"
+Database -> Students : "6. Get Student Info\nالحصول على معلومات الطالب"
+Database -> Enrollments : "7. Get Enrollments\nالحصول على التسجيلات"
+Database -> Courses : "8. Get Courses\nالحصول على المقررات"
+Database --> SecureContext : "9. Student Context\nسياق الطالب"
+SecureContext --> ChatHandler : "10. Secure Context\nالسياق الآمن"
+
+' Memory Retrieval
+ChatHandler -> MemoryService : "11. Get Conversation History\nالحصول على تاريخ المحادثة"
+MemoryService -> Database : "12. Query Messages\nاستعلام الرسائل"
+Database -> Conversations : "13. Get Conversation\nالحصول على المحادثة"
+Database -> Messages : "14. Get Messages\nالحصول على الرسائل"
+Database --> MemoryService : "15. Conversation History\nتاريخ المحادثة"
+MemoryService --> ChatHandler : "16. Previous Context\nالسياق السابق"
+
+' RAG Retrieval
+ChatHandler -> HybridRAG : "17. Retrieve Relevant Info\nاسترجاع المعلومات ذات الصلة"
+HybridRAG -> RAGQuery : "18. Vector Search\nالبحث المتجهي"
+RAGQuery -> Qdrant : "19. Query Vector DB\nاستعلام قاعدة البيانات المتجهية"
+Qdrant --> RAGQuery : "20. Relevant Documents\nالمستندات ذات الصلة"
+HybridRAG -> Neo4j : "21. Graph Query\nاستعلام بياني"
+Neo4j --> HybridRAG : "22. Related Courses/Paths\nالمقررات/المسارات ذات الصلة"
+HybridRAG --> ChatHandler : "23. Combined Knowledge\nالمعرفة المجمعة"
+
+' Response Generation
+ChatHandler -> ContextBuilder : "24. Build Complete Context\nبناء السياق الكامل"
+ContextBuilder -> ResponseGen : "25. Generate Response\nإنشاء الرد"
+ResponseGen -> AI : "26. LLM Request with Context\nطلب LLM مع السياق"
+
+AI -> AI : "27. Process & Generate\nالمعالجة والإنشاء"
+AI --> ResponseGen : "28. AI Response\nرد الذكاء الاصطناعي"
+
+ResponseGen -> ChatHandler : "29. Formatted Response\nالرد المنسق"
+
+' Save to Database
+ChatHandler -> Database : "30. Save Messages\nحفظ الرسائل"
+Database -> Messages : "31. Save User Message\nحفظ رسالة المستخدم"
+Database -> Messages : "32. Save AI Response\nحفظ رد الذكاء الاصطناعي"
+Database --> ChatHandler : "33. Messages Saved\nالرسائل محفوظة"
+
+ChatHandler --> ChatAPI : "34. Return Response\nإرجاع الرد"
+ChatAPI --> ChatInput : "35. Response Received\nتم استلام الرد"
+ChatInput -> ChatMessage : "36. Display Message\nعرض الرسالة"
+ChatMessage --> Student : "37. Show Answer\nعرض الإجابة"
+
+' Thinking Process (Optional)
+ChatHandler -> Thinking : "38. Show Thinking Process\nعرض عملية التفكير"
+Thinking --> Student : "39. Display Thinking\nعرض التفكير"
+
+note right of ChatHandler
+  **الدردشة الذكية**
+  تجمع بين:
+  - السياق الشخصي للطالب
+  - تاريخ المحادثة
+  - المعرفة من RAG
+  - البيانات البيانية
+  - الذكاء الاصطناعي
+end note
+
+note right of HybridRAG
+  **RAG الهجين**
+  يجمع بين:
+  - Vector Search (Qdrant)
+  - Graph Query (Neo4j)
+  - Semantic Understanding
+  - Contextual Relevance
+end note
+
+note right of SecureContext
+  **السياق الآمن**
+  يضمن:
+  - خصوصية بيانات الطالب
+  - RLS Policies
+  - صلاحيات الوصول
+  - معلومات دقيقة فقط
+end note
+
+@enduml

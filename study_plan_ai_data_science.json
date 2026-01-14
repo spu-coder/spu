@@ -1,0 +1,591 @@
+{
+  "major": "Artificial Intelligence & Data Science",
+  "major_arabic": "هندسة الذكاء الصنعي وعلوم البيانات",
+  "description": "الخطة الدراسية الكاملة لتخصص هندسة الذكاء الصنعي وعلوم البيانات - جامعة خاصة سورية",
+  "total_semesters": 10,
+  "semesters": [
+    {
+      "semester": 1,
+      "year": 1,
+      "courses": [
+        {
+          "code": "ENGL101",
+          "name_english": "English Language I",
+          "name_arabic": "اللغة الإنكليزية (1)",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "PHYS101",
+          "name_english": "Physics I",
+          "name_arabic": "الفيزياء (1)",
+          "prerequisites": [],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "MATH101",
+          "name_english": "Discrete Mathematics",
+          "name_arabic": "الرياضيات المتقطعة",
+          "prerequisites": [],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "MATH102",
+          "name_english": "Calculus I",
+          "name_arabic": "التحليل الرياضي (1)",
+          "prerequisites": [],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS101",
+          "name_english": "Introduction to Algorithms and Prog.",
+          "name_arabic": "مدخل إلى الخوارزميات والبرمجة",
+          "prerequisites": [],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "MATH103",
+          "name_english": "Linear Algebra and Matrix Theory",
+          "name_arabic": "الجبر الخطي ونظرية المصفوفات",
+          "prerequisites": [],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "MATH104",
+          "name_english": "Restorative Mathematics",
+          "name_arabic": "رياضيات ترميمية",
+          "prerequisites": [],
+          "type": "-",
+          "type_english": "Optional/Remedial"
+        }
+      ]
+    },
+    {
+      "semester": 2,
+      "year": 1,
+      "courses": [
+        {
+          "code": "ENGL102",
+          "name_english": "English Language II",
+          "name_arabic": "اللغة الإنكليزية (2)",
+          "prerequisites": ["ENGL101"],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "EE101",
+          "name_english": "Electric Circuits I",
+          "name_arabic": "الدارات الكهربائية (1)",
+          "prerequisites": ["PHYS101"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "PHYS102",
+          "name_english": "Physics II",
+          "name_arabic": "الفيزياء (2)",
+          "prerequisites": ["PHYS101"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS102",
+          "name_english": "Logic Circuits",
+          "name_arabic": "الدارات المنطقية",
+          "prerequisites": ["PHYS101"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "MATH105",
+          "name_english": "Calculus II",
+          "name_arabic": "التحليل الرياضي (2)",
+          "prerequisites": ["MATH102"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS103",
+          "name_english": "Programming I",
+          "name_arabic": "البرمجة (1)",
+          "prerequisites": ["CS101"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "year": 2,
+      "courses": [
+        {
+          "code": "ENGL201",
+          "name_english": "English for Engineers",
+          "name_arabic": "اللغة الإنكليزية للمهندسين",
+          "prerequisites": ["ENGL102"],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "CS201",
+          "name_english": "Computer Architecture I",
+          "name_arabic": "بنيان الحواسيب (1)",
+          "prerequisites": ["CS102"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "MATH201",
+          "name_english": "Probabilities & Statistics",
+          "name_arabic": "الاحتمالات والإحصاء",
+          "prerequisites": ["MATH105"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS202",
+          "name_english": "Fundamentals of Database",
+          "name_arabic": "أساسيات قواعد البيانات",
+          "prerequisites": ["CS103"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS204",
+          "name_english": "Programming II",
+          "name_arabic": "البرمجة (2)",
+          "prerequisites": ["CS103"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 4,
+      "year": 2,
+      "courses": [
+        {
+          "code": "GEN101",
+          "name_english": "Computer Skills",
+          "name_arabic": "مهارات الحاسوب",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "CS205",
+          "name_english": "Algorithms & Data Structures I",
+          "name_arabic": "الخوارزميات وبنى المعطيات (1)",
+          "prerequisites": ["CS204"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "MATH202",
+          "name_english": "Differential Equations and Transformations",
+          "name_arabic": "المعادلات التفاضلية والتحويلات",
+          "prerequisites": ["MATH105"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS206",
+          "name_english": "Introduction To Software Engineering",
+          "name_arabic": "مدخل إلى هندسة البرمجيات",
+          "prerequisites": ["CS202"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS207",
+          "name_english": "Computational Theory",
+          "name_arabic": "نظرية الحوسبة",
+          "prerequisites": ["MATH101"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS208",
+          "name_english": "Programming III",
+          "name_arabic": "البرمجة (3)",
+          "prerequisites": ["CS204"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "year": 3,
+      "courses": [
+        {
+          "code": "CS301",
+          "name_english": "Data Communication",
+          "name_arabic": "تراسل المعطيات",
+          "prerequisites": ["CS201"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS302",
+          "name_english": "Operating Systems I",
+          "name_arabic": "نظم التشغيل (1)",
+          "prerequisites": ["CS201", "CS205"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS303",
+          "name_english": "Computer Architecture II",
+          "name_arabic": "بنيان الحواسيب (2)",
+          "prerequisites": ["CS201"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS304",
+          "name_english": "Compiler Design",
+          "name_arabic": "تصميم المترجمات",
+          "prerequisites": ["CS207"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "AI301",
+          "name_english": "Introduction to Artificial Intelligence",
+          "name_arabic": "مدخل إلى الذكاء الصنعي",
+          "prerequisites": ["CS205"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS305",
+          "name_english": "Algorithms & Data Structures II",
+          "name_arabic": "الخوارزميات وبنى المعطيات (2)",
+          "prerequisites": ["CS205"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "MATH301",
+          "name_english": "Game Theory",
+          "name_arabic": "نظرية الألعاب",
+          "prerequisites": ["CS305"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "year": 3,
+      "courses": [
+        {
+          "code": "GEN102",
+          "name_english": "Communication Skills",
+          "name_arabic": "مهارات التواصل",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "CS306",
+          "name_english": "Information Theory",
+          "name_arabic": "نظرية المعلومات",
+          "prerequisites": ["MATH201"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS307",
+          "name_english": "Computer Networks",
+          "name_arabic": "شبكات الحاسوب",
+          "prerequisites": ["CS301"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS308",
+          "name_english": "Distributed Systems & Cloud Computing",
+          "name_arabic": "النظم الموزعة والحوسبة السحابية",
+          "prerequisites": ["CS302"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "MATH302",
+          "name_english": "Numerical Analysis",
+          "name_arabic": "التحليل العددي",
+          "prerequisites": ["MATH202"],
+          "type": "متطلب كلية",
+          "type_english": "College Requirement"
+        },
+        {
+          "code": "CS309",
+          "name_english": "Database Systems",
+          "name_arabic": "نظم قواعد البيانات",
+          "prerequisites": ["CS202"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "year": 4,
+      "specialization": "AI Specialization",
+      "courses": [
+        {
+          "code": "GEN103",
+          "name_english": "Project Management",
+          "name_arabic": "إدارة المشاريع",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "GEN104",
+          "name_english": "Arabic Language",
+          "name_arabic": "اللغة العربية",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "AI401",
+          "name_english": "Statistical Techniques for Data Science",
+          "name_arabic": "تقانات إحصائية في علوم البيانات",
+          "prerequisites": ["MATH201"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI402",
+          "name_english": "Image Processing & Analysis",
+          "name_arabic": "معالجة الصور وتحليلها",
+          "prerequisites": ["MATH302"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "CS401",
+          "name_english": "Advanced Database",
+          "name_arabic": "قواعد البيانات المتقدمة",
+          "prerequisites": ["CS309"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "MATH401",
+          "name_english": "Numerical Modeling",
+          "name_arabic": "النمذجة العددية",
+          "prerequisites": ["MATH202"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "AI403",
+          "name_english": "Introduction to Robotics",
+          "name_arabic": "مدخل إلى الروبوتية",
+          "prerequisites": ["AI301"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        }
+      ]
+    },
+    {
+      "semester": 8,
+      "year": 4,
+      "specialization": "AI Specialization",
+      "courses": [
+        {
+          "code": "GEN105",
+          "name_english": "Introduction to Management",
+          "name_arabic": "مدخل إلى الإدارة",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "ENGL301",
+          "name_english": "English Language III",
+          "name_arabic": "اللغة الإنكليزية (3)",
+          "prerequisites": ["ENGL102"],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "AI404",
+          "name_english": "Introduction to Machine Learning",
+          "name_arabic": "مدخل إلى تعلم الآلة",
+          "prerequisites": ["AI301"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI405",
+          "name_english": "Introduction to Big Data",
+          "name_arabic": "مدخل إلى البيانات الكبيرة",
+          "prerequisites": ["CS401"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI406",
+          "name_english": "Advanced Artificial Intelligence",
+          "name_arabic": "الذكاء الصنعي المتقدم",
+          "prerequisites": ["AI301"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI407",
+          "name_english": "Introduction to Deep Learning",
+          "name_arabic": "مدخل إلى التعلم العميق",
+          "prerequisites": ["AI404"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "PROJ401",
+          "name_english": "Junior Project",
+          "name_arabic": "مشروع فصلي",
+          "prerequisites": ["100_credits"],
+          "type": "مشروع",
+          "type_english": "Project"
+        }
+      ]
+    },
+    {
+      "semester": 9,
+      "year": 5,
+      "specialization": "AI Specialization",
+      "courses": [
+        {
+          "code": "GEN106",
+          "name_english": "Scientific Thinking",
+          "name_arabic": "التفكير العلمي",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "AI501",
+          "name_english": "Introduction to Computer Vision",
+          "name_arabic": "مدخل إلى الرؤية الحاسوبية",
+          "prerequisites": ["AI402", "AI404"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI502",
+          "name_english": "Expert Systems",
+          "name_arabic": "النظم الخبيرة",
+          "prerequisites": ["AI301"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI503",
+          "name_english": "Natural Language Processing",
+          "name_arabic": "معالجة اللغات الطبيعية",
+          "prerequisites": ["AI301"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "AI504",
+          "name_english": "Practical Machine Learning and Deep Learning",
+          "name_arabic": "جوانب عملية في تعلم الآلة والتعلم العميق",
+          "prerequisites": ["AI407"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "PROJ501",
+          "name_english": "Senior Project I",
+          "name_arabic": "مشروع تخرج (1)",
+          "prerequisites": ["PROJ401"],
+          "type": "مشروع",
+          "type_english": "Project"
+        }
+      ]
+    },
+    {
+      "semester": 10,
+      "year": 5,
+      "specialization": "AI Specialization",
+      "courses": [
+        {
+          "code": "GEN107",
+          "name_english": "Organization Management",
+          "name_arabic": "إدارة التنظيم",
+          "prerequisites": ["GEN105"],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "GEN108",
+          "name_english": "Introduction To IT Entrepreneurship",
+          "name_arabic": "مدخل إلى ريادة الأعمال في تقانة المعلومات",
+          "prerequisites": [],
+          "type": "متطلب جامعة",
+          "type_english": "University Requirement"
+        },
+        {
+          "code": "CS501",
+          "name_english": "Information Retrieval",
+          "name_arabic": "استرجاع المعلومات",
+          "prerequisites": ["CS309"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "CS502",
+          "name_english": "Management Information Systems",
+          "name_arabic": "نظم المعلومات الإدارية",
+          "prerequisites": ["CS309"],
+          "type": "متطلب تخصص",
+          "type_english": "Major Requirement"
+        },
+        {
+          "code": "AI505",
+          "name_english": "Practical Artificial Intelligence",
+          "name_arabic": "الذكاء الصنعي العملي",
+          "prerequisites": ["AI406"],
+          "type": "تخصص دقيق",
+          "type_english": "AI Specialization Course"
+        },
+        {
+          "code": "PROJ502",
+          "name_english": "Senior Project II",
+          "name_arabic": "مشروع تخرج (2)",
+          "prerequisites": ["PROJ501"],
+          "type": "مشروع",
+          "type_english": "Project"
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "specialization_courses": "المواد المميزة بـ 'تخصص دقيق' هي المواد الخاصة بمسار هندسة الذكاء الصنعي والتي تميزه عن باقي تخصصات الكلية",
+    "prerequisites": "تم تحديد المتطلبات السابقة (Prerequisites) بناءً على الأسهم في المخطط وعواميد 'PreReq' في الجداول",
+    "semesters_1_6": "السنوات المشتركة (الفصول 1-6)",
+    "semesters_7_10": "الفصول التخصصية للذكاء الاصطناعي (الفصول 7-10)"
+  },
+  "statistics": {
+    "total_courses": 70,
+    "university_requirements": 11,
+    "college_requirements": 10,
+    "major_requirements": 33,
+    "ai_specialization_courses": 13,
+    "projects": 3,
+    "total_semesters": 10
+  }
+}

@@ -1,0 +1,299 @@
+@startuml Edge Functions
+title هيكل Edge Functions - Edge Functions Structure\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+skinparam ArrowColor {
+  Request #2196F3
+  Response #4CAF50
+  Internal #FF9800
+}
+
+' ============================================================================
+' التخطيط العمودي (من الأعلى للأسفل)
+' ============================================================================
+
+' الطبقة 1: الواجهة الأمامية (أعلى)
+rectangle "Frontend\nالواجهة الأمامية" as Frontend #E3F2FD
+
+' الطبقة 2: Edge Functions - دوال الحافة (وسط)
+rectangle "Supabase Edge Functions\n(Deno Runtime - 35+ Functions)" as EdgeFunctions #FFF3E0
+
+' ============================================================================
+' مجموعة 1: دوال الدردشة
+' ============================================================================
+rectangle "Chat Functions\nدوال الدردشة" #E1F5FE {
+  [agentic-chat] as AgenticChat #B3E5FC
+  [chat] as Chat #81D4FA
+  [rag-query] as RAGQuery #4FC3F7
+  [hybrid-rag] as HybridRAG #29B6F6
+  [secure-chat-context] as SecureChat #0277BD
+  [memory-service] as MemoryService #01579B
+}
+
+' ============================================================================
+' مجموعة 2: دوال التحليل
+' ============================================================================
+rectangle "Analysis Functions\nدوال التحليل" #FFF9C4 {
+  [academic-analysis] as AcademicAnalysis #FFECB3
+  [early-warning] as EarlyWarning #FFE082
+  [simulator-ai] as SimulatorAI #FFD54F
+  [deadline-ai] as DeadlineAI #FFC107
+}
+
+' ============================================================================
+' مجموعة 3: خدمات الذكاء الاصطناعي
+' ============================================================================
+rectangle "AI Services\nخدمات الذكاء الاصطناعي" #FFE0B2 {
+  [career-ai] as CareerAI #FFCC80
+  [wellness-ai] as WellnessAI #FFB74D
+  [peer-matching-ai] as PeerMatching #FFA726
+}
+
+' ============================================================================
+' مجموعة 4: RAG والبحث المتجهي
+' ============================================================================
+rectangle "RAG & Vector Search\nالبحث المتجهي" #F3E5F5 {
+  [vector-search] as VectorSearch #E1BEE7
+  [generate-embeddings] as GenerateEmbed #CE93D8
+  [rag-upload] as RAGUpload #BA68C8
+  [unified-knowledge-query] as UnifiedQuery #AB47BC
+}
+
+' ============================================================================
+' مجموعة 5: قاعدة البيانات البيانية
+' ============================================================================
+rectangle "Graph & Neo4j\nقاعدة البيانات البيانية" #E8F5E9 {
+  [graph-query] as GraphQuery #C8E6C9
+  [neo4j-query] as Neo4jQuery #A5D6A7
+  [sync-neo4j] as SyncNeo4j #81C784
+  [qdrant-sync] as QdrantSync #66BB6A
+}
+
+' ============================================================================
+' مجموعة 6: استيراد البيانات
+' ============================================================================
+rectangle "Data Import\nاستيراد البيانات" #FFCDD2 {
+  [student-data-import] as StudentImport #FFAB91
+  [course-data-import] as CourseImport #FF8A65
+  [import-student-records] as ImportRecords #FF7043
+  [extract-course-pdf] as ExtractPDF #FF5722
+}
+
+' ============================================================================
+' مجموعة 7: الإدارة
+' ============================================================================
+rectangle "Management\nالإدارة" #FCE4EC {
+  [admin-operations] as AdminOps #F8BBD0
+  [seed-users] as SeedUsers #F48FB1
+  [check-achievements] as CheckAchieve #F06292
+  [cleanup-job] as CleanupJob #EC407A
+}
+
+' ============================================================================
+' مجموعة 8: الأدوات المساعدة
+' ============================================================================
+rectangle "Utilities\nالأدوات المساعدة" #FFF3E0 {
+  [cache-service] as CacheService #FFE0B2
+  [study-materials] as StudyMaterials #FFCC80
+  [lookup-student-email] as LookupEmail #FFB74D
+  [link-student] as LinkStudent #FFA726
+}
+
+' ============================================================================
+' الطبقة 3: الخدمات الخارجية (أسفل)
+' ============================================================================
+rectangle "External Services\nالخدمات الخارجية" as External #F3E5F5 {
+  [PostgreSQL\nDatabase] as Postgres
+  [Neo4j\nGraph DB] as Neo4j
+  [Qdrant\nVector DB] as Qdrant
+  [OpenAI/Anthropic\nAI APIs] as AI
+}
+
+' ============================================================================
+' التدفق العمودي من الأعلى للأسفل
+' ============================================================================
+
+' Frontend -> Edge Functions (طلب)
+Frontend -[#2196F3]-> EdgeFunctions : "HTTP Requests\nطلبات HTTP"
+
+' Edge Functions -> Frontend (استجابة)
+EdgeFunctions -[#4CAF50]-> Frontend : "HTTP Responses\nاستجابات HTTP"
+
+' Edge Functions -> External Services (طلب)
+EdgeFunctions -[#2196F3]-> External : "Service Requests\nطلبات الخدمات"
+
+' External Services -> Edge Functions (استجابة)
+External -[#4CAF50]-> EdgeFunctions : "Service Responses\nاستجابات الخدمات"
+
+' ============================================================================
+' تفاصيل التدفق: الواجهة إلى دوال الدردشة
+' ============================================================================
+Frontend -[#2196F3]-> AgenticChat : "Chat Request\nطلب دردشة"
+AgenticChat -[#4CAF50]-> Frontend : "Chat Response\nرد الدردشة"
+
+Frontend -[#2196F3]-> Chat : "Simple Chat\nدردشة بسيطة"
+Chat -[#4CAF50]-> Frontend : "Response\nالاستجابة"
+
+' تفاصيل التدفق: الواجهة إلى دوال التحليل
+Frontend -[#2196F3]-> AcademicAnalysis : "Analysis Request\nطلب تحليل"
+AcademicAnalysis -[#4CAF50]-> Frontend : "Analysis Result\nنتيجة التحليل"
+
+Frontend -[#2196F3]-> EarlyWarning : "Warning Check\nفحص الإنذار"
+EarlyWarning -[#4CAF50]-> Frontend : "Warning Status\nحالة الإنذار"
+
+Frontend -[#2196F3]-> SimulatorAI : "Simulation Request\nطلب محاكاة"
+SimulatorAI -[#4CAF50]-> Frontend : "Simulation Result\nنتيجة المحاكاة"
+
+' تفاصيل التدفق: الواجهة إلى خدمات AI
+Frontend -[#2196F3]-> CareerAI : "Career Request\nطلب إرشاد مهني"
+CareerAI -[#4CAF50]-> Frontend : "Career Advice\nالنصيحة المهنية"
+
+Frontend -[#2196F3]-> WellnessAI : "Wellness Check\nفحص الرفاهية"
+WellnessAI -[#4CAF50]-> Frontend : "Wellness Report\nتقرير الرفاهية"
+
+' تفاصيل التدفق: الواجهة إلى استيراد البيانات
+Frontend -[#2196F3]-> StudentImport : "Import Request\nطلب استيراد"
+StudentImport -[#4CAF50]-> Frontend : "Import Result\nنتيجة الاستيراد"
+
+Frontend -[#2196F3]-> AdminOps : "Admin Request\nطلب إداري"
+AdminOps -[#4CAF50]-> Frontend : "Admin Result\nنتيجة إدارية"
+
+' ============================================================================
+' التدفق بين Edge Functions (عمليات داخلية)
+' ============================================================================
+AgenticChat -[#FF9800]-> RAGQuery : "RAG Query\nاستعلام RAG"
+AgenticChat -[#FF9800]-> MemoryService : "Get Memory\nالحصول على الذاكرة"
+AgenticChat -[#FF9800]-> HybridRAG : "Hybrid Search\nبحث هجين"
+AgenticChat -[#FF9800]-> SecureChat : "Get Context\nالحصول على السياق"
+
+Chat -[#FF9800]-> MemoryService : "Memory Access\nالوصول للذاكرة"
+RAGQuery -[#FF9800]-> HybridRAG : "Vector Search\nالبحث المتجهي"
+RAGUpload -[#FF9800]-> GenerateEmbed : "Generate Embeddings\nإنشاء التضمينات"
+
+' ============================================================================
+' التدفق إلى PostgreSQL
+' ============================================================================
+AcademicAnalysis -[#2196F3]-> Postgres : "Query Data\nاستعلام البيانات"
+Postgres -[#4CAF50]-> AcademicAnalysis : "Data\nالبيانات"
+
+EarlyWarning -[#2196F3]-> Postgres : "Query Performance\nاستعلام الأداء"
+Postgres -[#4CAF50]-> EarlyWarning : "Performance Data\nبيانات الأداء"
+
+SimulatorAI -[#2196F3]-> Postgres : "Query Records\nاستعلام السجلات"
+Postgres -[#4CAF50]-> SimulatorAI : "Records\nالسجلات"
+
+DeadlineAI -[#2196F3]-> Postgres : "Query Deadlines\nاستعلام المواعيد"
+Postgres -[#4CAF50]-> DeadlineAI : "Deadline Data\nبيانات المواعيد"
+
+SecureChat -[#2196F3]-> Postgres : "Context Query\nاستعلام السياق"
+Postgres -[#4CAF50]-> SecureChat : "Context\nالسياق"
+
+MemoryService -[#2196F3]-> Postgres : "Query Messages\nاستعلام الرسائل"
+Postgres -[#4CAF50]-> MemoryService : "Messages\nالرسائل"
+
+PeerMatching -[#2196F3]-> Postgres : "Query Profiles\nاستعلام الملفات"
+Postgres -[#4CAF50]-> PeerMatching : "Profiles\nالملفات"
+
+RAGUpload -[#2196F3]-> Postgres : "Store Documents\nتخزين المستندات"
+Postgres -[#4CAF50]-> RAGUpload : "Stored\nمحفوظ"
+
+StudentImport -[#2196F3]-> Postgres : "Insert Students\nإدراج الطلاب"
+Postgres -[#4CAF50]-> StudentImport : "Inserted\nتم الإدراج"
+
+CourseImport -[#2196F3]-> Postgres : "Insert Courses\nإدراج المقررات"
+Postgres -[#4CAF50]-> CourseImport : "Inserted\nتم الإدراج"
+
+AdminOps -[#2196F3]-> Postgres : "Admin Query\nاستعلام إداري"
+Postgres -[#4CAF50]-> AdminOps : "Result\nالنتيجة"
+
+CheckAchieve -[#2196F3]-> Postgres : "Check Conditions\nفحص الشروط"
+Postgres -[#4CAF50]-> CheckAchieve : "Results\nالنتائج"
+
+CacheService -[#2196F3]-> Postgres : "Cache Data\nبيانات التخزين"
+Postgres -[#4CAF50]-> CacheService : "Cached\nمخزن"
+
+' ============================================================================
+' التدفق إلى Neo4j
+' ============================================================================
+GraphQuery -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> GraphQuery : "Graph Data\nالبيانات البيانية"
+
+Neo4jQuery -[#2196F3]-> Neo4j : "Neo4j Query\nاستعلام Neo4j"
+Neo4j -[#4CAF50]-> Neo4jQuery : "Results\nالنتائج"
+
+SyncNeo4j -[#2196F3]-> Neo4j : "Sync Data\nمزامنة البيانات"
+Neo4j -[#4CAF50]-> SyncNeo4j : "Synced\nتمت المزامنة"
+
+CareerAI -[#2196F3]-> Neo4j : "Query Career Paths\nاستعلام المسارات"
+Neo4j -[#4CAF50]-> CareerAI : "Career Paths\nالمسارات"
+
+HybridRAG -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> HybridRAG : "Graph Results\nالنتائج البيانية"
+
+UnifiedQuery -[#2196F3]-> Neo4j : "Graph Query\nاستعلام بياني"
+Neo4j -[#4CAF50]-> UnifiedQuery : "Graph Results\nالنتائج البيانية"
+
+' ============================================================================
+' التدفق إلى Qdrant
+' ============================================================================
+VectorSearch -[#2196F3]-> Qdrant : "Vector Search\nالبحث المتجهي"
+Qdrant -[#4CAF50]-> VectorSearch : "Vector Results\nنتائج المتجهات"
+
+RAGQuery -[#2196F3]-> Qdrant : "Vector Query\nاستعلام متجهي"
+Qdrant -[#4CAF50]-> RAGQuery : "Similar Vectors\nمتجهات مشابهة"
+
+HybridRAG -[#2196F3]-> Qdrant : "Vector Search\nالبحث المتجهي"
+Qdrant -[#4CAF50]-> HybridRAG : "Vector Results\nنتائج المتجهات"
+
+GenerateEmbed -[#2196F3]-> Qdrant : "Store Embeddings\nتخزين التضمينات"
+Qdrant -[#4CAF50]-> GenerateEmbed : "Stored\nمحفوظ"
+
+QdrantSync -[#2196F3]-> Qdrant : "Sync Vectors\nمزامنة المتجهات"
+Qdrant -[#4CAF50]-> QdrantSync : "Synced\nتمت المزامنة"
+
+' ============================================================================
+' التدفق إلى AI Services
+' ============================================================================
+AgenticChat -[#2196F3]-> AI : "LLM Request\nطلب LLM"
+AI -[#4CAF50]-> AgenticChat : "LLM Response\nرد LLM"
+
+Chat -[#2196F3]-> AI : "LLM Request\nطلب LLM"
+AI -[#4CAF50]-> Chat : "LLM Response\nرد LLM"
+
+CareerAI -[#2196F3]-> AI : "Career Advice Request\nطلب نصيحة"
+AI -[#4CAF50]-> CareerAI : "Career Advice\nالنصيحة"
+
+WellnessAI -[#2196F3]-> AI : "Wellness Analysis\nطلب تحليل"
+AI -[#4CAF50]-> WellnessAI : "Analysis Result\nنتيجة التحليل"
+
+GenerateEmbed -[#2196F3]-> AI : "Embedding Request\nطلب تضمينات"
+AI -[#4CAF50]-> GenerateEmbed : "Embeddings\nالتضمينات"
+
+note right of Frontend
+  **الواجهة الأمامية**
+  - React 18 + TypeScript
+  - 29 صفحة رئيسية
+  - 50+ مكون UI
+end note
+
+note right of EdgeFunctions
+  **35+ Edge Function**
+  - تعمل على Deno Runtime
+  - تستخدم Supabase SDK
+  - مقسمة إلى 8 مجموعات وظيفية
+end note
+
+note right of External
+  **الخدمات الخارجية**
+  - PostgreSQL: قاعدة البيانات الرئيسية
+  - Neo4j: قاعدة البيانات البيانية
+  - Qdrant: قاعدة البيانات المتجهية
+  - AI APIs: خدمات الذكاء الاصطناعي
+end note
+
+@enduml

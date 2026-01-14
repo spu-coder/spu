@@ -1,0 +1,197 @@
+@startuml هيكل قاعدة البيانات
+title هيكل قاعدة البيانات - Database Schema\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+
+skinparam linetype ortho
+
+entity "profiles\nالملفات الشخصية" as profiles {
+  * id : UUID <<PK>>
+  --
+  * user_id : UUID <<FK>>
+  * full_name : TEXT
+  * full_name_ar : TEXT
+  * email : TEXT
+  * phone : TEXT
+  * avatar_url : TEXT
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "user_roles\nأدوار المستخدمين" as roles {
+  * id : UUID <<PK>>
+  --
+  * user_id : UUID <<FK>>
+  * role : app_role
+  * created_at : TIMESTAMPTZ
+}
+
+entity "students\nالطلاب" as students {
+  * id : UUID <<PK>>
+  --
+  * user_id : UUID <<FK>>
+  * student_id : TEXT <<unique>>
+  * department : TEXT
+  * major : TEXT
+  * year_level : INTEGER
+  * gpa : NUMERIC(3,2)
+  * total_credits : INTEGER
+  * xp_points : INTEGER
+  * level : INTEGER
+  * streak_days : INTEGER
+  * last_activity_at : TIMESTAMPTZ
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "courses\nالمقررات" as courses {
+  * id : UUID <<PK>>
+  --
+  * code : TEXT <<unique>>
+  * name : TEXT
+  * name_ar : TEXT
+  * department : TEXT
+  * credits : INTEGER
+  * difficulty_score : NUMERIC
+  * pass_rate : NUMERIC
+  * prerequisites : JSONB
+  * description : TEXT
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "enrollments\nالتسجيلات" as enrollments {
+  * id : UUID <<PK>>
+  --
+  * student_id : UUID <<FK>>
+  * course_id : UUID <<FK>>
+  * academic_year : TEXT
+  * semester : TEXT
+  * status : TEXT
+  * grade : NUMERIC
+  * letter_grade : TEXT
+  * grade_points : NUMERIC
+  * registered_hours : INTEGER
+  * completed_hours : INTEGER
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "achievements\nالإنجازات" as achievements {
+  * id : UUID <<PK>>
+  --
+  * code : TEXT <<unique>>
+  * name : TEXT
+  * name_ar : TEXT
+  * description : TEXT
+  * description_ar : TEXT
+  * icon : TEXT
+  * xp_reward : INTEGER
+  * category : TEXT
+  * created_at : TIMESTAMPTZ
+}
+
+entity "student_achievements\nإنجازات الطلاب" as student_achievements {
+  * id : UUID <<PK>>
+  --
+  * student_id : UUID <<FK>>
+  * achievement_id : UUID <<FK>>
+  * unlocked_at : TIMESTAMPTZ
+}
+
+entity "chat_conversations\nالمحادثات" as conversations {
+  * id : UUID <<PK>>
+  --
+  * user_id : UUID <<FK>>
+  * title : TEXT
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "chat_messages\nالرسائل" as messages {
+  * id : UUID <<PK>>
+  --
+  * conversation_id : UUID <<FK>>
+  * user_id : UUID <<FK>>
+  * role : TEXT
+  * content : TEXT
+  * created_at : TIMESTAMPTZ
+}
+
+entity "rag_documents\nمستندات RAG" as rag_docs {
+  * id : UUID <<PK>>
+  --
+  * user_id : UUID <<FK>>
+  * title : TEXT
+  * file_name : TEXT
+  * file_path : TEXT
+  * content_text : TEXT
+  * status : TEXT
+  * has_embeddings : BOOLEAN
+  * created_at : TIMESTAMPTZ
+  * updated_at : TIMESTAMPTZ
+}
+
+entity "deadlines\nالمواعيد النهائية" as deadlines {
+  * id : UUID <<PK>>
+  --
+  * student_id : UUID <<FK>>
+  * title : TEXT
+  * description : TEXT
+  * due_date : TIMESTAMPTZ
+  * category : TEXT
+  * priority : TEXT
+  * completed : BOOLEAN
+  * created_at : TIMESTAMPTZ
+}
+
+' Relationships
+profiles ||--o{ roles : "has"
+profiles ||--|| students : "is"
+students ||--o{ enrollments : "enrolls in"
+courses ||--o{ enrollments : "has"
+students ||--o{ student_achievements : "earns"
+achievements ||--o{ student_achievements : "granted to"
+students ||--o{ conversations : "creates"
+conversations ||--o{ messages : "contains"
+students ||--o{ rag_docs : "uploads"
+students ||--o{ deadlines : "has"
+
+note right of profiles
+  **الملفات الشخصية**
+  معلومات المستخدم الأساسية
+  مرتبطة بـ auth.users
+end note
+
+note right of students
+  **الطلاب**
+  المعلومات الأكاديمية
+  نظام التحفيز (XP, Level)
+  النشاط والانخراط
+end note
+
+note right of courses
+  **المقررات**
+  معلومات المقررات الدراسية
+  الصعوبة ومعدل النجاح
+  المتطلبات السابقة
+end note
+
+note right of enrollments
+  **التسجيلات**
+  الربط بين الطلاب والمقررات
+  الدرجات والأداء
+  الساعات المسجلة/المنجزة
+end note
+
+note right of achievements
+  **الإنجازات**
+  نظام التحفيز والشارات
+  نقاط XP للمكافآت
+  تصنيفات مختلفة
+end note
+
+@enduml

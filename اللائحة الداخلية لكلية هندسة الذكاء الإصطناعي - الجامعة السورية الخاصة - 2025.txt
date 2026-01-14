@@ -1,0 +1,1778 @@
+اللائحة الداخلية لكلية هندسة الذكاء الاصطناعي
+ في الجامعة السورية الخاصة
+الفصل الأول
+رسالة الكلية، رؤيتها وأهدافها
+المادة 1-  رسالة الكلية:
+   تسعى الكلية في رسالتها إلى: 
+‌أ-	تزويد الطلبة بحقول المعرفة ومناهج التفكير والتحليل المبدع ليصبحوا متفوقين وقادرين على مواجهة تحديات العلوم الهندسية بمنظور معاصر، 
+‌ب-	توفير برامج تعليمية متقدمة في مجال الذكاء الاصطناعي، بما يتناسب مع المتطلبات المهنية الحديثة لمختلف تخصصات الكلية، وتوفير بيئة علمية وتقنية متطورة ومشجعة على الابتكار والالتزام بالمعايير الدولية ومتطلبات الاعتماد الأكاديمي، 
+‌ج-	توفير بيئة أكاديمية احترافية لأعضاء هيئة التدريس المتميزين والحفاظ عليهم والعمل بالتوازي على تطوير وتنمية الكفاءات الواعدة والمتميزة من خريجي الكلية؛ 
+‌د-	تشجيع الطلاب على المشاركة في النشاطات العلمية والإبداعية، وإقامة معارض تخصصية للمشاريع الطلابية، والمشاركة في المسابقات العلمية المختلفة كالمسابقة البرمجية الجامعية، ومسابقة أولمبياد الروبوت العالمي وغيرها.
+‌ه-	تشجيع البحث العلمي والدراسات العليا والتأليف والترجمة ونشر المعرفة العلمية في المجتمع عن طريق إقامة الندوات والمؤتمرات واللقاءات العلمية. 
+‌و-	بناء جسور من التعاون والتحالف الاستراتيجية والشراكة مع العديد من الجامعات والمؤسسات العلمية والمهنية الإقليمية والدولية.
+المادة 2- رؤية الكلية:
+تتطلع كلية هندسة الذكاء الاصطناعي في الجامعة السورية الخاصة إلى الريادة في نقل المعارف العلمية في مجال الذكاء الاصطناعي وتطبيقاته في كافة مجالات المعلوماتية والاتصالات وعلوم الروبوت والهندسة الطبية والمعلوماتية الحيوية، وتطوير المهارات الإبداعية، وتنمية المقدرات الهندسية، بشكل يتيح التميّز المستمر في أنشطتها المختلفة. 
+المادة 3- أهداف الكلية:
+‌أ-	تخريج أطر متفوقة علمياً وذات مهارات تنافسية بتوفير بيئة أكاديمية تتفاعل مع مستجدات العصر وتتأقلم معها؛
+‌ب-	التطوير المستمر للبرامج الكاديمية بما يتفق مع آخر متطلبات سوق العمل؛
+‌ج-	تزويد الطلبة بالمقدرات اللازمة لتحليل وتفسير الظواهر في بيئة الأعمال الهندسية، وتطوير قدراتهم ومهاراتهم في التفكير الناقد والإبداعي، وحل المشكلات، والقيادة في البيئة المعلوماتية، وتطوير وسائل البحث والتعلم وتطوير الكتب والمؤلفات الجامعية؛
+‌د-	التوليف بين المعرفة النظرية والمهارات التطبيقية في تخصصات الكلية لتضييق الهوة بين الدراسة الأكاديمية والحياة العملية بما يحقق المواءمة بين مخرجات التعلم وسوق العمل؛
+‌ه-	تطوير النظم الأكاديمية والتدريب المستمر للعناصر البشرية العاملة في الكلية لضمان مواكبة أعلى معايير الجودة في البيئة الأكاديمية والتطور التقاني؛ 
+‌و-	السعي الدؤوب لإثراء الساحة العلمية بالبحوث التطبيقية الجادة وتقديم الدراسات والاستشارات والتدريب في تخصصات الكلية لمؤسسات وقطاعات العمل المختلفة في المجتمع، بما يكفل سد الاحتياج من المهارات اللازمة، ورفع نطاق التفاعل بين الكلية والمجتمع؛
+الفصل الثاني
+أقسام الكلية والدرجات العلمية وتوزيع الساعات المعتمدة
+المادة 4- تتكون كلية هندسة الذكاء الاصطناعي من الأقسام الآتية:
+أ‌-	قسم هندسة البرمجيات ونظم المعلومات الذكية
+ب‌-	قسم هندسة الذكاء الاصطناعي وعلوم البيانات
+ت‌-	قسم هندسة نظم أمن المعلومات الذكية
+ث‌-	قسم هندسة الروبوت والنظم الذكية
+ج‌-	قسم هندسة الاتصالات الذكية
+ح‌-	قسم الهندسة الطبية الذكية والمعلوماتية الحيوية
+المادة 5- تمنح الجامعة السورية الخاصة بناءً على اقتراح مجلس كلية هندسة الذكاء الاصطناعي فيها درجة الإجازة في الاختصاصات الآتية:
+‌أ-	هندسة الذكاء الاصطناعي/هندسة البرمجيات ونظم المعلومات الذكية. 
+‌ب-	هندسة الذكاء الاصطناعي/هندسة الذكاء الاصطناعي وعلوم البيانات.
+‌ج-	هندسة الذكاء الاصطناعي/هندسة نظم أمن المعلومات الذكية.
+‌د-	هندسة الذكاء الاصطناعي/هندسة الروبوت والنظم الذكية.
+‌ه-	هندسة الذكاء الاصطناعي/هندسة الاتصالات الذكية.
+‌و-	هندسة الذكاء الاصطناعي/الهندسة الطبية الذكية والمعلوماتية الحيوية.
+‌ب-	المادة 6- مدة الدراسة في الكلية: مدة الدراسة من أجل الحصول على درجة الإجازة في الاختصاصات المذكورة أعلاه هي خمس سنوات دراسية موزعة على عشرة مستويات (فصول دراسية) بعد اجتياز الطالب /180/ ساعة معتمدة كحد أدنى.
+‌ج-	المادة 7- أ- تتوزع المقررات وعدد الساعات المعتمدة الإلزامية والاختيارية في الكلية وفق الآتي:
+النسبة	عدد الساعات المعتمدة	النوع
+8.33%	15	متطلبات الجامعة الإلزامية والاختيارية
+33.33%	60	متطلبات الكلية الإلزامية والاختيارية
+58،34%	105	متطلبات القسم (التخصص) الإلزامية والاختيارية
+100%	180	المجموع الكلي
+
+
+
+
+
+
+
+
+ب- متطلبات الحصول على درجة الاجازة الجامعية: 
+إن عدد الساعات المعتمدة المطلوبة للحصول على درجة الاجازة الجامعية (الإجازة في هندسة الذكاء الاصطناعي) في كل من الأقسام الستة في كلية هندسة الذكاء الاصطناعي هي (180) ساعة معتمدة كحد أدنى يدرسها الطالب وفق تعليمات هذه الخطة. 
+            ج- ترمز مقررات الخطة الدرسية في الكلية :
+العنصر المرمّز	عدد الخانات	الرموز المستخدمة
+الكلية	حرفان	AI	كلية هندسة الذكاء الاصطناعي
+نوع المقرّر	حرفان	FC	المتطلبات الإلزامية للكليّة 
+		FE	المتطلبات الاختيارية للكلية 
+		EC	المتطلبات الإلزامية لقسم هندسة البرمجيات ونظم المعلومات الذكية
+		EE	المتطلبات الاختيارية لقسم هندسة البرمجيات ونظم المعلومات الذكية
+		AC	المتطلبات الإلزامية لقسم هندسة الذكاء الاصطناعي وعلوم البيانات
+		AE	المتطلبات الاختيارية لقسم هندسة الذكاء الاصطناعي وعلوم البيانات
+		SC	المتطلبات الإلزامية لقسم هندسة أمن نظم المعلومات الذكية
+		SE	المتطلبات الاختيارية لقسم هندسة أمن نظم المعلومات الذكية
+		RC	المتطلبات الإلزامية لقسم هندسة الروبوت والنظم الذكية
+		RE	المتطلبات الاختيارية لقسم هندسة الروبوت والنظم الذكية
+		CC	المتطلبات الإلزامية لقسم هندسة الاتصالات الذكية
+		CE	المتطلبات الاختيارية لقسم هندسة الاتصالات الذكية
+		MC	المتطلبات الإلزامية لقسم الهندسة الطبية الذكية والمعلوماتية الحيوية
+		ME	المتطلبات الاختيارية لقسم الهندسة الطبية الذكية والمعلوماتية الحيوية
+المستوى	خانة واحدة	من 1 إلى 9، ويعبر 0 عن المستوى العاشر
+تسلسل المقرّر	خانتان	من 01 إلى 99
+المادة 8- تتوزع الساعات المعتمدة الإلزامية والاختيارية في الكلية وفق الآتي:
+أ‌-	متطلبات الجامعة ( 15 ساعة معتمدة): University Requirements (15 CH)  A-
+1-	متطلبات الجامعة الإلزامية (11 ساعات معتمدة)
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	الساعات المعتمدة
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+مهارات الحاسوب
+Computer Skills	UR-2-02	2	2	3	لا يوجد
+اللغة الإنكليزية –1 
+English Language-1	UR-2-03	3	-	3	لا يوجد
+اللغة الإنكليزية –2 
+English Language-2	UR-2-04	3	-	3	UR-2-03
+المجموع :	10	2	11	
+2-	متطلبات الجامعة الاختيارية (4) ساعة معتمدة يختارها الطالب من المقررات الآتية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	الساعات المعتمدة
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+اللغة الإنكليزية –3
+English Language-3	
+UR-2-10	2	-	2	UR-2-04
+مهارات التفكير والبحث العلمي
+Scientific Thinking	UR-2-07	2	-	2	لا يوجد
+لغة أجنبية حية ثانية - ألمانية
+Second Foreign Language	UR-2-13	2	-	2	لا يوجد
+لغة أجنبية حية ثانية - فرنسية
+Second Foreign Language	UR-2-14	2	-	2	لا يوجد
+علم الاجتماع
+Social Science	UR-2-06	2	-	2	لا يوجد
+مدخل إلى القانون
+Introduction to Law	UR-2-05	2	-	2	لا يوجد
+أساسيات الإدارة ومهاراتها
+Management Science	UR-2-08	2	-	2	لا يوجد
+علم البيئة
+Environmental Science	UR-2-09	2	-	2	لا يوجد
+ب‌-	متطلبات الكلية (60 ساعة معتمدة): B- Faculty Requirements (60)
+1-	متطلبات الكلية الإلزامية (56 ساعة معتمدة): 
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية CH	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى الخوارزميات والبرمجة
+Introduction to Algorithms and Programming	AIFC.1.01	2	2	3	لا يوجد
+الرياضيات المتقطعة
+Discrete Mathematics	AIFC.1.02	3	-	3	لا يوجد
+الجبر الخطي ونظرية المصفوفات
+Linear Algebra and Matrix Theory	AIFC.1.03	3	-	3	لا يوجد
+الفيزياء1
+Physics I	AIFC.1.04	2	2	3	لا يوجد
+التحليل الرياضي1
+Calculus I	AIFC.1.05	3	-	3	لا يوجد
+البرمجة1
+Programming I	AIFC.2.01	2	2	3	AIFC.1.01
+الدارات المنطقية
+Logic Circuits	AIFC.2.02	2	2	3	AIFC.1.04
++ 
+AIFC.1.02
+الدارات الكهربائية1
+Electric Circuits I	AIFC.2.03	2	2	3	AIFC.1.04
+الإحصاء والاحتمالات
+Probabilities & Statistics	AIFC.2.04	3	-	3	AIFC.1.05
+المعادلات التفاضلية والتحويلات
+Differential Equations and Transformations	AIFC.3.02	3	-	3	AIFC.2.04
+الفيزياء2
+Physics II	AIFC.3.03	2	2	3	AIFC.1.04
+بنيان الحواسيب1
+Computer Architecture I	AIFC.3.04	2	2	3	AIFC.2.02
+الخوارزميات وبنى المعطيات
+Algorithms & Data Structures	AIFC.3.05	2	2	3	AIFC.2.01
+أساسيات قواعد البيانات
+Fundamentals of Databases
+	AIFC.3.06	2	2	3	AIFC.2.01
+بنيان الحواسيب2
+Computer Architecture II	AIFC.4.01	2	2	3	AIFC.3.03
+مدخل إلى الذكاء الاصطناعي
+Introduction to Artificial Intelligence	AIFC.4.02	2	2	3	AIFC.3.05
+تقانات إحصائية في علوم البيانات
+Statistical Techniques for Data Science	AIAC.4.03	3	-	3	AIFC.2.04
+مدخل إلى تعلّم الآلة
+Introduction to Machine Learning	AIFC.5.01	2	2	3	AIFC.4.02
+الإنكليزية للمهندسين
+English for Engineers	AIFC.5.02	2	-	2	UR-2-03
+المجموع :	44	24	56	
+2-	متطلبات الكلية الاختيارية (4) ساعة معتمدة يختارها الطالب من المقررات الآتية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية CH	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مهارات التواصل
+Communication Skills	AIFE.6.01	2	-	2	لا يوجد
+إدارة المشاريع
+Project Management	AIFE.7.01	2	-	2	إنجاز 70 س.م
+إدارة المؤسسات
+Organization Management	AIFE.0.01	2	-	2	إنجاز 140 س.م
+الرياضيات الترميمية
+Restorative Mathematics	AIFE.1.01	3	2	4	لا يوجد
+ريادة الأعمال في الذكاء الإصطناعي
+Entrepreneurship with AI	AIFE.9.01	2	-	2	إنجاز 160 س.م
+ج- متطلبات القسم:
+1-	متطلبات قسم هندسة البرمجيات ونظم المعلومات الذكية: (105) س.م
+1-1-	المتطلبات الإلزامية: (99) س.م
+اسم المقرر
+ Subject Name	Code	عدد الساعات الأسبوعية CH	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+البرمجة المرئية
+Visual Programming	AIEC.4.01	2	2	3	AIFC.2.01
+نظرية الحوسبة
+Computational Theory
+	AIEC.4.02	3	-	3	AIFC.1.02
++ 
+AIFC.2.01
+مدخل إلى هندسة البرمجيات
+Introduction to Software Engineering	AIEC.4.03	2	2	3	AIFC.3.06
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+تصميم المترجمات
+Compiler Design	AIEC.5.03	2	2	3	AIEC.4.02
+بنيان البرمجيات
+Software Architecture	AIEC.5.04	3	-	3	AIEC.4.03
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIEC.5.02   + AIEC.6.03
+تطوير تطبيقات الويب
+Web Application Development	AIEC.6.06	2	2	3	AIEC.5.02
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	2	3	AIEC.6.02
+تصميم نظم البرمجيات
+Software System Design	AIEC.7.02	3	-	3	AIEC.5.04
+قواعد البيانات المتقدمة
+Advanced Database	AIEC.7.03	2	2	3	AIEC.6.04
+أمن نظم قواعد البيانات
+Database Systems Security	AISC.7.03	2	2	3	AIEC.6.04
+تطبيقات هندسة البرمجيات ونظم المعلومات الذكية
+Applications_SE	AIEC.7.04	1	2	2	إنجاز 70 س.م +  AIEC.5.04
+إدارة المشاريع البرمجيّة
+Software Project Management	AIEC.8.01	3	-	3	AIEC.5.04
+تطوير تطبيقات الموبايل
+Mobile Application Development	AIEC.8.02	2	2	3	AIEC.7.02
+اختبار البرمجيات
+Software Testing	AIEC.8.03	3	-	3	AIEC.5.04
+إدارة تشكيلة البرمجيّات
+Software Configuration Management	AIEC.8.04	3	-	3	AIEC.5.04
+مشروع فصلي هندسة البرمجيات ونظم المعلومات الذكية
+Junior_Project_SE	AIEC.8.05	2	4	4	إنجاز 100 س.م +   AIEC.7.04
+نماذج نضج البرمجيات
+Software Maturity Models	AIEC.9.01	3	-	3	AIEC.8.03
+التطوير الرشيق للبرمجيات
+Agile Software Development	AIEC.9.02	3	-	3	AIEC.5.04
+مدخل إلى الرؤية الحاسوبية
+Introduction to Computer Vision	AIAC.9.03	2	2	3	AIAC.7.01 + AIFC.5.01
+مدخل إلى لغات الاستعلام NoSQL
+Introduction to NoSQL	AIEC.9.03	2	2	3	AIEC.6.04
+مشروع تخرج1 هندسة البرمجيات ونظم المعلومات الذكية
+Senior_Project1_SE	AIEC.9.04	2	4	4	AIEC.8.05
+ضمان جودة البرمجيات
+Software Quality Assurance	AIEC.0.01	3	-	3	AIEC.8.03
+مشروع تخرج2 هندسة البرمجيات ونظم المعلومات الذكية
+Senior_Project2_SE	AIEC.0.02	2	6	5	إنجاز 159 س.م +   
+AIEC.9.04
+المجموع :	75	48	99	
+
+
+
+1-2-	المتطلبات الاختياريّة (6) س.م يختارها الطالب من المقررات التالية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+صيانة البرمجيّات والهندسة العكسيّة
+ Software Maintenance and Reverse Engineering	AIEE.0.01	3	-	3	AIEC.5.04
+توثيق بنى البرمجيات Documenting Software Architectures	AIEE.0.02	3	-	3	AIEC.5.04
+نظم المعلومات الإدارية Management Information Systems	AIEE.0.03	3	-	3	إنجاز 140 س.م
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	3	2	3	AIAC.7.02
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2-	متطلبات قسم هندسة الذكاء الاصطناعي وعلوم البيانات (105) س.م
+2-1-	المتطلبات الإلزامية (99) س.م
+اسم المقرر
+ Subject Name	Code	عدد الساعات الأسبوعية CH	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+البرمجة المرئية
+Visual Programming	AIEC.4.01	2	2	3	AIFC.2.01
+نظرية الحوسبة
+Computational Theory
+	AIEC.4.02	3	-	3	AIFC.1.02
++ 
+AIFC.2.01
+مدخل إلى هندسة البرمجيات
+Introduction to Software Engineering	AIEC.4.03	2	2	3	AIFC.3.06
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+نظرية الألعاب
+Game Theory	AIAC.5.01	2	2	3	AIFC.3.05
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+النمذجة العددية
+Numerical Modeling	AIAC.6.02	2	2	3	AIFC.3.02
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIEC.5.02
+قواعد البيانات المتقدمة
+Advanced Database	AIEC.7.03	2	2	3	AIEC.6.04
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	2	3	AIEC.6.02
+الحوسبة عالية الأداء للذكاء الاصطناعي
+AI High Performance Computing	AIAC.7.02	2	2	3	AIEC.5.02
+مدخل إلى لغات الاستعلام NoSQL
+Introduction to NoSQL	AIEC.9.03	2	2	3	AIEC.6.04
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.4.02
+تطبيقات ذكاء اصطناعي وعلوم بيانات
+Applications_AI	AIAC.7.04	1	2	2	إنجاز 70 س.م +   AIAC.6.01
+الذكاء الاصطناعي المتقدّم
+Advanced Artificial Intelligence	AIAC.8.01	2	2	3	AIFC.4.02
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	2	2	3	AIAC.7.02
+مدخل إلى البيانات الكبيرة
+Introduction to Big Data	AIAC.8.03	2	2	3	AIEC.9.03
+تعلّم الآلة مع البيان
+Machine Learning with Graphs	AIAC.8.04	2	2	3	AIFC.5.01
+مشروع فصلي ذكاء اصطناعي وعلوم بيانات
+Junior_Project_AI	AIAC.8.05	2	4	4	إنجاز 100 س.م +   AIAC.7.03
+جوانب عمليّة في تعلّم الآلة والتعلّم العميق
+ Practical Machine Learning and Deep Learning	AIAC.9.01	2	2	3	AIAC.6.01
+تعلّم الآلة للأجهزة الصغيرة 
+TinyML	AIAC.9.02	2	2	3	AIAC.8.02
+مدخل إلى الرؤية الحاسوبية
+Introduction to Computer Vision	AIAC.9.03	2	2	3	AIAC.7.01 + AIFC.5.01
+مدخل إلى الروبوتية
+ Introduction to Robotics	AIRC.5.03	2	2	3	AIFC.4.02
+مشروع تخرج1 ذكاء اصطناعي وعلوم بيانات
+Senior_Project1_AI	AIAC.9.04	2	4	4	AIAC.8.05
+الذكاء الاصطناعي العملي
+ Practical Artificial Intelligence	AIAC.0.01	2	2	3	AIAC.8.01
+مشروع تخرج2 ذكاء اصطناعي وعلوم بيانات
+Senior_Project1_AI	AIAC.0.02	2	6	5	إنجاز 159 س.م +   
+AIAC.9.04
+المجموع :	67	64	99	
+
+
+2-2- المتطلبات الاختيارية (6) س.م يختارها الطالب من المقررات التالية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظم المعلومات الإدارية Management Information Systems	AIEE.0.03	3	-	3	إنجاز 140 س.م
+أمن نظم قواعد البيانات
+Database Systems Security	AISC.7.04	3	2	3	AIEC.6.01
+تصميم المترجمات
+Compiler Design	AIEC.5.03	3	2	3	AIEC.4.02
+المتحكمات الصغرية والنظم المضمنة
+ Microcontrollers & Embedded Systems	AIRC.7.03	3	2	3	AIFC.4.01
+3- متطلبات قسم هندسة نظم أمن المعلومات الذكية (105) س.م 
+3-1- المتطلبات الإلزامية (99) س.م
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II	AIEC.2.01	3	-	3	AIFC.1.05
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+بروتوكولات الشبكات الحاسوبية
+Computer Networks Protocols	AISC.5.01	2	2	3	AIEC.6.03
+برمجة نظم التشغيل
+Operating Systems Programming	AISC.5.02	2	2	3	AIEC.5.02
+الإشارات والنظم
+Signals and Systems	AIRC.4.01	2	2	3	AIFC.3.02
+أساسيات أمن الحواسيب
+Fundamentals of Computer Security	AISC.5.03	2	2	3	AIEC.5.02
+نظرية المعلومات
+Information Theory	AISC.6.01	3	-	3	AIEC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+إدارة الشبكات الحاسوبية
+Computer Networks Management	AISC.6.02	2	2	3	AISC.5.01
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIEC.5.02
+نظم التشغيل2
+Operating Systems II	AISC.6.03	2	2	3	AISC.5.02
+أمن الشبكات والأمن السيبراني
+Network and Cyber Security	AISC.7.01	2	2	3	AISC.5.03 + AISC.6.02
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+برمجة التطبيقات الشبكيّة
+Programming of Network Applications	AISC.7.02	2	2	3	AIEC.6.03
+أمن نظم قواعد البيانات
+Database Systems Security	AISC.7.03	2	2	3	AIEC.6.04
+تطبيقات نظم أمن المعلومات الذكية
+Applications_SC	AISC.7.04	1	2	2	إنجاز 70 س.م +   AISC.5.02 + AISC.6.02
+جوانب عمليّة في تعلّم الآلة والتعلّم العميق
+ Practical Machine Learning and Deep Learning	AIAC.9.01	2	2	3	AIAC.6.01
+أمن نظم التشغيل
+Operating systems Security	AISC.8.01	2	2	3	AISC.6.03
+الشبكات اللاسلكية
+ Wireless Networks	AISC.8.02	2	2	3	AISC.6.02
+كشف التطفّل وإدارة الاختراقات
+ Intrusion Detection and Vulnerability Management	AISC.8.03	2	2	3	AISC.5.03
+مشروع فصلي نظم أمن المعلومات الذكية
+Junior_Project_SC	AISC.8.04	2	4	4	إنجاز 100 س.م +   AISC.7.04
+نظم الزمن الحقيقي
+ Real Time Systems	AISC.9.01	2	2	3	AISC.6.03
+إدارة المخاطر والامتثال
+ Compliance and Risk Management	AISC.9.02	2	2	3	AISC.8.03
+التعمية التطبيقية
+ Applied Cryptography	AISC.9.03	2	2	3	AISC.5.03
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.4.02
+مشروع تخرج1 نظم أمن المعلومات الذكية
+Senior_Project1_SC	AISC.9.05	2	4	4	AISC.8.04
+الاختراق الأخلاقي والدفاع عن الأنظمة
+ Ethical Hacking and Systems Defense	AISC.0.01	2	2	3	AISC.9.03
+مشروع تخرج2 نظم أمن المعلومات الذكية
+Senior_Project2_SC	AISC.0.02	2	6	5	إنجاز 159 س.م +   AISC.9.05
+المجموع :	71	62	99	
+3-2-  المتطلبات الاختيارية (6) س.م يختارها الطالب من المقررات التالية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	2	2	3	AIAC.7.02
+الحوسبة عالية الأداء للذكاء الاصطناعي
+AI High Performance Computing	AIAC.7.02	2	2	3	AIEC.5.02
+نظم المعلومات الإدارية Management Information Systems	AIEE.0.03	3	-	3	إنجاز 140 س.م
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	2	3	AIFC.6.02
+4-	متطلبات قسم هندسة الروبوت والنظم الذكية: (105) ساعة معتمدة
+                           4-1- المتطلبات الإلزامية (99) ساعة معتمدة
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II	AIEC.2.01	3	-	3	AIFC.1.05
+مدخل إلى الإلكترونيات
+Introduction to Electronics	AIRC.3.02	2	2	3	AIFC.2.03
+الإشارات والنظم
+ Signals and Systems	AIRC.4.01	2	2	3	AIFC.3.02
+الدارات الإلكترونية1 
+Electronic Circuits I	AIRC.4.02	2	2	3	AIRC.3.02
+الميكانيك النظري
+ Theoretical Mechanics	AIRC.4.03	2	2	3	AIFC.3.03
+الدارات الإلكترونية2
+ Electronic Circuits II	AIRC.5.01	2	2	3	AIRC.4.02
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+الدارات الكهربائية2
+Electric Circuits II	AICC.4.01	2	2	3	AIFC.2.03
+مدخل إلى الروبوتية
+ Introduction to Robotics	AIRC.5.03	2	2	3	AIFC.4.02
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.02
+الآلات الكهربائية
+ Electric Machines	AIRC.6.01	2	2	3	AIRC.5.01
+نظرية التحكم
+ Control Theory	AIRC.6.02	2	2	3	AIRC.4.02 + 
+AIEC.2.01
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+الحسّاسات والتحسّس
+ Sensors and Sensing	AIRC.6.03	2	2	3	AIRC.5.01
+النظم الروبوتية
+ Robotic Systems	AIRC.7.01	2	2	3	AIRC.5.03
+الميكانيك والآلات
+ Mechanics and Machines	AIRC.7.02	2	2	3	AIRC.6.01
+المتحكمات الصغرية والنظم المضمنة
+ Microcontrollers & Embedded Systems	AIRC.7.03	2	2	3	AIFC.4.01
+النظم الميكاإلكترونية
+ Mechatronics Systems	AIRC.7.04	2	2	3	AIRC.6.03
+تطبيقات روبوتية
+Applications_RO	AIRC.7.05	1	2	2	إنجاز 70 س.م +   AIRC.6.02 + AIRC.5.03
+نظم التحكم الصناعي
+ Industrial Control Systems	AIRC.8.01	2	2	3	AIRC.7.01
+الروبوتية النقّالة
+ Mobile Robotics	AIRC.8.02	2	2	3	AIRC.7.01
+المتحكمات المنطقية القابلة للبرمجة
+ Programmable Logic Controller PLC	AIRC.8.03	2	2	3	AIRC.7.03
+نظم التحكّم الرقمي
+ Digital Control Systems	AIRC.8.04	2	2	3	AIRC.7.01
+مشروع فصلي روبوت ونظم ذكية
+Junior_Project_RO	AIRC.8.05	2	4	4	إنجاز 100 س.م +   AIRC.7.05
+التجهيزات والقياسات الكهربائية
+Electrical Instrumentation and Measurement	AIRC.9.01	2	2	3	AIRC.5.01
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.5.04
+التصميم بمساعدة الحاسوب
+Computer Aided Design CAD	AIRC.9.02	2	2	3	AIFC.4.01
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 روبوت ونظم ذكية
+Senior_Project1_RO	AIRC.9.03	2	4	4	AIRC.8.05
+نظم التحكّم اللاخطي
+ Non Linear Control Systems	AIRC.0.01	2	2	3	AIRC.8.04
+مشروع تخرج2 روبوت ونظم ذكية
+Senior_Project2_RO	AIRC.0.02	2	6	5	إنجاز 159 س.م +   AIRC.9.02
+المجموع :	66	66	99	
+  4-2- المتطلبات الاختيارية (6) ساعة معتمدة يختارها الطالب من المقررات التالية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	2	3	3	AIAC.7.02
+الحوسبة عالية الأداء للذكاء الاصطناعي
+AI High Performance Computing	AIAC.7.02	2	3	3	AIEC.5.02
+معالجة الإشارة
+Signal Processing	AICC.5.01	2	2	3	AIRC.5.01
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	3	3	AIFC.6.02
+5-	متطلبات قسم هندسة الاتصالات الذكية: (105) ساعة معتمدة
+5-1- المتطلبات الإلزامية (99) ساعة معتمدة
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II	AIEC.2.01	3	-	3	AIFC.1.05
+مدخل إلى الإلكترونيات
+Introduction to Electronics	AIRC.3.02	2	2	3	AIFC.2.03
+الإشارات والنظم
+ Signals and Systems	AIRC.5.01	2	2	3	AIFC.4.05
+الدارات الإلكترونية1
+ Electronic Circuits I	AIRC.5.02	2	2	3	AIFC.2.04
+الدارات الكهربائية2
+Electric Circuits II	AICC.4.01	2	2	3	AIFC.2.03
+الدارات الإلكترونية2
+ Electronic Circuits II	AIRC.5.01	2	2	3	AIRC.5.02
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+معالجة الإشارة
+ Signal Processing	AICC.5.01	2	2	3	AIFC.3.02
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+نظرية المعلومات
+Information Theory	AISC.6.01	3	-	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.02
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+أسس نظم الاتصالات
+ Fundamentals of Communication Systems	AICC.6.01	2	2	3	AIRC.5.01
+نظرية الحقول الكهرطيسية
+ Electromagnetic Field Theory	AICC.6.02	2	2	3	AICC.5.01+ 
+AIEC.2.01
+معالجة الإشارة الرقمية
+ Digital Signal Processing	AICC.6.03	2	2	3	AICC.5.01
+الاتصالات الرقمية
+ Digital Communications	AICC.7.01	2	2	3	AICC.6.01
+هندسة الأمواج المكروية
+ Microwave Engineering	AICC.7.02	2	2	3	AICC.6.02
+الاتصالات الضوئية
+ Optical Communications	AICC.7.03	2	2	3	AICC.6.01
+اتصالات الأقمار الصناعية
+ Satellite Communications	AICC.7.04	2	2	3	AICC.6.01
+تطبيقات هندسة الاتصالات الذكية
+Applications_TL	AICC.7.05	1	2	2	إنجاز 70 س.م +   AICC.6.01
+الدارات والنظم المكروية
+ Microwave AIRCuits & Systems	AICC.8.01	2	2	3	AICC.7.02
+الهوائيات وانتشار الأمواج الراديوية
+ Antennas & Radio Wave Propagation	AICC.8.02	2	2	3	AICC.7.02
+أمن الاتصالات
+ Communications Security	AICC.8.03	2	2	3	AICC.6.01
+الاتصالات النقالة واللاسلكية
+ Mobile & Wireless Communications	AICC.8.04	2	2	3	AICC.6.01
+مشروع فصلي هندسة الاتصالات الذكية
+Junior_Project_TL	AICC.8.05	2	4	4	إنجاز 100 س.م +   AICC.7.05
+أسس هندسة الرادار
+ Radar Engineering Fundementals	AICC.9.01	2	2	3	AICC.8.04
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.5.04
+المتحكمات الصغرية والنظم المضمنة
+ Microcontrollers & Embedded Systems	AIRC.7.03	2	2	3	AIFC.4.01
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 هندسة الاتصالات الذكية
+Senior_Project1_TL	AICC.9.02	2	4	4	AICC.8.05
+تقانات الاتصالات الحديثة
+New Telecommunication Technologies	AICC.0.01	2	2	3	AICC.8.04
+مشروع تخرج2 هندسة الاتصالات الذكية
+Senior_Project2_TL	AICC.0.02	2	6	5	إنجاز 159 س.م +   AICC.9.02
+المجموع :	66	66	99	
+5-2- المتطلبات الاختيارية (6) س.م يختارها الطالب من المقررات التالية:	
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+تصميم الدارات ذات التكامل الوسيع النطاق
+VLSI AIRCuit Design	AICE.0.01	2	2	3	AICC.6.01
+نمذجة شبكات الاتصالات
+Modeling of Telecommunication Networks	AICE.0.02	2	2	3	AICC.8.04
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	2	2	3	AIAC.7.02
+الحوسبة عالية الأداء للذكاء الاصطناعي
+AI High Performance Computing	AIAC.7.02	2	2	3	AIEC.5.02
+6-	متطلبات قسم الهندسة الطبية والمعلوماتية الحيوية (105) ساعة معتمدة وتتوزع على النحو التالي:
+6-1- المتطلبات الإلزامية (99) ساعة معتمدة
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الكيمياء الحيوية
+ Biochemistry	AIMC.2.01	2	2	3	AIFC.1.04
+الفيزيولوجيا والتشريح
+ Anatomy and Physiology	AIMC.3.01	2	2	3	AIMC.2.01
+الترموديناميك
+ Thermodynamics	AIMC.4.01	2	2	3	AIFC.3.03
+الميكانيك الهندسي
+Engineering Mechanics	AIMC.4.02	2	2	3	AIFC.3.03
+مدخل إلى الإلكترونيات الطبية الحيوية
+Introduction to Biomedical Electronics	AIMC.4.03	2	2	3	AIFC.2.03
+المواد الطبية الحيوية والتقانة النانوية
+Biomedical materials and Nano Technology	AIMC.5.01	2	2	3	AIMC.2.01
+ميكانيك السوائل الحيوية
+Biofluid Mechanics	AIMC.5.02	2	2	3	AIMC.4.02
+الآلات الكهربائية وعناصر الآلات
+Electric Machines and Machine Components	AIMC.5.03	2	2	3	AIFC.2.03
+الكهرطيسية الحيوية
+Bioelectromagnetism	AIMC.5.04	2	2	3	AIFC.3.02
+الدارات الإلكترونية
+ Electronic Circuits 	AIMC.5.05	2	2	3	AIMC.4.03
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+الإلكترونيات الطبية الحيوية
+ Biomedical Electronics	AIMC.6.01	2	2	3	AIMC.4.03
+أنظمة القياس والحساسات الحيوية
+ Measuring Systems and Biosensors	AIMC.6.02	2	2	3	AIMC.5.05
+الميكانيك الحيوي
+Biomechanics	AIMC.6.03	2	2	3	AIMC.4.02
+فيزياء الأشعة
+Radiation Physics	AIMC.6.04	2	2	3	AIFC.3.03
+الإلكترونيات والقياسات الطبية الحيوية
+Biomedical Electronics and Measurements	AIMC.7.01	2	2	3	AIMC.6.01
+الأجهزة الطبية الحيوية1
+Biomedical Equipment I	AIMC.7.02	2	2	3	AIMC.6.02
+السلامة المهنية في الهندسة الطبية الحيوية
+Safety in Biomedcial Engineering	AIMC.7.03	2	2	3	AIMC.5.05
+النمذجة والمحاكاة في الهندسة الطبية الحيوية
+Modeling and Simulation in Biomedical Engineering	AIMC.7.04	2	2	3	AIFC.3.01
+تطبيقات الهندسة الطبية الذكية والمعلوماتية الحيوية
+Applications_MD	AIMC.7.05	1	2	2	إنجاز 70 س.م +   AIMC.6.02
+الأطراف الصناعية والأجهزة التقويمية
+Prosthetics and Orthotics	AIMC.8.01	2	2	3	AIMC.6.03
+الأجهزة الطبية الحيوية2
+Biomedical Equipments II	AIMC.8.02	2	2	3	AIMC.7.02
+معالجة الإشارة الطبية الحيوية
+Biomedical Signal Processing	AIMC.8.03	2	2	3	AIFC.3.02
+معالجة الصور الطبية الحيوية
+Biomedical Image Processing	AIMC.8.04	2	2	3	AIFC.4.02
+مشروع فصلي الهندسة الطبية الذكية والمعلوماتية الحيوية
+Junior_Project_MD	AIMC.8.05	2	4	4	إنجاز 100 س.م +   AIMC.7.05
+التحكم الطبي الحيوي
+Biomedical Control	AIMC.9.01	2	2	3	AIMC.6.02
+المعلوماتية الحيوية
+Bioinformatics	AIMC.9.02	2	2	3	AIFC.3.06
+صيانة وكشف أعطال الأجهزة الطبية الحيوية
+Biomedical Equipments Maintenance and Fault Detection	AIMC.9.03	2	2	3	AIMC.7.03
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 الهندسة الطبية الذكية والمعلوماتية الحيوية
+Senior_Project1_MD	AIMC.9.04	2	4	4	AIMC.8.05
+هندسة المشافي
+Hospital Engineering	AIMC.0.01	2	2	3	AIMC.8.02
+مشروع تخرج2 الهندسة الطبية الذكية والمعلوماتية الحيوية
+Senior_Project2_MD	AIMC.0.02	2	6	5	إنجاز 159 س.م +   AIMC.9.04
+المجموع :	63	74	99	
+ج-2- المتطلبات الاختيارية (6) س.م يختارها الطالب من المقررات التالية:
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+إدارة المشافي
+Hospital Management	AIME.0.01	2	2	3	AIMC.0.01
+الطب النووي وأجهزته
+Nuclear Medcine and Equipments	AIME.0.01	2	2	3	AIMC.6.04
+الأعضاء الصناعية
+Artificial Organs	AIME.0.03	2	2	3	AIMC.8.02
+الروبوتية الطبية الحيوية والتطبيب عن بعد
+Biomedical Robotics and Telemedicine	AIME.0.04	2	2	3	AIFC.4.02 + AIMC.8.04
+ 
+الفصل الثالث
+الخطة الدراسية الاسترشادية
+المادة 10- الخطة الاسترشادية (توزيع مقررات متطلبات الجامعة والكلية والقسم حسب السنة والمستوى):
+أ‌-	الخطة الدراسية الاسترشادية لقسم 
+السنة الأولى: المستوى الأول
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى الخوارزميات والبرمجة
+Introduction to Algorithms and Programming	AIFC.1.01	2	2	3	لا يوجد
+الرياضيات المتقطعة
+Discrete Mathematics	AIFC.1.02	3	-	3	لا يوجد
+الجبر الخطي ونظرية المصفوفات
+Linear Algebra and Matrix Theory	AIFC.1.03	3	-	3	لا يوجد
+الفيزياء1
+Physics I	AIFC.1.04	2	2	3	لا يوجد
+التحليل الرياضي1
+Calculus I	AIFC.1.05	3	-	3	لا يوجد
+اللغة الإنكليزية –1 
+English Language-1	UR-2-03	3	-	3	لا يوجد
+المجموع :	16	4	18	
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+البرمجة1
+Programming I	AIFC.2.01	2	2	3	AIFC.1.01
+الدارات المنطقية
+Logic Circuits	AIFC.2.02	2	2	3	AIFC.1.04
++ 
+AIFC.1.02
+الدارات الكهربائية1
+Electric Circuits I	AIFC.2.03	2	2	3	AIFC.1.04
+الإحصاء والاحتمالات
+Probabilities & Statistics	AIFC.2.04	3	-	3	AIFC.1.05
+اللغة الإنكليزية –2 
+English Language-2	UR-2-04	3	-	3	UR-2-03
+المجموع :	12	6	15	
+السنة الثانية: المستوى الثالث
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+المعادلات التفاضلية والتحويلات
+Differential Equations and Transformations	AIFC.3.02	3	-	3	AIFC.2.04
+الفيزياء2
+Physics II	AIFC.3.03	2	2	3	AIFC.1.04
+بنيان الحواسيب1
+Computer Architecture I	AIFC.3.04	2	2	3	AIFC.2.03
+الخوارزميات وبنى المعطيات
+Algorithms & Data Structures	AIFC.3.05	2	2	3	AIFC.2.01
+أساسيات قواعد البيانات
+Fundamentals of Databases
+	AIFC.3.06	2	2	3	AIFC.2.01
+المجموع :	11	8	15	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+بنيان الحواسيب2
+Computer Architecture II	AIFC.4.01	2	2	3	AIFC.3.03
+مدخل إلى الذكاء الاصطناعي
+Introduction to Artificial Intelligence	AIFC.4.02	2	2	3	AIFC.4.04
+تقانات إحصائية في علوم البيانات
+Statistical Techniques for Data Science	AIAC.4.03	3	-	3	AIFC.3.02
+المجموع :	7	4	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى تعلّم الآلة
+Introduction to Machine Learning	AIFC.5.01	2	2	3	AIFC.4.02
+الإنكليزية للمهندسين
+English for Engineers	AIFC.5.02	2	2	3	UR-2-03
+المجموع :	4	4	6	
+
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+ريادة الأعمال في الذكاء الإصطناعي
+Entrepreneurship with AI	AIFC.9.01	2	-	2	إنجاز 160 س.م
+المجموع :	2	-	2	
+
+ب‌-	 الخطة الدراسية الاسترشادية لقسم هندسة البرمجيات ونظم المعلومات الذكية
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+المجموع :	3	-	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+البرمجة المرئية
+Visual Programming	AIEC.4.01	2	2	3	AIFC.2.01
+نظرية الحوسبة
+Computational Theory
+	AIEC.4.02	3	-	3	AIFC.3.01
++ 
+AIFC.1.02
+مدخل إلى هندسة البرمجيات
+Introduction to Software Engineering	AIEC.4.03	2	2	3	AIFC.3.06
+المجموع :	7	4	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+تصميم المترجمات
+Compiler Design	AIEC.5.03	2	2	3	AIEC.4.02
+بنيان البرمجيات
+Software Architecture	AIEC.5.04	3	-	3	AIEC.4.03
+المجموع :                                     	10	4	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى التعلّم العميق
+Introduction to Machine Learning	AIFC.6.01	2	2	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIFC.5.02
+تطوير تطبيقات الويب
+Web Application Development	AIEC.6.06	2	2	3	AIEC.5.02
+المجموع	13	10	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	2	3	AIFC.6.02
+تصميم نظم البرمجيات
+Software System Design	AIEC.7.02	3	-	3	AIEC.5.04
+قواعد البيانات المتقدمة
+Advanced Database	AIEC.7.03	2	2	3	AIEC.6.04
+أمن نظم قواعد البيانات
+Database Systems Security	AISC.7.03	2	2	3	AIEC.6.04
+تطبيقات هندسة البرمجيات ونظم المعلومات الذكية
+Applications_SE	AIEC.7.04	1	2	2	إنجاز 70 س.م +  AIEC.5.04
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective	-	2	-	2	-
+المجموع	14	8	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+إدارة المشاريع البرمجيّة
+Software Project Management	AIEC.8.01	3	-	3	AIEC.5.04
+تطوير تطبيقات الموبايل
+Mobile Application Development	AIEC.8.02	2	2	3	AIEC.7.02
+اختبار البرمجيات
+Software Testing	AIEC.8.03	3	-	3	AIEC.5.04
+إدارة تشكيلة البرمجيّات
+Software Configuration Management	AIEC.8.04	3	-	3	AIEC.5.04
+مشروع فصلي هندسة البرمجيات ونظم المعلومات الذكية
+Junior_Project_SE	AIEC.8.05	2	4	4	إنجاز 100 س.م +   AIEC.7.04
+متطلب جامعة اختياري
+ University Course Elective	-	2	-	2	-
+المجموع	15	6	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نماذج نضج البرمجيات
+Software Maturity Models	AIEC.9.01	3	-	3	AIEC.8.03
+التطوير الرشيق للبرمجيات
+Agile Software Development	AIEC.9.02	3	-	3	AIEC.5.04
+مدخل إلى الرؤية الحاسوبية
+Introduction to Computer Vision	AIAC.9.01	2	2	3	AIAC.7.01 + AIAC.6.03
+مدخل إلى لغات الاستعلام NoSQL
+Introduction to NoSQL	AIEC.9.03	2	2	3	AIEC.6.04
+مشروع تخرج1 هندسة البرمجيات ونظم المعلومات الذكية
+Senior_Project1_SE	AIEC.9.04	2	4	4	AIEC.8.05
+المجموع	12	8	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+ضمان جودة البرمجيات
+Software Quality Assurance	AIEC.0.01	3	-	3	AIEC.8.03
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+مشروع تخرج2 هندسة البرمجيات ونظم المعلومات الذكية
+Senior_Project1_SE	AIEC.0.02	2	6	5	إنجاز 159 س.م +   
+AIEC.9.04
+المجموع	13	10	18	
+ج‌-	الخطة الدراسية الاسترشادية لقسم هندسة الذكاء الاصطناعي وعلوم البيانات
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+المجموع :	3	-	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+البرمجة المرئية
+Visual Programming	AIEC.4.01	2	2	3	AIFC.2.01
+نظرية الحوسبة
+Computational Theory
+	AIEC.4.02	3	-	3	AIFC.3.01
++ 
+AIFC.1.02
+مدخل إلى هندسة البرمجيات
+Introduction to Software Engineering	AIEC.4.03	2	2	3	AIFC.3.06
+المجموع :	7	4	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+نظرية الألعاب
+Game Theory	AIAC.5.01	2	2	3	AIFC.3.05
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+المجموع :                                     	9	6	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى التعلّم العميق
+Introduction to Machine Learning	AIFC.6.01	2	2	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+النمذجة العددية
+Numerical Modeling	AIAC.6.01	2	2	3	AIFC.3.02
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIFC.5.02
+قواعد البيانات المتقدمة
+Advanced Database	AIEC.7.03	2	2	3	AIEC.6.04
+المجموع	13	10	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+معالجة الصور وتحليلها
+Image Processing and Analysis	AIAC.7.01	2	2	3	AIFC.6.02
+الحوسبة عالية الأداء للذكاء الاصطناعي
+AI High Performance Computing	AIAC.7.02	2	2	3	AIEC.5.02
+مدخل إلى لغات الاستعلام NoSQL
+Introduction to NoSQL	AIEC.9.03	2	2	3	AIEC.6.04
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.4.02
+تطبيقات ذكاء اصطناعي
+Applications_AI	AIAC.7.04	1	2	2	إنجاز 70 س.م +   AIAC.6.01
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective	-	2	-	2	-
+المجموع	13	10	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الذكاء الاصطناعي المتقدّم
+Advanced Artificial Intelligence	AIAC.8.01	2	2	3	AIFC.4.02
+الذكاء الاصطناعي التوليدي
+Generative AI	AIAC.8.02	2	2	3	AIAC.7.02
+مدخل إلى البيانات الكبيرة
+Introduction to Big Data	AIAC.8.03	2	2	3	AIEC.9.03
+تعلّم الآلة مع البيان
+Machine Learning with Graphs	AIAC.8.04	2	2	3	AIFC.5.01
+مشروع فصلي ذكاء اصطناعي وعلوم بيانات
+Junior_Project_AI	AIAC.8.05	2	4	4	إنجاز 100 س.م +   AIAC.7.03
+متطلب جامعة اختياري
+University Course Elective	-	2	-	2	-
+المجموع	12	12	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+جوانب عمليّة في تعلّم الآلة والتعلّم العميق
+ Practical Machine Learning and Deep Learning	AIAC.9.01	2	2	3	AIAC.6.01
+تعلّم الآلة للأجهزة الصغيرة 
+TinyML	AIAC.9.02	2	2	3	AIAC.8.02
+مدخل إلى الرؤية الحاسوبية
+Introduction to Computer Vision	AIAC.9.03	2	2	3	AIAC.7.01 + AIAC.6.03
+مدخل إلى الروبوتية
+ Introduction to Robotics	AIRC.5.03	2	2	3	AIFC.4.02
+مشروع تخرج1 ذكاء اصطناعي وعلوم بيانات
+Senior_Project1_AI	AIAC.9.04	2	4	4	AIAC.8.05
+المجموع	10	12	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الذكاء الاصطناعي العملي
+ Practical Artificial Intelligence	AIAC.0.01	2	2	3	AIAC.8.01
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+مشروع تخرج2 ذكاء اصطناعي وعلوم بيانات
+Senior_Project1_AI	AIAC.0.02	2	6	5	إنجاز 159 س.م +   
+AIAC.9.04
+المجموع	12	12	18	
+
+      د-  الخطة الدراسية الاسترشادية لقسم هندسة نظم أمن المعلومات الذكية
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+المجموع :	3	-	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+نظم التشغيل1
+Operating Systems I	AIEC.5.02	2	2	3	AIFC.3.04
++ 
+AIFC.3.05
+بروتوكولات الشبكات الحاسوبية
+Computer Networks Protocols	AISC.5.01	2	2	3	AIFC.6.03
+المجموع :	7	4	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+برمجة نظم التشغيل
+Operating Systems Programming	AISC.5.02	2	2	3	AIFC.5.03
+الإشارات والنظم
+Signals and Systems	AIRC.4.01	2	2	3	AIFC.3.02
+أساسيات أمن الحواسيب
+Fundamentals of Computer Security	AISC.5.03	2	2	3	AIFC.5.02
+المجموع	8	8	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظرية المعلومات
+Information Theory	AISC.6.01	3	-	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.01
+إدارة الشبكات الحاسوبية
+Computer Networks Management	AISC.6.02	2	2	3	AISC.5.01
+نظم قواعد البيانات
+Database Systems	AIEC.6.04	2	2	3	AIFC.3.06
+النظم الموزّعة والحوسبة السحابية
+Distributed Systems and Cloud Computing	AIEC.6.05	2	2	3	AIFC.5.02
+نظم التشغيل2
+Operating Systems II	AISC.6.03	2	2	3	AISC.5.02
+المجموع	14	8	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+أمن الشبكات والأمن السيبراني
+Network and Cyber Security	AISC.7.01	2	2	3	AISC.5.03 + AISC.6.02
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+برمجة التطبيقات الشبكيّة
+Programming of Network Applications	AISC.7.02	2	2	3	AIFC.6.03
+أمن نظم قواعد البيانات
+Database Systems Security	AISC.7.03	2	2	3	AIEC.6.04
+تطبيقات نظم أمن المعلومات الذكية
+Applications_SC	AISC.7.04	1	2	2	إنجاز 70 س.م +   AISC.5.02 + AISC.6.02
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective		2	-	2	-
+المجموع	13	10	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+جوانب عمليّة في تعلّم الآلة والتعلّم العميق
+ Practical Machine Learning and Deep Learning	AIAC.9.01	2	2	3	AIAC.6.01
+أمن نظم التشغيل
+Operating systems Security	AISC.8.01	2	2	3	AISC.6.03
+الشبكات اللاسلكية
+ Wireless Networks	AISC.8.02	2	2	3	AISC.6.02
+كشف التطفّل وإدارة الاختراقات
+ Intrusion Detection and Vulnerability Management	AISC.8.03	2	2	3	AISC.5.03
+مشروع فصلي نظم أمن المعلومات الذكية
+Junior_Project_SC	AISC.8.04	2	4	4	إنجاز 100 س.م +   AISC.7.04
+متطلب جامعة اختياري
+University Course Elective		2	-	2	-
+المجموع	12	12	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظم الزمن الحقيقي
+ Real Time Systems	AISC.9.01	2	2	3	AISC.6.03
+إدارة المخاطر والامتثال
+ Compliance and Risk Management	AISC.9.02	2	2	3	AISC.8.03
+التعمية التطبيقية
+ Applied Cryptography	AISC.9.03	2	2	3	AISC.5.03
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.4.02
+مشروع تخرج1 نظم أمن المعلومات الذكية
+Senior_Project1_SC	AISC.9.05	2	4	4	AISC.8.04
+المجموع	11	10	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الاختراق الأخلاقي والدفاع عن الأنظمة
+ Ethical Hacking and Systems Defense	AISC.0.01	2	2	3	AISC.9.03
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+مشروع تخرج2 نظم أمن المعلومات الذكية
+Senior_Project2_SC	AISC.0.02	2	6	5	إنجاز 159 س.م +   AISC.9.05
+المجموع	12	12	18	
+
+    ه- الخطة الدراسيّة الاسترشاديّة لقسم هندسة الروبوت والنظم الذكية
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+المجموع :	3	-	3	
+السنة الثانية: المستوى الثالث
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى الإلكترونيات
+Introduction to Electronics	AIRC.3.02	2	2	3	AIFC.2.03
+المجموع :	2	2	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الإشارات والنظم
+ Signals and Systems	AIRC.4.01	2	2	3	AIRC.3.01
+الدارات الإلكترونية1 
+Electronic Circuits I	AIRC.4.02	2	2	3	AIFC.3.03
+الميكانيك النظري
+ Theoretical Mechanics	AIRC.4.02	2	2	3	AIFC.3.03
+المجموع :	6	6	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الدارات الإلكترونية2
+ Electronic Circuits II	AIRC.5.01	2	2	3	AIRC.4.02
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+الدارات الكهربائية2
+Electric Circuits II	AICC.4.01	2	2	3	AIFC.2.05
+مدخل إلى الروبوتية
+ Introduction to Robotics	AIRC.5.03	2	2	3	AIFC.5.04
+المجموع                         	9	6	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.02
+الآلات الكهربائية
+ Electric Machines	AIRC.6.01	2	2	3	AIRC.5.01
+نظرية التحكم
+ Control Theory	AIRC.6.02	2	2	3	AIRC.4.02 + 
+AIEC.2.01
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+الحسّاسات والتحسّس
+ Sensors and Sensing	AIRC.6.03	2	2	3	AIRC.5.01
+المجموع	13	10	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+النظم الروبوتية
+ Robotic Systems	AIRC.7.01	2	2	3	AIRC.5.03
+الميكانيك والآلات
+ Mechanics and Machines	AIRC.7.02	2	2	3	AIRC.6.01
+المتحكمات الصغرية والنظم المضمنة
+ Microcontrollers & Embedded Systems	AIRC.7.03	2	2	3	AIFC.4.01
+النظم الميكاإلكترونية
+ Mechatronics Systems	AIRC.7.04	2	2	3	AIRC.6.03
+تطبيقات روبوتية
+Applications_RO	AIRC.7.05	1	2	2	إنجاز 70 س.م +   AIRC.6.02 + AIRC.5.03
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع :                                     	13	10	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظم التحكم الصناعي
+ Industrial Control Systems	AIRC.8.01	2	2	3	AIRC.7.01
+الروبوتية النقّالة
+ Mobile Robotics	AIRC.8.02	2	2	3	AIRC.7.01
+المتحكمات المنطقية القابلة للبرمجة
+ Programmable Logic Controller PLC	AIRC.8.03	2	2	3	AIRC.7.03
+نظم التحكّم الرقمي
+ Digital Control Systems	AIRC.8.04	2	2	3	AIRC.7.01
+مشروع فصلي روبوت ونظم ذكية
+Junior_Project_RO	AIRC.8.05	2	4	4	إنجاز 100 س.م +   AIRC.7.05
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع	12	12	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التجهيزات والقياسات الكهربائية
+Electrical Instrumentation and Measurement	AIRC.9.01	2	2	3	AIRC.5.01
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.5.04
+التصميم بمساعدة الحاسوب
+Computer Aided Design CAD	AIRC.9.02	2	2	3	AIFC.4.01
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 روبوت ونظم ذكية
+Senior_Project1_RO	AIRC.9.03	2	4	4	AIRC.8.05
+المجموع	10	12	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظم التحكّم اللاخطي
+ Non Linear Control Systems	AIRC.0.01	2	2	3	AIRC.8.04
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	3	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	3	3	-
+مشروع تخرج2 روبوت ونظم ذكية
+Senior_Project2_RO	AIRC.0.02	2	6	5	إنجاز 159 س.م +   AIRC.9.03
+المجموع	12	14	18	
+
+     و- الخطة الدراسيّة الاسترشاديّة لقسم هندسة الاتصالات الذكية
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحليل الرياضي2
+Calculus II
+
+	AIEC.2.01	3	-	3	AIFC.1.05
+المجموع :	3	-	3	
+السنة الثانية: المستوى الثالث
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+مدخل إلى الإلكترونيات
+Introduction to Electronics	AIRC.3.02	2	2	3	AIFC.2.03
+المجموع :	2	2	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الإشارات والنظم
+ Signals and Systems	AIRC.4.01	2	2	3	AIRC.3.01
+الدارات الإلكترونية1 
+Electronic Circuits I	AIRC.4.02	2	2	3	AIFC.3.03
+الدارات الكهربائية2
+Electric Circuits II	AICC.4.01	2	2	3	AIFC.2.05
+المجموع :	6	6	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الدارات الإلكترونية2
+ Electronic Circuits II	AIRC.6.01	2	2	3	AIRC.5.02
+تراسل البيانات
+Data Communications	AIEC.5.01	3	-	3	AIFC.3.04
+معالجة الإشارة
+ Signal Processing	AICC.5.01	2	2	3	AIRC.5.01
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+المجموع :	9	6	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+نظرية المعلومات
+Information Theory	AISC.6.01	3	-	3	AIFC.5.01
+التحليل العددي
+Numerical Analysis	AIEC.6.02	3	-	3	AIEC.2.02
+شبكات الحاسوب
+Computer Networks	AIEC.6.03	2	2	3	AIEC.5.01
+أسس نظم الاتصالات
+ Fundamentals of Communication Systems	AICC.6.01	2	2	3	AIRC.5.01
+نظرية الحقول الكهرطيسية
+ Electromagnetic Field Theory	AICC.6.02	2	2	3	AICC.5.01+ 
+AIEC.2.01
+معالجة الإشارة الرقمية
+ Digital Signal Processing	AICC.6.03	2	2	3	AICC.5.01
+المجموع	14	8	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الاتصالات الرقمية
+ Digital Communications	AICC.7.01	2	2	3	AICC.6.01
+هندسة الأمواج المكروية
+ Microwave Engineering	AICC.7.02	2	2	3	AICC.6.02
+الاتصالات الضوئية
+ Optical Communications	AICC.7.03	2	2	3	AICC.6.01
+اتصالات الأقمار الصناعية
+ Satellite Communications	AICC.7.04	2	2	3	AICC.6.01
+تطبيقات هندسة الاتصالات الذكية
+Applications_TL	AICC.7.05	1	2	2	إنجاز 70 س.م +   AICC.6.01
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع	13	10	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الدارات والنظم المكروية
+ Microwave AIRCuits & Systems	AICC.8.01	2	2	3	AICC.7.02
+الهوائيات وانتشار الأمواج الراديوية
+ Antennas & Radio Wave Propagation	AICC.8.02	2	2	3	AICC.7.02
+أمن الاتصالات
+ Communications Security	AICC.8.03	2	2	3	AICC.6.01
+الاتصالات النقالة واللاسلكية
+ Mobile & Wireless Communications	AICC.8.04	2	2	3	AICC.6.01
+مشروع فصلي هندسة الاتصالات الذكية
+Junior_Project_TL	AICC.8.05	2	4	4	إنجاز 100 س.م +   AICC.7.05
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع	12	12	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+أسس هندسة الرادار
+ Radar Engineering Fundementals	AICC.9.01	2	2	3	AICC.8.04
+معالجة اللغات الطبيعية
+ Natural Language Processing	AIAC.7.03	2	2	3	AIFC.5.04
+المتحكمات الصغرية والنظم المضمنة
+ Microcontrollers & Embedded Systems	AIRC.7.03	2	2	3	AIFC.4.01
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 هندسة الاتصالات الذكية
+Senior_Project1_TL	AICC.9.02	2	4	4	AICC.8.05
+المجموع	10	12	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+تقانات الاتصالات الحديثة
+New Telecommunication Technologies	AICC.0.01	2	2	3	AICC.8.04
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+مشروع تخرج2 هندسة الاتصالات الذكية
+Senior_Project2_TL	AICC.0.02	2	6	5	إنجاز 159 س.م +   AICC.9.05
+المجموع	12	12	18	
+
+     و- الخطة الدراسيّة الاسترشاديّة لقسم الهندسة الطبيّة الذكية والمعلوماتية الحيوية
+السنة الأولى: المستوى الثاني
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الكيمياء الحيوية
+ Biochemistry	AIMC.2.01	2	2	3	AIFC.1.04
+المجموع :	2	2	3	
+السنة الثانية: المستوى الثالث
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الفيزيولوجيا والتشريح
+ Anatomy and Physiology	AIMC.3.01	2	2	3	AIMC.2.01
+المجموع :	2	2	3	
+السنة الثانية: المستوى الرابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الترموديناميك
+ Thermodynamics	AIMC.4.01	2	2	3	AIFC.3.03
+الميكانيك الهندسي
+Engineering Mechanics	AIMC.4.02	2	2	3	AIFC.3.03
+مدخل إلى الإلكترونيات الطبية الحيوية
+Introduction to Biomedical Electronics	AIMC.4.03	2	2	3	AIFC.2.03
+المجموع :	6	6	9	
+السنة الثالثة: المستوى الخامس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+المواد الطبية الحيوية والتقانة النانوية
+Biomedical materials and Nano Technology	AIMC.5.01	2	2	3	AIMC.2.01
+الآلات الكهربائية وعناصر الآلات
+Electric Machines and Machine Components	AIMC.5.03	2	2	3	AIFC.2.03
+الكهرطيسية الحيوية
+Bioelectromagnetism	AIMC.5.04	2	2	3	AIRC.3.01
+الدارات الإلكترونية
+ Electronic Circuits 	AIMC.5.05	2	2	3	AIMC.4.03
+المجموع :	8	8	12	
+السنة الثالثة: المستوى السادس
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+البرمجة بلغة بايثون 
+Python Programming	AIEC.3.01	2	2	3	AIFC.2.01
+ميكانيك السوائل الحيوية
+Biofluid Mechanics	AIMC.5.02	2	2	3	AIMC.4.02
+الإلكترونيات الطبية الحيوية
+ Biomedical Electronics	AIMC.6.01	2	2	3	AIMC.4.03
+أنظمة القياس والحساسات الحيوية
+ Measuring Systems and Biosensors	AIMC.6.02	2	2	3	AIMC.5.05
+الميكانيك الحيوي
+Biomechanics	AIMC.6.03	2	2	3	AIMC.4.02
+فيزياء الأشعة
+Radiation Physics	AIMC.6.04	2	2	3	AIFC.3.03
+المجموع	12	12	18	
+السنة الرابعة: المستوى السابع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الإلكترونيات والقياسات الطبية الحيوية
+Biomedical Electronics and Measurements	AIMC.7.01	2	2	3	AIMC.6.01
+الأجهزة الطبية الحيوية1
+Biomedical Equipment I	AIMC.7.02	2	2	3	AIMC.6.02
+السلامة المهنية في الهندسة الطبية الحيوية
+Safety in Biomedcial Engineering	AIMC.7.03	2	2	3	AIMC.5.05
+النمذجة والمحاكاة في الهندسة الطبية الحيوية
+Modeling and Simulation in Biomedical Engineering	AIMC.7.04	2	2	3	AIFC.3.01
+تطبيقات الهندسة الطبية الذكية والمعلوماتية الحيوية
+Applications_MD	AIMC.7.05	1	2	2	إنجاز 70 س.م +   AIMC.6.02
+مهارات اللغة العربية
+Arabic Language	UR-2-01	2	-	2	لا يوجد
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع	13	10	18	
+السنة الرابعة: المستوى الثامن
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+الأطراف الصناعية والأجهزة التقويمية
+Prosthetics and Orthotics	AIMC.8.01	2	2	3	AIMC.6.03
+الأجهزة الطبية الحيوية2
+Biomedical Equipments II	AIMC.8.02	2	2	3	AIMC.7.02
+معالجة الإشارة الطبية الحيوية
+Biomedical Signal Processing	AIMC.8.03	2	2	3	AIRC.3.01
+معالجة الصور الطبية الحيوية
+Biomedical Image Processing	AIMC.8.04	2	2	3	AIFC.4.02
+مشروع فصلي الهندسة الطبية الذكية والمعلوماتية الحيوية
+Junior_Project_MD	AIMC.8.05	2	4	4	إنجاز 100 س.م +   AIMC.7.05
+متطلب جامعة اختياري
+University Course Elective		2	-	2	
+المجموع	12	12	18	
+السنة الخامسة: المستوى التاسع
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+التحكم الطبي الحيوي
+Biomedical Control	AIMC.9.01	2	2	3	AIMC.6.02
+المعلوماتية الحيوية
+Bioinformatics	AIMC.9.02	2	2	3	AIFC.3.06
+صيانة وكشف أعطال الأجهزة الطبية الحيوية
+Biomedical Equipments Maintenance and Fault Detection	AIMC.9.03	2	2	3	AIMC.7.03
+مدخل إلى التعلّم العميق
+Introduction to Deep Learning	AIAC.6.01	2	2	3	AIFC.5.01
+مشروع تخرج1 الهندسة الطبية الذكية والمعلوماتية الحيوية
+Senior_Project1_MD	AIMC.9.04	2	4	4	AIMC.8.05
+المجموع	10	12	16	
+السنة الخامسة: المستوى العاشر
+اسم المقرر
+Subject Name	Code	عدد الساعات الأسبوعية
+CHs	س.م
+Cr	المتطلب السابق
+Prerequisite
+		نظري	عملي		
+هندسة المشافي
+Hospital Engineering	AIMC.0.01	2	2	3	AIMC.8.02
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب كلية اختياري
+ Faculty Course Elective	-	2	-	2	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+متطلب قسم/تخصص اختياري
+ Department Course Elective	-	2	2	3	-
+مشروع تخرج2 الهندسة الطبية الذكية والمعلوماتية الحيوية
+Senior_Project2_MD	AIMC.0.02	2	6	5	إنجاز 159 س.م +   AIMC.9.05
+المجموع	12	12	18	
+ 
+
+الفصل الرابع
+أحكام مشروع التخرج
+المادة 11- مشروع التخرج
+يُعدّ مشروع التخرج مقرراً كباقي المقررات، وهو يهدف إلى تعليم الطلاب معالجة موضوع هندسي وتنفيذ الحلّ الذي يتوصلون إليه. يجري تنفيذ مشروع التخرج وفق الآتي:
+‌أ-	يُعدّ كل قسم من أقسام الكلية في بداية كل عام دراسي قائمة بعناوين المشاريع المطروحة وأسماء المشرفين عليها. 
+‌ب-	يجب أن يكون مشروع التخرج من ضمن الاختصاصات الدقيقة.
+‌ج-	يجري إعلان قائمة مشاريع التخرج المعتمدة بعد إقرارها من مجلس القسم.
+‌د-	يشكل الطلاب فيما بينهم مجموعات مؤلفة من طالبين أو ثلاثة وفق تعليمات الكلية.
+‌ه-	توزع المشاريع على المجموعات وفق ضوابط يصدرها مجلس الكلية.
+‌و-	يقوم المشرف بالاجتماع بالطلاب على نحو منتظم ويقدم لهم العون ويوجههم لتحقيق الغرض من المشروع دون أن يمثل ذلك تدخلاً مباشراً من المشرف يحدّ من مبادرة الطلاب.
+‌ز-	يُعدّ الطلاب في نهاية المشروع تقريراً عن مشروعهم يبّينون فيه سبب اختيار المشروع، والهدف منه، والحلول المقترحة، والحلّ المعتمد، والنتائج التي تم التوصل إليها.
+‌ح-	يجري تحكيم مشاريع التخرج من قبل لجنة تحكيم ثلاثية يشكّلها مجلس الكلية، وفي المواعيد التي يحدّدها مجلس الكلية.
+الفصل الخامس
+أحكام عامة
+المادة 12 – النظام التدريسي في الكلية:
+‌أ-	تعتمد الكلية نظام الساعات المعتمدةCredit Hours ، يحدّد العدد الكلي للساعات المعتمدة الواجب اجتيازها لإتمام مراحل الدراسة والحصول على الدرجة العلمية بـ 180 ساعة معتمدة كحد أدنى.
+‌ب-	المتطلبات السابقة: لا يمكن للطالب التسجيل في أي مقرر إلا بعد النجاح في متطلباته السابقة وفقاً لما هو وارد في هذه الخطة.
+‌ج-	يعد الطالب مشروع تخرّج في أحد المواضيع التي تتعلق باختصاصه ويناقش أمام لجنة حكم مؤلفة من ثلاثة أعضاء متخصصين.
+‌د-	يجب أن يحقق الطالب 85٪ كحد أدنى من نسبة الدوام في الكلية.
+
+المادة 13 – لغة التدريس:
+ لغة التدريس هي اللغة العربية وتحدّد الكلية في مطلع كل عام دراسي عبر المجالس الجامعية المقررات التي ستدرس باللغة الإنكليزية على ألا يتخرج الطالب إذا لم يدرس (10) ساعات معتمدة على الأقل باللغة الإنكليزية إضافة إلى مقررات اللغة الإنكليزية من متطلبات الجامعة.
+المادة 14 – طرائق التدريس واستراتيجيات التقويم:
+يُعتمد قرار مجلس التعليم العالي رقم /21/ تاريخ 28/9/2014م وتعديلاته كأساس لنظام التدريس والامتحانات والتقويم الموحّد للجامعات السورية الخاصة التي تعتمد نظام الساعات المعتمدة.
+

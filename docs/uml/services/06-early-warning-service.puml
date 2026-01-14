@@ -1,0 +1,187 @@
+@startuml خدمة الإنذار المبكر
+title خدمة الإنذار المبكر - Early Warning Service\nIntelliPath - المرشد الأكاديمي الذكي
+
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam roundcorner 10
+skinparam shadowing true
+skinparam linetype ortho
+
+package "Scheduler\nالجدولة" as Scheduler #FFF9C4 {
+  [Cron Job] as CronJob
+  [Scheduled Task] as ScheduledTask
+}
+
+package "Edge Function" as EdgeFunc #FFF3E0 {
+  
+  component "early-warning\nالإنذار المبكر" as EarlyWarning #E1F5FE {
+    
+    package "Student Detection\nاكتشاف الطلاب" as Detection #B3E5FC {
+      [getAllStudents] as GetAllStudents
+      [filterStudents] as FilterStudents
+      [excludeAdmins] as ExcludeAdmins
+    }
+    
+    package "Risk Assessment\nتقييم المخاطر" as RiskAssessment #81D4FA {
+      [calculateRiskLevel] as CalcRisk
+      [analyzeGPA] as AnalyzeGPA
+      [checkCredits] as CheckCredits
+      [evaluateActivity] as EvaluateActivity
+      [assessStreak] as AssessStreak
+      [identifyRiskFactors] as IdentifyFactors
+    }
+    
+    package "Warning System\nنظام التحذير" as WarningSystem #4FC3F7 {
+      [categorizeRisk] as CategorizeRisk
+      [generateWarning] as GenerateWarning
+      [prepareNotification] as PrepareNotification
+    }
+    
+    package "Notifications\nالإشعارات" as Notifications #29B6F6 {
+      [notifyStudent] as NotifyStudent
+      [notifyAdvisors] as NotifyAdvisors
+      [createAlert] as CreateAlert
+      [sendEmail] as SendEmail
+    }
+  }
+}
+
+database "PostgreSQL" as DB #C8E6C9 {
+  [students] as Students
+  [user_roles] as UserRoles
+  [profiles] as Profiles
+  [enrollments] as Enrollments
+  [student_academic_records] as AcademicRecords
+  [early_warnings] as EarlyWarnings
+  [notifications] as Notifications
+}
+
+' Scheduler connections
+CronJob --> ScheduledTask : "Trigger Daily\nتشغيل يومي"
+ScheduledTask --> EarlyWarning : "Execute Check\nتنفيذ الفحص"
+
+' Student Detection flow
+GetAllStudents --> DB : "Get All Students\nالحصول على كل الطلاب"
+DB --> Students : "Query Students\nاستعلام الطلاب"
+Students --> GetAllStudents : "Students List\nقائمة الطلاب"
+
+GetAllStudents --> ExcludeAdmins : "Exclude Admins\nاستبعاد المسؤولين"
+ExcludeAdmins --> DB : "Get User Roles\nالحصول على أدوار المستخدمين"
+DB --> UserRoles : "Query Roles\nاستعلام الأدوار"
+UserRoles --> ExcludeAdmins : "Admin/Advisor IDs\nمعرفات المسؤولين/المرشدين"
+ExcludeAdmins --> ExcludeAdmins : "Filter Non-Students\nتصفية غير الطلاب"
+ExcludeAdmins --> FilterStudents : "Filtered Students\nالطلاب المفلترون"
+
+FilterStudents --> FilterStudents : "Final Student List\nقائمة الطلاب النهائية"
+FilterStudents --> CalcRisk : "Process Each Student\nمعالجة كل طالب"
+
+' Risk Assessment flow
+CalcRisk --> AnalyzeGPA : "Analyze GPA\nتحليل المعدل"
+AnalyzeGPA --> DB : "Get Student GPA\nالحصول على معدل الطالب"
+DB --> Students : "Query GPA\nاستعلام المعدل"
+Students --> AnalyzeGPA : "GPA Value\nقيمة المعدل"
+AnalyzeGPA --> AnalyzeGPA : "Check GPA Threshold\nالتحقق من عتبة المعدل"
+AnalyzeGPA --> CalcRisk : "GPA Risk\nمخاطر المعدل"
+
+CalcRisk --> CheckCredits : "Check Credits Progress\nالتحقق من تقدم الساعات"
+CheckCredits --> DB : "Get Credits Data\nالحصول على بيانات الساعات"
+DB --> Students : "Query Credits\nاستعلام الساعات"
+Students --> CheckCredits : "Credits Info\nمعلومات الساعات"
+CheckCredits --> DB : "Get Academic Records\nالحصول على السجلات الأكاديمية"
+DB --> AcademicRecords : "Query Records\nاستعلام السجلات"
+AcademicRecords --> CheckCredits : "Records Data\nبيانات السجلات"
+CheckCredits --> CheckCredits : "Calculate Progress\nحساب التقدم"
+CheckCredits --> CalcRisk : "Credits Risk\nمخاطر الساعات"
+
+CalcRisk --> EvaluateActivity : "Evaluate Activity\nتقييم النشاط"
+EvaluateActivity --> DB : "Get Activity Data\nالحصول على بيانات النشاط"
+DB --> Students : "Query Activity\nاستعلام النشاط"
+Students --> EvaluateActivity : "Activity Data\nبيانات النشاط"
+EvaluateActivity --> EvaluateActivity : "Check Last Activity\nالتحقق من آخر نشاط"
+EvaluateActivity --> CalcRisk : "Activity Risk\nمخاطر النشاط"
+
+CalcRisk --> AssessStreak : "Assess Login Streak\nتقييم سلسلة تسجيلات الدخول"
+AssessStreak --> DB : "Get Streak Data\nالحصول على بيانات السلسلة"
+DB --> Students : "Query Streak\nاستعلام السلسلة"
+Students --> AssessStreak : "Streak Days\nأيام السلسلة"
+AssessStreak --> AssessStreak : "Check Streak Length\nالتحقق من طول السلسلة"
+AssessStreak --> CalcRisk : "Streak Risk\nمخاطر السلسلة"
+
+CalcRisk --> CalcRisk : "Aggregate Risk Factors\nتجميع عوامل المخاطر"
+CalcRisk --> IdentifyFactors : "Identify Risk Factors\nتحديد عوامل المخاطر"
+IdentifyFactors --> IdentifyFactors : "List Risk Factors\nقائمة عوامل المخاطر"
+
+' Warning System flow
+CategorizeRisk --> CalcRisk : "Get Risk Level\nالحصول على مستوى المخاطر"
+CalcRisk --> CategorizeRisk : "Risk Score\nدرجة المخاطر"
+CategorizeRisk --> CategorizeRisk : "Categorize: High/Medium/Low\nتصنيف: عالي/متوسط/منخفض"
+
+CategorizeRisk --> GenerateWarning : "Generate Warning\nإنشاء التحذير"
+GenerateWarning --> IdentifyFactors : "Get Risk Factors\nالحصول على عوامل المخاطر"
+IdentifyFactors --> GenerateWarning : "Risk Factors\nعوامل المخاطر"
+GenerateWarning --> GenerateWarning : "Create Warning Message\nإنشاء رسالة التحذير"
+
+GenerateWarning --> PrepareNotification : "Prepare Notification\nإعداد الإشعار"
+PrepareNotification --> DB : "Get Student Info\nالحصول على معلومات الطالب"
+DB --> Profiles : "Query Profile\nاستعلام الملف"
+Profiles --> PrepareNotification : "Student Info\nمعلومات الطالب"
+
+' Notifications flow
+NotifyStudent --> PrepareNotification : "Get Notification Data\nالحصول على بيانات الإشعار"
+PrepareNotification --> NotifyStudent : "Notification Data\nبيانات الإشعار"
+NotifyStudent --> CreateAlert : "Create Alert\nإنشاء تنبيه"
+CreateAlert --> DB : "Save Notification\nحفظ الإشعار"
+DB --> Notifications : "Store Notification\nتخزين الإشعار"
+Notifications --> CreateAlert : "Saved\nمحفوظ"
+
+NotifyStudent --> SendEmail : "Send Email to Student\nإرسال بريد للطالب"
+SendEmail --> SendEmail : "Send Email Notification\nإرسال إشعار بريد إلكتروني"
+
+NotifyAdvisors --> PrepareNotification : "Get Student Info\nالحصول على معلومات الطالب"
+PrepareNotification --> NotifyAdvisors : "Student Info\nمعلومات الطالب"
+NotifyAdvisors --> DB : "Get Assigned Advisors\nالحصول على المرشدين المعينين"
+DB --> UserRoles : "Query Advisors\nاستعلام المرشدين"
+UserRoles --> NotifyAdvisors : "Advisor List\nقائمة المرشدين"
+NotifyAdvisors --> DB : "Get Advisor Contacts\nالحصول على معلومات اتصال المرشدين"
+DB --> Profiles : "Query Advisor Profiles\nاستعلام ملفات المرشدين"
+Profiles --> NotifyAdvisors : "Advisor Contacts\nمعلومات اتصال المرشدين"
+
+NotifyAdvisors --> CreateAlert : "Create Alert for Advisors\nإنشاء تنبيه للمرشدين"
+CreateAlert --> DB : "Save Advisor Notifications\nحفظ إشعارات المرشدين"
+DB --> Notifications : "Store Notifications\nتخزين الإشعارات"
+
+NotifyAdvisors --> SendEmail : "Send Email to Advisors\nإرسال بريد للمرشدين"
+SendEmail --> SendEmail : "Send Advisor Emails\nإرسال رسائل للمرشدين"
+
+' Save warnings
+EarlyWarning --> DB : "Save Early Warnings\nحفظ الإنذارات المبكرة"
+DB --> EarlyWarnings : "Store Warnings\nتخزين الإنذارات"
+EarlyWarnings --> EarlyWarning : "Saved\nمحفوظ"
+
+note right of EarlyWarning
+  **الإنذار المبكر**
+  - فحص يومي تلقائي
+  - تقييم المخاطر
+  - تصنيف الطلاب
+  - إشعارات فورية
+  - تنبيه المرشدين
+end note
+
+note right of RiskAssessment
+  **تقييم المخاطر**
+  - تحليل المعدل التراكمي
+  - تقدم الساعات
+  - النشاط الأكاديمي
+  - سلسلة تسجيلات الدخول
+  - عوامل متعددة
+end note
+
+note right of Notifications
+  **الإشعارات**
+  - إشعارات للطلاب
+  - تنبيهات للمرشدين
+  - رسائل بريد إلكتروني
+  - سجل الإنذارات
+end note
+
+@enduml
